@@ -2,7 +2,6 @@
   "disabled_faucets": [
     "Faucet Stack (faucet71)",
     "Bestfaucet -Melhores Ofertas (faucet17)",
-    "Tron.riches (faucet77)",
     "Fpclicker.com (faucet39)",
     "GANHE COM FAUCET (faucet7)",
     "DarthBatonfaucet (faucet70)",
@@ -518,14 +517,6 @@
       "minutes": 5,
       "_updated_at": "2026-11-15T21:59:40.226Z"
     },
-    "77": {
-      "name": "Tron.riches",
-      "url": "https://tronriches.website/?r=st8e2i2i",
-      "reward": "0.01",
-      "coin": "TRX",
-      "minutes": 60,
-      "_updated_at": "2026-11-17T11:26:14.470Z"
-    },
     "78": {
       "name": "Tron unlimited! Top TRX..",
       "url": "https://123faucet.com/?r=kvzm25ur",
@@ -908,7 +899,6 @@
     "68",
     "124",
     "74",
-    "77",
     "78",
     "80",
     "81",
@@ -957,5 +947,5 @@
     "92",
     "11"
   ],
-  "last_updated": "2026-11-28T13:03:19.763Z"
+  "last_updated": "2026-11-28T13:06:46.152Z"
 }
