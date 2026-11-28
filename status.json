@@ -18,7 +18,8 @@
     "LAGFAUCET (faucet87)",
     "BitEarnix (faucet4)",
     "Arcade2Cash (faucet21)",
-    "CryptoVibe (faucet56)"
+    "CryptoVibe (faucet56)",
+    "CRYPTOADPAY (faucet74)"
   ],
   "faucet_settings": {
     "1": {
@@ -898,5 +899,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-28T13:01:14.865Z"
+  "last_updated": "2026-11-28T13:03:19.763Z"
 }
