@@ -18,7 +18,8 @@
     "BitEarnix (faucet4)",
     "Arcade2Cash (faucet21)",
     "CryptoVibe (faucet56)",
-    "CRYPTOADPAY (faucet74)"
+    "CRYPTOADPAY (faucet74)",
+    "WC FAUCET (faucet81)"
   ],
   "faucet_settings": {
     "1": {
@@ -889,5 +890,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-28T13:06:46.152Z"
+  "last_updated": "2026-11-28T13:07:57.910Z"
 }
