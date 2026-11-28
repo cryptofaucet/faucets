@@ -489,14 +489,6 @@
       "minutes": 60,
       "_updated_at": "2026-11-17T11:22:41.851Z"
     },
-    "69": {
-      "name": "CRYPTOFAUCET",
-      "url": "https://cryptofaucet.cyou/?r=gu6pdp49",
-      "reward": "0.00000150",
-      "coin": "LTC",
-      "minutes": 1,
-      "_updated_at": "2026-11-17T11:23:33.097Z"
-    },
     "70": {
       "name": "DarthBatonfaucet",
       "url": "https://darthbatonfaucet.site/",
@@ -906,5 +898,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-28T12:52:16.595Z"
+  "last_updated": "2026-11-28T13:01:14.865Z"
 }
