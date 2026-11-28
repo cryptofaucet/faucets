@@ -727,14 +727,6 @@
       "minutes": 1,
       "_updated_at": "2026-11-10T17:38:47.472Z"
     },
-    "109": {
-      "name": "EarnCrypto",
-      "url": "https://earnltcsol.in/",
-      "reward": "0.0001",
-      "coin": "USDT",
-      "minutes": 5,
-      "_updated_at": "2026-11-10T17:46:05.165Z"
-    },
     "111": {
       "name": "Feyflash",
       "url": "https://feyflash.site/",
@@ -914,7 +906,6 @@
     "106",
     "107",
     "119",
-    "109",
     "111",
     "112",
     "113",
@@ -940,5 +931,5 @@
     "92",
     "11"
   ],
-  "last_updated": "2026-11-28T13:14:24.393Z"
+  "last_updated": "2026-11-28T13:18:38.814Z"
 }
