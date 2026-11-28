@@ -574,14 +574,6 @@
       "minutes": 5,
       "_updated_at": "2026-11-10T16:54:33.939Z"
     },
-    "86": {
-      "name": "Vipcypto",
-      "url": "https://vipcypto.online/?r=shhfvtt3",
-      "reward": "0.00000637",
-      "coin": "TRX",
-      "minutes": 5,
-      "_updated_at": "2026-11-17T11:30:44.823Z"
-    },
     "87": {
       "name": "LAGFAUCET",
       "url": "https://lagfaucet.online/?r=uv5vp2xt",
@@ -907,7 +899,6 @@
     "83",
     "88",
     "87",
-    "86",
     "90",
     "91",
     "94",
@@ -948,5 +939,5 @@
     "92",
     "11"
   ],
-  "last_updated": "2026-11-28T13:07:57.910Z"
+  "last_updated": "2026-11-28T13:09:44.053Z"
 }
