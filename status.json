@@ -809,10 +809,10 @@
     "119": {
       "name": "FinalRound1903",
       "url": "https://finalround1903.site/?r=nivaa8fn",
-      "reward": "0.001",
+      "reward": "0.0000001",
       "coin": "PEPE",
       "minutes": 1,
-      "_updated_at": "2026-11-18T14:53:01.331Z"
+      "_updated_at": "2026-11-28T13:21:06.289Z"
     },
     "121": {
       "name": "Pythagore-PEPE",
@@ -875,5 +875,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-28T13:18:38.814Z"
+  "last_updated": "2026-11-28T13:21:06.289Z"
 }
