@@ -121,6 +121,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-09T20:25:41.543Z"
     },
+    "13": {
+      "name": "earncycles",
+      "url": "https://earncycles.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-11-29T14:07:10.819Z"
+    },
     "14": {
       "name": "TimmyTime Faucet",
       "url": "https://timmytimefaucet.online/?r=jixexmkw",
@@ -881,5 +889,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-29T07:46:02.590Z"
+  "last_updated": "2026-11-29T14:07:10.819Z"
 }
