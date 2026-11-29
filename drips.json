@@ -119,11 +119,11 @@
     },
     "13": {
       "name": "earncycles",
-      "url": "https://earncycles.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-11-29T14:07:10.819Z"
+      "url": "https://earncycles.site/",
+      "reward": "0.0003",
+      "coin": "USDT",
+      "minutes": 1,
+      "_updated_at": "2026-11-29T14:10:08.534Z"
     },
     "14": {
       "name": "TimmyTime Faucet",
@@ -947,5 +947,5 @@
     "8",
     "13"
   ],
-  "last_updated": "2026-11-29T14:09:09.860Z"
+  "last_updated": "2026-11-29T14:10:08.534Z"
 }
