@@ -141,6 +141,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T10:59:23.334Z"
     },
+    "16": {
+      "name": "Cool Faucet.site",
+      "url": "https://coolfaucetsite.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-11-29T20:19:20.045Z"
+    },
     "17": {
       "name": "Bestfaucet -Melhores Ofertas",
       "url": "https://bestfaucet.site/?r=zjvg92ts",
@@ -947,5 +955,5 @@
     "8",
     "13"
   ],
-  "last_updated": "2026-11-29T14:10:08.534Z"
+  "last_updated": "2026-11-29T20:19:20.045Z"
 }
