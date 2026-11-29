@@ -181,11 +181,11 @@
     },
     "20": {
       "name": "Dwes",
-      "url": "https://dwes.space",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-11-29T20:21:49.457Z"
+      "url": "https://dwes.space/",
+      "reward": "0.001",
+      "coin": "USDT",
+      "minutes": 60,
+      "_updated_at": "2026-11-29T20:23:00.425Z"
     },
     "21": {
       "name": "Arcade2Cash",
@@ -905,5 +905,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-29T20:21:49.457Z"
+  "last_updated": "2026-11-29T20:23:00.425Z"
 }
