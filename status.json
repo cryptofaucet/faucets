@@ -147,11 +147,11 @@
     },
     "16": {
       "name": "Cool Faucet.site",
-      "url": "https://coolfaucetsite.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-11-29T20:19:20.045Z"
+      "url": "https://coolfaucetsite.site/?r=cr5a38hz",
+      "reward": "0.00000001",
+      "coin": "BTC",
+      "minutes": 20,
+      "_updated_at": "2026-11-29T20:20:56.399Z"
     },
     "17": {
       "name": "Bestfaucet -Melhores Ofertas",
@@ -897,5 +897,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-29T20:19:20.045Z"
+  "last_updated": "2026-11-29T20:20:56.399Z"
 }
