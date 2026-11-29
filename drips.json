@@ -78,6 +78,14 @@
       "minutes": 5,
       "_updated_at": "2026-11-17T10:56:48.428Z"
     },
+    "8": {
+      "name": "CRYPTO GEM",
+      "url": "https://cryptogem.space",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-11-29T07:41:19.186Z"
+    },
     "9": {
       "name": "InstantFP",
       "url": "https://instantfp.site/",
@@ -930,5 +938,5 @@
     "92",
     "11"
   ],
-  "last_updated": "2026-11-28T13:22:47.479Z"
+  "last_updated": "2026-11-29T07:41:19.186Z"
 }
