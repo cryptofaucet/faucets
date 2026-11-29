@@ -80,11 +80,11 @@
     },
     "8": {
       "name": "CRYPTO GEM",
-      "url": "https://cryptogem.space",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-11-29T07:41:19.186Z"
+      "url": "https://cryptogem.space/?r=7tyvht3h",
+      "reward": "0.00000050",
+      "coin": "LTC",
+      "minutes": 1,
+      "_updated_at": "2026-11-29T07:42:12.844Z"
     },
     "9": {
       "name": "InstantFP",
@@ -939,5 +939,5 @@
     "11",
     "8"
   ],
-  "last_updated": "2026-11-29T07:41:42.194Z"
+  "last_updated": "2026-11-29T07:42:12.844Z"
 }
