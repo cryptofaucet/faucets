@@ -248,11 +248,11 @@
     },
     "29": {
       "name": "UBC1",
-      "url": "https://ubc1.online",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-11-30T15:11:14.025Z"
+      "url": "https://ubc1.online/?r=a6xajszb",
+      "reward": "0.000001",
+      "coin": "SOL",
+      "minutes": 4800,
+      "_updated_at": "2026-11-30T15:12:35.686Z"
     },
     "30": {
       "name": "BitLoot.ee | Crypto Rewards",
@@ -1002,5 +1002,5 @@
     "26",
     "29"
   ],
-  "last_updated": "2026-11-30T15:11:54.555Z"
+  "last_updated": "2026-11-30T15:12:35.686Z"
 }
