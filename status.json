@@ -255,6 +255,14 @@
       "_updated_at": "2026-11-17T11:05:29.506Z",
       "vip": true
     },
+    "29": {
+      "name": "UBC1",
+      "url": "https://ubc1.online",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-11-30T15:11:14.025Z"
+    },
     "30": {
       "name": "BitLoot.ee | Crypto Rewards",
       "url": "https://bitloot.ee/?r=hhv9v6i6",
@@ -930,5 +938,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-30T15:10:44.256Z"
+  "last_updated": "2026-11-30T15:11:14.025Z"
 }
