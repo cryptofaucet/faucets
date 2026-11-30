@@ -229,6 +229,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-18T13:18:15.801Z"
     },
+    "26": {
+      "name": "Diamond Ring",
+      "url": "https://diamondring.lol",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-11-30T15:09:56.701Z"
+    },
     "27": {
       "name": "Planet Faucet",
       "url": "https://planetfaucet.com/?r=8up9d3v5",
@@ -922,5 +930,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-30T09:42:01.424Z"
+  "last_updated": "2026-11-30T15:09:56.701Z"
 }
