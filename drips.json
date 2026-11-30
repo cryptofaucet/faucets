@@ -18,7 +18,8 @@
     "CryptoVibe (faucet56)",
     "CRYPTOADPAY (faucet74)",
     "WC FAUCET (faucet81)",
-    "BetCrypto Platform (faucet92)"
+    "BetCrypto Platform (faucet92)",
+    "Arcade2Cash (faucet21)"
   ],
   "faucet_settings": {
     "1": {
@@ -983,5 +984,5 @@
     "22",
     "24"
   ],
-  "last_updated": "2026-11-30T08:53:29.069Z"
+  "last_updated": "2026-11-30T09:42:01.424Z"
 }
