@@ -568,10 +568,10 @@
     "73": {
       "name": "Arena Faucet",
       "url": "https://arenafaucet.site/?r=dafke2ik",
-      "reward": "0.00000001",
-      "coin": "BTC",
-      "minutes": 5,
-      "_updated_at": "2026-11-22T06:51:43.229Z"
+      "reward": "0.0001",
+      "coin": "USDT",
+      "minutes": 1,
+      "_updated_at": "2026-12-01T06:01:19.735Z"
     },
     "74": {
       "name": "CRYPTOADPAY",
@@ -925,5 +925,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-01T06:00:54.532Z"
+  "last_updated": "2026-12-01T06:01:19.735Z"
 }
