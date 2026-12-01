@@ -519,10 +519,10 @@
     "65": {
       "name": "pkfaucet Instant withdrawal site",
       "url": "https://pkfaucet.top/",
-      "reward": "0.00005",
+      "reward": "0.00000001",
       "coin": "USDT",
       "minutes": 1,
-      "_updated_at": "2026-11-25T08:10:58.338Z"
+      "_updated_at": "2026-12-01T05:54:05.907Z"
     },
     "66": {
       "name": "LTC new",
@@ -933,5 +933,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-01T05:44:25.827Z"
+  "last_updated": "2026-12-01T05:54:05.907Z"
 }
