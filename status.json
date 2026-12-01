@@ -316,11 +316,11 @@
     },
     "36": {
       "name": "freeusdt faucet",
-      "url": "https://faucet.freeusdt.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-01T04:57:41.645Z"
+      "url": "https://faucet.freeusdt.site/",
+      "reward": "0.00001000",
+      "coin": "USDT",
+      "minutes": 5,
+      "_updated_at": "2026-12-01T05:00:13.412Z"
     },
     "38": {
       "name": "Earnfree",
@@ -946,5 +946,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-01T04:57:41.645Z"
+  "last_updated": "2026-12-01T05:00:13.412Z"
 }
