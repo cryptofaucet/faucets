@@ -21,7 +21,8 @@
     "BetCrypto Platform (faucet92)",
     "Arcade2Cash (faucet21)",
     "CRYPTO GEM (faucet8)",
-    "Dogecoin drip (faucet48)"
+    "Dogecoin drip (faucet48)",
+    "bitcofy (faucet54)"
   ],
   "faucet_settings": {
     "1": {
@@ -939,5 +940,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-01T05:31:03.615Z"
+  "last_updated": "2026-12-01T05:34:29.453Z"
 }
