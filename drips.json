@@ -21,7 +21,8 @@
     "bitcofy (faucet54)",
     "Adptc (faucet59)",
     "BeezyPay (faucet61)",
-    "pkfaucet Instant withdrawal site (faucet65)"
+    "pkfaucet Instant withdrawal site (faucet65)",
+    "EgoFaucet (faucet99)"
   ],
   "faucet_settings": {
     "1": {
@@ -986,5 +987,5 @@
     "29",
     "36"
   ],
-  "last_updated": "2026-12-01T06:11:38.905Z"
+  "last_updated": "2026-12-01T06:14:53.317Z"
 }
