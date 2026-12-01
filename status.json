@@ -19,7 +19,8 @@
     "CRYPTOADPAY (faucet74)",
     "WC FAUCET (faucet81)",
     "BetCrypto Platform (faucet92)",
-    "Arcade2Cash (faucet21)"
+    "Arcade2Cash (faucet21)",
+    "CRYPTO GEM (faucet8)"
   ],
   "faucet_settings": {
     "1": {
@@ -946,5 +947,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-01T05:00:13.412Z"
+  "last_updated": "2026-12-01T05:09:54.406Z"
 }
