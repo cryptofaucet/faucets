@@ -23,7 +23,8 @@
     "Dogecoin drip (faucet48)",
     "bitcofy (faucet54)",
     "Adptc (faucet59)",
-    "BeezyPay (faucet61)"
+    "BeezyPay (faucet61)",
+    "pkfaucet Instant withdrawal site (faucet65)"
   ],
   "faucet_settings": {
     "1": {
@@ -933,5 +934,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-01T05:54:05.907Z"
+  "last_updated": "2026-12-01T05:56:06.464Z"
 }
