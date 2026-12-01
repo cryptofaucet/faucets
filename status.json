@@ -247,15 +247,6 @@
       "_updated_at": "2026-11-17T11:05:01.201Z",
       "vip": true
     },
-    "28": {
-      "name": "Cryptogreen",
-      "url": "https://cryptogreen.site/?r=ypypjsu2",
-      "reward": "0.0001",
-      "coin": "USDT",
-      "minutes": 30,
-      "_updated_at": "2026-11-17T11:05:29.506Z",
-      "vip": true
-    },
     "29": {
       "name": "UBC1",
       "url": "https://ubc1.online/?r=a6xajszb",
@@ -947,5 +938,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-01T05:09:54.406Z"
+  "last_updated": "2026-12-01T05:21:05.646Z"
 }
