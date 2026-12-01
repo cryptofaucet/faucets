@@ -667,10 +667,10 @@
     "92": {
       "name": "BetCrypto Platform",
       "url": "https://betcrypto.top/",
-      "reward": "0.001",
+      "reward": "0.00001",
       "coin": "USDC",
-      "minutes": 1440,
-      "_updated_at": "2026-11-25T08:28:01.386Z"
+      "minutes": 1,
+      "_updated_at": "2026-12-01T06:11:38.905Z"
     },
     "94": {
       "name": "joy-dream",
@@ -986,5 +986,5 @@
     "29",
     "36"
   ],
-  "last_updated": "2026-12-01T06:11:15.618Z"
+  "last_updated": "2026-12-01T06:11:38.905Z"
 }
