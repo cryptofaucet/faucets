@@ -314,6 +314,14 @@
       "_updated_at": "2026-11-17T11:08:40.849Z",
       "vip": true
     },
+    "36": {
+      "name": "freeusdt faucet",
+      "url": "https://faucet.freeusdt.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-01T04:57:41.645Z"
+    },
     "38": {
       "name": "Earnfree",
       "url": "https://earnfree.site/",
@@ -938,5 +946,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-11-30T15:12:35.686Z"
+  "last_updated": "2026-12-01T04:57:41.645Z"
 }
