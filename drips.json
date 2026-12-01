@@ -22,7 +22,8 @@
     "CRYPTO GEM (faucet8)",
     "Dogecoin drip (faucet48)",
     "bitcofy (faucet54)",
-    "Adptc (faucet59)"
+    "Adptc (faucet59)",
+    "BeezyPay (faucet61)"
   ],
   "faucet_settings": {
     "1": {
@@ -996,5 +997,5 @@
     "29",
     "36"
   ],
-  "last_updated": "2026-12-01T05:36:32.958Z"
+  "last_updated": "2026-12-01T05:44:25.827Z"
 }
