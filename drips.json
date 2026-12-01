@@ -716,10 +716,10 @@
     "99": {
       "name": "EgoFaucet",
       "url": "https://egofaucet.com/?r=63sgqbbn",
-      "reward": "0.00000119",
-      "coin": "SOL",
+      "reward": "0.0001",
+      "coin": "USDT",
       "minutes": 3,
-      "_updated_at": "2026-11-22T07:16:05.945Z"
+      "_updated_at": "2026-12-01T06:15:33.544Z"
     },
     "100": {
       "name": "StarFaucet - FREE USDT",
@@ -987,5 +987,5 @@
     "29",
     "36"
   ],
-  "last_updated": "2026-12-01T06:14:53.317Z"
+  "last_updated": "2026-12-01T06:15:33.544Z"
 }
