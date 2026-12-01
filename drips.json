@@ -22,7 +22,8 @@
     "Adptc (faucet59)",
     "BeezyPay (faucet61)",
     "pkfaucet Instant withdrawal site (faucet65)",
-    "EgoFaucet (faucet99)"
+    "EgoFaucet (faucet99)",
+    "FinalRound1903 (faucet119)"
   ],
   "faucet_settings": {
     "1": {
@@ -987,5 +988,5 @@
     "29",
     "36"
   ],
-  "last_updated": "2026-12-01T06:15:33.544Z"
+  "last_updated": "2026-12-01T06:21:57.596Z"
 }
