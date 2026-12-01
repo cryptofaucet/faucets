@@ -534,14 +534,6 @@
       "_updated_at": "2026-11-15T21:50:41.574Z",
       "vip": true
     },
-    "67": {
-      "name": "TakeLtc",
-      "url": "https://takeltc.site/?r=py7xwkd2",
-      "reward": "0.000002",
-      "coin": "LTC",
-      "minutes": 15,
-      "_updated_at": "2026-11-17T11:22:09.470Z"
-    },
     "68": {
       "name": "Brazas Earn",
       "url": "https://bbux.net/?r=qdtjp9xz",
@@ -934,5 +926,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-01T05:56:06.464Z"
+  "last_updated": "2026-12-01T05:56:30.999Z"
 }
