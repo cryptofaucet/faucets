@@ -239,14 +239,6 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T11:05:01.201Z"
     },
-    "28": {
-      "name": "Cryptogreen",
-      "url": "https://cryptogreen.site/?r=ypypjsu2",
-      "reward": "0.0001",
-      "coin": "USDT",
-      "minutes": 30,
-      "_updated_at": "2026-11-17T11:05:29.506Z"
-    },
     "29": {
       "name": "UBC1",
       "url": "https://ubc1.online/?r=a6xajszb",
@@ -923,7 +915,6 @@
     "21",
     "25",
     "27",
-    "28",
     "30",
     "32",
     "33",
@@ -1012,5 +1003,5 @@
     "29",
     "36"
   ],
-  "last_updated": "2026-12-01T05:09:54.406Z"
+  "last_updated": "2026-12-01T05:21:05.646Z"
 }
