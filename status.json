@@ -318,7 +318,7 @@
       "coin": "USDT",
       "minutes": 5,
       "_updated_at": "2026-11-17T11:08:40.849Z",
-      "vip": true
+      "vip": false
     },
     "36": {
       "name": "freeusdt faucet",
@@ -961,5 +961,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:29:51.781Z"
+  "last_updated": "2026-12-02T12:30:26.877Z"
 }
