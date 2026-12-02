@@ -25,7 +25,8 @@
     "Treasure Faucet (faucet11)",
     "Faas Faucet (faucet25)",
     "BetCrypto Platform (faucet92)",
-    "Fun Faucet (faucet96)"
+    "Fun Faucet (faucet96)",
+    "coin-drip.com (faucet130)"
   ],
   "faucet_settings": {
     "1": {
@@ -960,5 +961,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:24:52.918Z"
+  "last_updated": "2026-12-02T12:25:51.820Z"
 }
