@@ -831,7 +831,7 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-10T17:37:42.006Z",
-      "vip": true
+      "vip": false
     },
     "107": {
       "name": "Play Games and earn",
@@ -960,5 +960,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:19:29.974Z"
+  "last_updated": "2026-12-02T12:19:52.173Z"
 }
