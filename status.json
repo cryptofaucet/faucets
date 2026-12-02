@@ -24,7 +24,8 @@
     "pkfaucet Instant withdrawal site (faucet65)",
     "EgoFaucet (faucet99)",
     "FinalRound1903 (faucet119)",
-    "Treasure Faucet (faucet11)"
+    "Treasure Faucet (faucet11)",
+    "Faas Faucet (faucet25)"
   ],
   "faucet_settings": {
     "1": {
@@ -966,5 +967,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T11:33:58.310Z"
+  "last_updated": "2026-12-02T11:34:05.573Z"
 }
