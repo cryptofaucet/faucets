@@ -222,10 +222,10 @@
     "25": {
       "name": "Faas Faucet",
       "url": "https://faas.farazfaucets.com/?r=uxrskeir",
-      "reward": "1",
+      "reward": "0.01",
       "coin": "PEPE",
       "minutes": 1,
-      "_updated_at": "2026-11-18T13:18:15.801Z"
+      "_updated_at": "2026-12-02T11:33:58.310Z"
     },
     "26": {
       "name": "Diamond Ring",
@@ -1030,5 +1030,5 @@
     "36",
     "5"
   ],
-  "last_updated": "2026-12-02T11:32:38.315Z"
+  "last_updated": "2026-12-02T11:33:58.310Z"
 }
