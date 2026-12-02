@@ -941,7 +941,7 @@
       "coin": "PEPE",
       "minutes": 3,
       "_updated_at": "2026-11-15T22:22:30.023Z",
-      "vip": true
+      "vip": false
     },
     "130": {
       "name": "coin-drip.com",
@@ -960,5 +960,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:23:55.743Z"
+  "last_updated": "2026-12-02T12:24:52.918Z"
 }
