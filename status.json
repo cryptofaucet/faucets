@@ -695,7 +695,7 @@
       "coin": "USDT",
       "minutes": 5,
       "_updated_at": "2026-11-17T11:31:54.410Z",
-      "vip": false
+      "vip": true
     },
     "89": {
       "name": "Drips Faucet",
@@ -958,5 +958,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:10:54.891Z"
+  "last_updated": "2026-12-02T12:10:58.084Z"
 }
