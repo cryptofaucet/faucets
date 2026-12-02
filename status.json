@@ -376,7 +376,7 @@
       "coin": "LTC",
       "minutes": 1,
       "_updated_at": "2026-12-02T11:45:49.809Z",
-      "vip": true
+      "vip": false
     },
     "43": {
       "name": "luckfaucet",
@@ -961,5 +961,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:30:51.253Z"
+  "last_updated": "2026-12-02T12:31:11.911Z"
 }
