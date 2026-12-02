@@ -23,7 +23,8 @@
     "BeezyPay (faucet61)",
     "pkfaucet Instant withdrawal site (faucet65)",
     "EgoFaucet (faucet99)",
-    "FinalRound1903 (faucet119)"
+    "FinalRound1903 (faucet119)",
+    "Treasure Faucet (faucet11)"
   ],
   "faucet_settings": {
     "1": {
@@ -965,5 +966,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T11:23:37.978Z"
+  "last_updated": "2026-12-02T11:24:58.103Z"
 }
