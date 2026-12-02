@@ -466,6 +466,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-22T06:20:39.625Z"
     },
+    "56": {
+      "name": "Gingerfaucet",
+      "url": "https://gingerfaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-02T11:23:27.255Z"
+    },
     "57": {
       "name": "clickClaims",
       "url": "https://clickclaims.online/",
@@ -1013,5 +1021,5 @@
     "36",
     "5"
   ],
-  "last_updated": "2026-12-02T11:23:15.177Z"
+  "last_updated": "2026-12-02T11:23:27.255Z"
 }
