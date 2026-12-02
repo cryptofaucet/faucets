@@ -914,7 +914,7 @@
       "coin": "LTC",
       "minutes": 15,
       "_updated_at": "2026-11-10T00:07:08.336Z",
-      "vip": true
+      "vip": false
     },
     "124": {
       "name": "BTC Rat - 1 Sat. every 5 mins",
@@ -960,5 +960,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:23:47.579Z"
+  "last_updated": "2026-12-02T12:23:55.743Z"
 }
