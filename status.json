@@ -13,7 +13,6 @@
     "ClaudeFaucet (faucet3)",
     "TimmyTime Faucet (faucet14)",
     "BitEarnix (faucet4)",
-    "CRYPTOADPAY (faucet74)",
     "WC FAUCET (faucet81)",
     "Arcade2Cash (faucet21)",
     "CRYPTO GEM (faucet8)",
@@ -614,14 +613,6 @@
       "minutes": 1,
       "_updated_at": "2026-12-01T06:01:19.735Z"
     },
-    "74": {
-      "name": "CRYPTOADPAY",
-      "url": "https://cryptoadpay.com/?r=kmszjd76",
-      "reward": "0.0001",
-      "coin": "USDT",
-      "minutes": 1,
-      "_updated_at": "2026-11-22T06:52:19.218Z"
-    },
     "75": {
       "name": "KingsXstation",
       "url": "https://kingsxstation.site/",
@@ -966,5 +957,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T11:58:53.094Z"
+  "last_updated": "2026-12-02T12:03:31.523Z"
 }
