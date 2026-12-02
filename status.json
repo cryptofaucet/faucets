@@ -805,7 +805,7 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-10T17:31:47.941Z",
-      "vip": true
+      "vip": false
     },
     "104": {
       "name": "Pythagore-USDT",
@@ -960,5 +960,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:14:27.143Z"
+  "last_updated": "2026-12-02T12:18:30.558Z"
 }
