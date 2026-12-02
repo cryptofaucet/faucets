@@ -367,7 +367,7 @@
       "coin": "USDT",
       "minutes": 5,
       "_updated_at": "2026-11-17T11:11:08.280Z",
-      "vip": false
+      "vip": true
     },
     "42": {
       "name": "liteClaim",
@@ -961,5 +961,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:30:41.901Z"
+  "last_updated": "2026-12-02T12:30:51.253Z"
 }
