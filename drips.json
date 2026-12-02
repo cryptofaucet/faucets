@@ -246,11 +246,11 @@
     },
     "28": {
       "name": "Tukone",
-      "url": "https://tukone.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-02T11:07:49.486Z"
+      "url": "https://tukone.site/",
+      "reward": "0.00000001",
+      "coin": "BTC",
+      "minutes": 5,
+      "_updated_at": "2026-12-02T11:37:33.152Z"
     },
     "29": {
       "name": "UBC1",
@@ -1032,5 +1032,5 @@
     "5",
     "28"
   ],
-  "last_updated": "2026-12-02T11:36:57.880Z"
+  "last_updated": "2026-12-02T11:37:33.152Z"
 }
