@@ -19,7 +19,6 @@
     "CRYPTO GEM (faucet8)",
     "Dogecoin drip (faucet48)",
     "bitcofy (faucet54)",
-    "Adptc (faucet59)",
     "BeezyPay (faucet61)",
     "pkfaucet Instant withdrawal site (faucet65)",
     "EgoFaucet (faucet99)",
@@ -967,5 +966,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T11:54:24.351Z"
+  "last_updated": "2026-12-02T11:56:01.805Z"
 }
