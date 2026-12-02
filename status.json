@@ -932,7 +932,7 @@
       "coin": "DOGE",
       "minutes": 5,
       "_updated_at": "2026-11-28T13:22:47.479Z",
-      "vip": true
+      "vip": false
     },
     "126": {
       "name": "Bountro PEPE Faucet",
@@ -960,5 +960,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:22:09.324Z"
+  "last_updated": "2026-12-02T12:23:47.579Z"
 }
