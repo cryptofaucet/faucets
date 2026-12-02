@@ -87,7 +87,7 @@
       "coin": "BTC",
       "minutes": 5,
       "_updated_at": "2026-11-17T10:56:48.428Z",
-      "vip": true
+      "vip": false
     },
     "8": {
       "name": "CRYPTO GEM",
@@ -961,5 +961,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:25:51.820Z"
+  "last_updated": "2026-12-02T12:27:01.162Z"
 }
