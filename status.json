@@ -458,7 +458,7 @@
       "coin": "DOGE",
       "minutes": 1,
       "_updated_at": "2026-11-09T23:28:06.352Z",
-      "vip": true
+      "vip": false
     },
     "53": {
       "name": "Bitcoplay - Earn Online",
@@ -961,5 +961,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:31:11.911Z"
+  "last_updated": "2026-12-02T12:31:56.863Z"
 }
