@@ -242,6 +242,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T11:05:01.201Z"
     },
+    "28": {
+      "name": "Tukone",
+      "url": "https://tukone.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-02T11:07:49.486Z"
+    },
     "29": {
       "name": "UBC1",
       "url": "https://ubc1.online/?r=a6xajszb",
@@ -988,5 +996,5 @@
     "29",
     "36"
   ],
-  "last_updated": "2026-12-01T06:21:57.596Z"
+  "last_updated": "2026-12-02T11:07:49.486Z"
 }
