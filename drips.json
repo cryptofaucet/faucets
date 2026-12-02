@@ -514,6 +514,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T11:19:22.984Z"
     },
+    "62": {
+      "name": "balalove",
+      "url": "https://balalove.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-02T11:23:37.978Z"
+    },
     "63": {
       "name": "Cro Faucet",
       "url": "https://crofaucet.site/?r=jmmmc5ey",
@@ -1021,5 +1029,5 @@
     "36",
     "5"
   ],
-  "last_updated": "2026-12-02T11:23:27.255Z"
+  "last_updated": "2026-12-02T11:23:37.978Z"
 }
