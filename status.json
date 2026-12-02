@@ -218,7 +218,7 @@
       "coin": "LTC",
       "minutes": 1,
       "_updated_at": "2026-12-02T11:32:38.315Z",
-      "vip": true
+      "vip": false
     },
     "24": {
       "name": "Time5225",
@@ -961,5 +961,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:28:29.789Z"
+  "last_updated": "2026-12-02T12:28:55.771Z"
 }
