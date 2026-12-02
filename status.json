@@ -620,7 +620,7 @@
       "coin": "DASH",
       "minutes": 5,
       "_updated_at": "2026-11-15T21:59:40.226Z",
-      "vip": true
+      "vip": false
     },
     "78": {
       "name": "Tron unlimited! Top TRX..",
@@ -957,5 +957,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:08:51.857Z"
+  "last_updated": "2026-12-02T12:08:57.686Z"
 }
