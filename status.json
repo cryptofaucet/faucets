@@ -840,7 +840,7 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-10T17:38:47.472Z",
-      "vip": true
+      "vip": false
     },
     "111": {
       "name": "Feyflash",
@@ -960,5 +960,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:19:52.173Z"
+  "last_updated": "2026-12-02T12:20:08.547Z"
 }
