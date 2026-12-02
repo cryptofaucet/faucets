@@ -678,7 +678,7 @@
       "coin": "TRX",
       "minutes": 5,
       "_updated_at": "2026-11-10T16:54:33.939Z",
-      "vip": true
+      "vip": false
     },
     "87": {
       "name": "LAGFAUCET",
@@ -957,5 +957,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:03:31.523Z"
+  "last_updated": "2026-12-02T12:08:51.857Z"
 }
