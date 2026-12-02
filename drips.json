@@ -470,11 +470,11 @@
     },
     "56": {
       "name": "Gingerfaucet",
-      "url": "https://gingerfaucet.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-02T11:23:27.255Z"
+      "url": "https://gingerfaucet.site/",
+      "reward": "0.000005",
+      "coin": "LTC",
+      "minutes": 1,
+      "_updated_at": "2026-12-02T11:54:24.351Z"
     },
     "57": {
       "name": "clickClaims",
@@ -1036,5 +1036,5 @@
     "44",
     "56"
   ],
-  "last_updated": "2026-12-02T11:53:58.802Z"
+  "last_updated": "2026-12-02T11:54:24.351Z"
 }
