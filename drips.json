@@ -23,7 +23,8 @@
     "EgoFaucet (faucet99)",
     "FinalRound1903 (faucet119)",
     "Treasure Faucet (faucet11)",
-    "Faas Faucet (faucet25)"
+    "Faas Faucet (faucet25)",
+    "BetCrypto Platform (faucet92)"
   ],
   "faucet_settings": {
     "1": {
@@ -1026,5 +1027,5 @@
     "56",
     "62"
   ],
-  "last_updated": "2026-12-02T12:03:31.523Z"
+  "last_updated": "2026-12-02T12:12:33.205Z"
 }
