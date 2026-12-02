@@ -383,6 +383,14 @@
       "minutes": 10,
       "_updated_at": "2026-11-20T06:10:02.053Z"
     },
+    "44": {
+      "name": "Auto Crypto",
+      "url": "https://auto-crypto.click",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-02T11:23:15.177Z"
+    },
     "45": {
       "name": "CryptoGravy",
       "url": "https://cryptogravy.site/?r=b5ar92nx",
@@ -941,5 +949,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T11:23:03.925Z"
+  "last_updated": "2026-12-02T11:23:15.177Z"
 }
