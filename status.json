@@ -822,7 +822,7 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-10T17:36:44.277Z",
-      "vip": true
+      "vip": false
     },
     "106": {
       "name": "faucetguy - Ultimate faucet",
@@ -960,5 +960,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:18:30.558Z"
+  "last_updated": "2026-12-02T12:19:29.974Z"
 }
