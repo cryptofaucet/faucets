@@ -576,6 +576,14 @@
       "_updated_at": "2026-11-15T21:50:41.574Z",
       "vip": true
     },
+    "67": {
+      "name": "CryptoMania",
+      "url": "https://cryptomania.vip",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-03T13:46:06.528Z"
+    },
     "68": {
       "name": "Brazas Earn",
       "url": "https://bbux.net/?r=qdtjp9xz",
@@ -961,5 +969,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-02T12:32:06.222Z"
+  "last_updated": "2026-12-03T13:46:06.528Z"
 }
