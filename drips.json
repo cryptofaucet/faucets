@@ -575,11 +575,11 @@
     },
     "69": {
       "name": "Faucet Claimer",
-      "url": "https://faucetclaimer.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-03T13:50:10.820Z"
+      "url": "https://faucetclaimer.site/",
+      "reward": "0.000001",
+      "coin": "USDT",
+      "minutes": 5,
+      "_updated_at": "2026-12-03T13:50:47.021Z"
     },
     "70": {
       "name": "DarthBatonfaucet",
@@ -1046,5 +1046,5 @@
     "62",
     "67"
   ],
-  "last_updated": "2026-12-03T13:50:10.820Z"
+  "last_updated": "2026-12-03T13:50:47.021Z"
 }
