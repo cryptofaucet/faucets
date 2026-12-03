@@ -559,11 +559,11 @@
     },
     "67": {
       "name": "CryptoMania",
-      "url": "https://cryptomania.vip",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-03T13:46:06.528Z"
+      "url": "https://cryptomania.vip/",
+      "reward": "0.1",
+      "coin": "DOGE",
+      "minutes": 60,
+      "_updated_at": "2026-12-03T13:46:54.625Z"
     },
     "68": {
       "name": "Brazas Earn",
@@ -1038,5 +1038,5 @@
     "62",
     "67"
   ],
-  "last_updated": "2026-12-03T13:46:27.173Z"
+  "last_updated": "2026-12-03T13:46:54.625Z"
 }
