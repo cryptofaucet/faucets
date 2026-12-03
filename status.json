@@ -592,6 +592,14 @@
       "minutes": 60,
       "_updated_at": "2026-11-17T11:22:41.851Z"
     },
+    "69": {
+      "name": "Faucet Claimer",
+      "url": "https://faucetclaimer.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-03T13:50:10.820Z"
+    },
     "70": {
       "name": "DarthBatonfaucet",
       "url": "https://darthbatonfaucet.site/",
@@ -969,5 +977,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-03T13:46:54.625Z"
+  "last_updated": "2026-12-03T13:50:10.820Z"
 }
