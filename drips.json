@@ -457,10 +457,10 @@
     "55": {
       "name": "BitClaims",
       "url": "https://bitclaims.online/?r=gra3em2q",
-      "reward": "0.0000018",
+      "reward": "0.000001",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-02T11:53:26.610Z"
+      "_updated_at": "2026-12-04T12:37:29.371Z"
     },
     "56": {
       "name": "Gingerfaucet",
@@ -1039,5 +1039,5 @@
     "67",
     "69"
   ],
-  "last_updated": "2026-12-04T12:29:29.785Z"
+  "last_updated": "2026-12-04T12:37:29.371Z"
 }
