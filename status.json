@@ -30,7 +30,8 @@
     "Gingerfaucet (faucet56)",
     "Ifaucet (faucet58)",
     "balalove (faucet62)",
-    "Faucet Claimer (faucet69)"
+    "Faucet Claimer (faucet69)",
+    "Drips Faucet (faucet89)"
   ],
   "faucet_settings": {
     "1": {
@@ -964,5 +965,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T13:17:02.073Z"
+  "last_updated": "2026-12-04T13:22:09.676Z"
 }
