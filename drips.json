@@ -617,6 +617,14 @@
       "minutes": 1,
       "_updated_at": "2026-12-01T06:01:19.735Z"
     },
+    "74": {
+      "name": "CoinSip",
+      "url": "https://coinsip.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-04T13:50:17.060Z"
+    },
     "75": {
       "name": "KingsXstation",
       "url": "https://kingsxstation.site/",
@@ -1034,5 +1042,5 @@
     "69",
     "24"
   ],
-  "last_updated": "2026-12-04T13:49:52.585Z"
+  "last_updated": "2026-12-04T13:50:17.060Z"
 }
