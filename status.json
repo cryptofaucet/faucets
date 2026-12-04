@@ -638,11 +638,11 @@
     },
     "74": {
       "name": "CoinSip",
-      "url": "https://coinsip.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-04T13:50:17.060Z"
+      "url": "https://coinsip.site/?r=6vei8d24",
+      "reward": "0.00969884",
+      "coin": "DOGE",
+      "minutes": 15,
+      "_updated_at": "2026-12-04T13:51:36.970Z"
     },
     "75": {
       "name": "KingsXstation",
@@ -971,5 +971,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T13:50:17.060Z"
+  "last_updated": "2026-12-04T13:51:36.970Z"
 }
