@@ -27,7 +27,8 @@
     "Fun Faucet (faucet96)",
     "coin-drip.com (faucet130)",
     "FaucetFun (faucet1)",
-    "Gimme Crypto (faucet40)"
+    "Gimme Crypto (faucet40)",
+    "Gingerfaucet (faucet56)"
   ],
   "faucet_settings": {
     "1": {
@@ -1039,5 +1040,5 @@
     "67",
     "69"
   ],
-  "last_updated": "2026-12-04T12:37:29.371Z"
+  "last_updated": "2026-12-04T12:37:57.701Z"
 }
