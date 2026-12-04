@@ -653,6 +653,14 @@
       "_updated_at": "2026-11-15T21:59:40.226Z",
       "vip": false
     },
+    "76": {
+      "name": "Ethiomi faucet",
+      "url": "https://ethiomi.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-04T18:36:26.002Z"
+    },
     "78": {
       "name": "Tron unlimited! Top TRX..",
       "url": "https://123faucet.com/?r=kvzm25ur",
@@ -971,5 +979,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T13:51:36.970Z"
+  "last_updated": "2026-12-04T18:36:26.002Z"
 }
