@@ -655,11 +655,11 @@
     },
     "76": {
       "name": "Ethiomi faucet",
-      "url": "https://ethiomi.com",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-04T18:36:26.002Z"
+      "url": "https://ethiomi.com/",
+      "reward": "0.00001",
+      "coin": "TRX",
+      "minutes": 5,
+      "_updated_at": "2026-12-04T18:37:06.017Z"
     },
     "78": {
       "name": "Tron unlimited! Top TRX..",
@@ -979,5 +979,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T18:36:26.002Z"
+  "last_updated": "2026-12-04T18:37:06.017Z"
 }
