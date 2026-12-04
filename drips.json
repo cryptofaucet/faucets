@@ -26,7 +26,8 @@
     "BetCrypto Platform (faucet92)",
     "Fun Faucet (faucet96)",
     "coin-drip.com (faucet130)",
-    "FaucetFun (faucet1)"
+    "FaucetFun (faucet1)",
+    "Gimme Crypto (faucet40)"
   ],
   "faucet_settings": {
     "1": {
@@ -1038,5 +1039,5 @@
     "67",
     "69"
   ],
-  "last_updated": "2026-12-04T12:08:45.456Z"
+  "last_updated": "2026-12-04T12:29:29.785Z"
 }
