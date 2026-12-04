@@ -29,7 +29,8 @@
     "FaucetFun (faucet1)",
     "Gimme Crypto (faucet40)",
     "Gingerfaucet (faucet56)",
-    "Ifaucet (faucet58)"
+    "Ifaucet (faucet58)",
+    "balalove (faucet62)"
   ],
   "faucet_settings": {
     "1": {
@@ -1041,5 +1042,5 @@
     "67",
     "69"
   ],
-  "last_updated": "2026-12-04T12:39:31.694Z"
+  "last_updated": "2026-12-04T12:53:02.648Z"
 }
