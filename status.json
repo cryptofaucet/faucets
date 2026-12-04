@@ -19,7 +19,6 @@
     "Dogecoin drip (faucet48)",
     "bitcofy (faucet54)",
     "BeezyPay (faucet61)",
-    "EgoFaucet (faucet99)",
     "FinalRound1903 (faucet119)",
     "Faas Faucet (faucet25)",
     "BetCrypto Platform (faucet92)",
@@ -965,5 +964,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T13:27:37.450Z"
+  "last_updated": "2026-12-04T13:34:29.204Z"
 }
