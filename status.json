@@ -224,6 +224,14 @@
       "_updated_at": "2026-12-04T12:05:15.925Z",
       "vip": false
     },
+    "24": {
+      "name": "PulseFaucet",
+      "url": "https://pulsefaucet.space",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-04T13:49:06.125Z"
+    },
     "25": {
       "name": "Faas Faucet",
       "url": "https://faas.farazfaucets.com/?r=uxrskeir",
@@ -955,5 +963,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T13:44:54.281Z"
+  "last_updated": "2026-12-04T13:49:06.125Z"
 }
