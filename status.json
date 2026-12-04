@@ -764,10 +764,10 @@
     "97": {
       "name": "USDT Games",
       "url": "https://usdtgames.site/",
-      "reward": "0.0001",
+      "reward": "0.00000001",
       "coin": "USDT",
       "minutes": 60,
-      "_updated_at": "2026-11-10T17:26:37.316Z",
+      "_updated_at": "2026-12-04T13:27:37.450Z",
       "vip": true
     },
     "98": {
@@ -965,5 +965,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T13:26:34.693Z"
+  "last_updated": "2026-12-04T13:27:37.450Z"
 }
