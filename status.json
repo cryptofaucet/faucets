@@ -220,14 +220,6 @@
       "_updated_at": "2026-12-04T12:05:15.925Z",
       "vip": false
     },
-    "24": {
-      "name": "Time5225",
-      "url": "https://time2win.website/",
-      "reward": "0.00000300",
-      "coin": "SOL",
-      "minutes": 5,
-      "_updated_at": "2026-11-30T08:53:29.069Z"
-    },
     "25": {
       "name": "Faas Faucet",
       "url": "https://faas.farazfaucets.com/?r=uxrskeir",
@@ -977,5 +969,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T12:05:15.925Z"
+  "last_updated": "2026-12-04T12:05:39.273Z"
 }
