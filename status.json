@@ -920,15 +920,6 @@
       "_updated_at": "2026-11-10T00:07:08.336Z",
       "vip": false
     },
-    "124": {
-      "name": "BTC Rat - 1 Sat. every 5 mins",
-      "url": "https://btcrat.site/",
-      "reward": "0.00000105",
-      "coin": "LTC",
-      "minutes": 1,
-      "_updated_at": "2026-11-15T22:21:37.029Z",
-      "vip": false
-    },
     "125": {
       "name": "Web World FAUCETs",
       "url": "https://webworldfaucets.vip/?r=2ksib5hy",
@@ -964,5 +955,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T13:34:48.863Z"
+  "last_updated": "2026-12-04T13:44:54.281Z"
 }
