@@ -226,11 +226,11 @@
     },
     "24": {
       "name": "PulseFaucet",
-      "url": "https://pulsefaucet.space",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-04T13:49:06.125Z"
+      "url": "https://pulsefaucet.space/?r=4hywubh7",
+      "reward": "0.00000001",
+      "coin": "BTC",
+      "minutes": 10,
+      "_updated_at": "2026-12-04T13:49:52.585Z"
     },
     "25": {
       "name": "Faas Faucet",
@@ -963,5 +963,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-04T13:49:06.125Z"
+  "last_updated": "2026-12-04T13:49:52.585Z"
 }
