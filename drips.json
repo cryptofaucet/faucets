@@ -474,10 +474,10 @@
     "57": {
       "name": "clickClaims",
       "url": "https://clickclaims.online/",
-      "reward": "0.0000008",
+      "reward": "0.000001",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-11-22T06:22:20.543Z"
+      "_updated_at": "2026-12-04T12:38:39.122Z"
     },
     "58": {
       "name": "Ifaucet",
@@ -1040,5 +1040,5 @@
     "67",
     "69"
   ],
-  "last_updated": "2026-12-04T12:37:57.701Z"
+  "last_updated": "2026-12-04T12:38:39.122Z"
 }
