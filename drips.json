@@ -240,10 +240,10 @@
     "28": {
       "name": "Tukone",
       "url": "https://tukone.site/",
-      "reward": "0.00000001",
-      "coin": "BTC",
+      "reward": "0.00005",
+      "coin": "USDT",
       "minutes": 5,
-      "_updated_at": "2026-12-02T11:37:33.152Z"
+      "_updated_at": "2026-12-04T12:08:45.456Z"
     },
     "29": {
       "name": "UBC1",
@@ -1038,5 +1038,5 @@
     "67",
     "69"
   ],
-  "last_updated": "2026-12-04T12:05:39.273Z"
+  "last_updated": "2026-12-04T12:08:45.456Z"
 }
