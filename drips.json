@@ -29,7 +29,8 @@
     "Ifaucet (faucet58)",
     "balalove (faucet62)",
     "Faucet Claimer (faucet69)",
-    "Drips Faucet (faucet89)"
+    "Drips Faucet (faucet89)",
+    "Treasure Faucet (faucet11)"
   ],
   "faucet_settings": {
     "1": {
@@ -1050,5 +1051,5 @@
     "74",
     "76"
   ],
-  "last_updated": "2026-12-05T13:02:21.169Z"
+  "last_updated": "2026-12-05T13:10:14.774Z"
 }
