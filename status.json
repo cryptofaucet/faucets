@@ -103,10 +103,10 @@
     "10": {
       "name": "Bit Faucet",
       "url": "https://bitfaucet.offers4all.xyz/",
-      "reward": "0.00002",
+      "reward": "0.00004",
       "coin": "USDT",
       "minutes": 1,
-      "_updated_at": "2026-11-25T07:30:27.351Z"
+      "_updated_at": "2026-12-05T13:02:21.169Z"
     },
     "11": {
       "name": "Treasure Faucet",
@@ -978,5 +978,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-05T12:49:00.238Z"
+  "last_updated": "2026-12-05T13:02:21.169Z"
 }
