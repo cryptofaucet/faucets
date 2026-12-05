@@ -27,7 +27,8 @@
     "Drips Faucet (faucet89)",
     "Treasure Faucet (faucet11)",
     "instafaucet (faucet19)",
-    "Gems Faucet (faucet32)"
+    "Gems Faucet (faucet32)",
+    "EgoFaucet (faucet99)"
   ],
   "faucet_settings": {
     "1": {
@@ -960,5 +961,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-05T17:35:51.948Z"
+  "last_updated": "2026-12-05T17:41:51.427Z"
 }
