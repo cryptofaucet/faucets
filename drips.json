@@ -357,10 +357,10 @@
     "42": {
       "name": "liteClaim",
       "url": "https://liteclaim.online/",
-      "reward": "0.0000018",
+      "reward": "0.000001",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-02T11:45:49.809Z"
+      "_updated_at": "2026-12-05T13:47:46.208Z"
     },
     "43": {
       "name": "luckfaucet",
@@ -1052,5 +1052,5 @@
     "74",
     "76"
   ],
-  "last_updated": "2026-12-05T13:46:46.024Z"
+  "last_updated": "2026-12-05T13:47:46.208Z"
 }
