@@ -10,7 +10,6 @@
     "InstantFP (faucet9)",
     "BitPayu - Earn Free Crypto (faucet131)",
     "HichamFaucet (faucet15)",
-    "ClaudeFaucet (faucet3)",
     "TimmyTime Faucet (faucet14)",
     "BitEarnix (faucet4)",
     "WC FAUCET (faucet81)",
@@ -50,14 +49,6 @@
       "minutes": 25,
       "_updated_at": "2026-11-11T15:59:22.115Z",
       "vip": false
-    },
-    "3": {
-      "name": "ClaudeFaucet",
-      "url": "https://claudefaucet.site/",
-      "reward": "0.00000002",
-      "coin": "BTC",
-      "minutes": 60,
-      "_updated_at": "2026-11-15T21:00:44.718Z"
     },
     "4": {
       "name": "BitEarnix",
@@ -987,5 +978,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-05T12:41:23.410Z"
+  "last_updated": "2026-12-05T12:49:00.238Z"
 }
