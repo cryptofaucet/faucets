@@ -341,10 +341,10 @@
     "40": {
       "name": "Gimme Crypto",
       "url": "https://gimmecrypto.site/?r=tzedgs9x",
-      "reward": "0.00000004",
+      "reward": "0.0000001",
       "coin": "SOL",
-      "minutes": 5,
-      "_updated_at": "2026-12-02T11:44:55.682Z"
+      "minutes": 10,
+      "_updated_at": "2026-12-05T13:46:46.024Z"
     },
     "41": {
       "name": "Faucet Funds",
@@ -1052,5 +1052,5 @@
     "74",
     "76"
   ],
-  "last_updated": "2026-12-05T13:46:21.428Z"
+  "last_updated": "2026-12-05T13:46:46.024Z"
 }
