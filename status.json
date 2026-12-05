@@ -852,14 +852,6 @@
       "_updated_at": "2026-11-10T17:38:47.472Z",
       "vip": false
     },
-    "111": {
-      "name": "Feyflash",
-      "url": "https://feyflash.site/",
-      "reward": "0.0001000",
-      "coin": "FEY",
-      "minutes": 1,
-      "_updated_at": "2026-11-10T17:48:46.687Z"
-    },
     "112": {
       "name": "666faucet",
       "url": "https://666faucet.site/?r=in74s258",
@@ -961,5 +953,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-05T17:41:51.427Z"
+  "last_updated": "2026-12-05T17:44:29.432Z"
 }
