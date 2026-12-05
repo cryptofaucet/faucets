@@ -645,11 +645,11 @@
     },
     "77": {
       "name": "Cointly",
-      "url": "https://cointly.top",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-05T12:41:23.410Z"
+      "url": "https://cointly.top/",
+      "reward": "0,0005",
+      "coin": "DOGE",
+      "minutes": 3,
+      "_updated_at": "2026-12-05T17:32:42.389Z"
     },
     "78": {
       "name": "Tron unlimited! Top TRX..",
@@ -969,5 +969,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-05T17:30:55.053Z"
+  "last_updated": "2026-12-05T17:32:42.389Z"
 }
