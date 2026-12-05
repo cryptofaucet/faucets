@@ -641,6 +641,14 @@
       "minutes": 5,
       "_updated_at": "2026-12-04T18:37:06.017Z"
     },
+    "77": {
+      "name": "Cointly",
+      "url": "https://cointly.top",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-05T12:41:23.410Z"
+    },
     "78": {
       "name": "Tron unlimited! Top TRX..",
       "url": "https://123faucet.com/?r=kvzm25ur",
@@ -1052,5 +1060,5 @@
     "74",
     "76"
   ],
-  "last_updated": "2026-12-04T18:37:06.017Z"
+  "last_updated": "2026-12-05T12:41:23.410Z"
 }
