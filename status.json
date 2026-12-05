@@ -517,10 +517,10 @@
     "61": {
       "name": "BeezyPay",
       "url": "https://beezypay.space/?r=wpr6szuu",
-      "reward": "0.0000025",
+      "reward": "0.0000015",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-11-17T11:19:22.984Z"
+      "_updated_at": "2026-12-05T17:22:01.552Z"
     },
     "62": {
       "name": "balalove",
@@ -970,5 +970,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-05T17:19:10.623Z"
+  "last_updated": "2026-12-05T17:22:01.552Z"
 }
