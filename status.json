@@ -12,7 +12,6 @@
     "HichamFaucet (faucet15)",
     "TimmyTime Faucet (faucet14)",
     "BitEarnix (faucet4)",
-    "WC FAUCET (faucet81)",
     "Arcade2Cash (faucet21)",
     "CRYPTO GEM (faucet8)",
     "Dogecoin drip (faucet48)",
@@ -668,14 +667,6 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T11:28:32.151Z"
     },
-    "81": {
-      "name": "WC FAUCET",
-      "url": "https://wcfaucet.site/?r=yrgufhc6",
-      "reward": "0.001",
-      "coin": "TRX",
-      "minutes": 2,
-      "_updated_at": "2026-11-17T11:29:00.937Z"
-    },
     "82": {
       "name": "cryptotimes.site",
       "url": "https://cryptotimes.site/?r=9uirddsk",
@@ -969,5 +960,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-05T17:33:39.873Z"
+  "last_updated": "2026-12-05T17:35:51.948Z"
 }
