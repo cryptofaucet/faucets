@@ -871,14 +871,6 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T11:43:24.553Z"
     },
-    "123": {
-      "name": "Ganhe litecoin Gratis",
-      "url": "https://ganharlitecoin.site/",
-      "reward": "0.00000100",
-      "coin": "LTC",
-      "minutes": 15,
-      "_updated_at": "2026-11-10T00:07:08.336Z"
-    },
     "125": {
       "name": "Web World FAUCETs",
       "url": "https://webworldfaucets.vip/?r=2ksib5hy",
@@ -945,7 +937,6 @@
     "59",
     "60",
     "61",
-    "123",
     "121",
     "63",
     "64",
@@ -1014,5 +1005,5 @@
     "76",
     "77"
   ],
-  "last_updated": "2026-12-05T17:44:52.023Z"
+  "last_updated": "2026-12-05T17:47:22.214Z"
 }
