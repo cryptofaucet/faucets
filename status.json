@@ -852,14 +852,6 @@
       "_updated_at": "2026-11-10T17:38:47.472Z",
       "vip": false
     },
-    "112": {
-      "name": "666faucet",
-      "url": "https://666faucet.site/?r=in74s258",
-      "reward": "0.00000007",
-      "coin": "ZEC",
-      "minutes": 30,
-      "_updated_at": "2026-11-17T11:39:52.849Z"
-    },
     "113": {
       "name": "Free BNB Pick",
       "url": "https://freebnbpick.vip/?r=uw9zmqbg",
@@ -953,5 +945,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-05T17:44:29.432Z"
+  "last_updated": "2026-12-05T17:44:52.023Z"
 }
