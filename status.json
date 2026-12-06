@@ -694,11 +694,11 @@
     },
     "81": {
       "name": "Faucee",
-      "url": "https://faucee.com",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-06T15:34:51.925Z"
+      "url": "https://faucee.com/",
+      "reward": "0.0005",
+      "coin": "DOGE",
+      "minutes": 5,
+      "_updated_at": "2026-12-06T15:35:39.945Z"
     },
     "82": {
       "name": "cryptotimes.site",
@@ -968,5 +968,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-06T15:34:51.925Z"
+  "last_updated": "2026-12-06T15:35:39.945Z"
 }
