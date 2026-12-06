@@ -47,6 +47,14 @@
       "minutes": 25,
       "_updated_at": "2026-11-11T15:59:22.115Z"
     },
+    "3": {
+      "name": "OGMA AD SPACE",
+      "url": "https://ogmaads.space",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-06T15:23:01.273Z"
+    },
     "4": {
       "name": "BitEarnix",
       "url": "https://bitearnix.com/?r=96pzwwdg",
@@ -1005,5 +1013,5 @@
     "76",
     "77"
   ],
-  "last_updated": "2026-12-05T17:47:22.214Z"
+  "last_updated": "2026-12-06T15:23:01.273Z"
 }
