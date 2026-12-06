@@ -657,11 +657,11 @@
     },
     "79": {
       "name": "Faucetjems",
-      "url": "https://faucetjems.top",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-06T15:34:07.055Z"
+      "url": "https://faucetjems.top/",
+      "reward": "0.0002",
+      "coin": "USDT",
+      "minutes": 1,
+      "_updated_at": "2026-12-06T15:34:37.393Z"
     },
     "80": {
       "name": "CryptoGravyTron",
@@ -1032,5 +1032,5 @@
     "54",
     "79"
   ],
-  "last_updated": "2026-12-06T15:34:17.896Z"
+  "last_updated": "2026-12-06T15:34:37.393Z"
 }
