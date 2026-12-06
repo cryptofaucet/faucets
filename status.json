@@ -51,11 +51,11 @@
     },
     "3": {
       "name": "OGMA AD SPACE",
-      "url": "https://ogmaads.space",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-06T15:23:01.273Z"
+      "url": "https://ogmaads.space/?r=yryhdt79",
+      "reward": "0.000003",
+      "coin": "SOL",
+      "minutes": 10,
+      "_updated_at": "2026-12-06T15:23:54.895Z"
     },
     "4": {
       "name": "BitEarnix",
@@ -944,5 +944,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-06T15:23:01.273Z"
+  "last_updated": "2026-12-06T15:23:54.895Z"
 }
