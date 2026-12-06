@@ -676,6 +676,14 @@
       "_updated_at": "2026-12-01T06:02:37.260Z",
       "vip": false
     },
+    "79": {
+      "name": "Faucetjems",
+      "url": "https://faucetjems.top",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-06T15:34:07.055Z"
+    },
     "80": {
       "name": "CryptoGravyTron",
       "url": "https://cryptogravytron.site/?r=r88ngs94",
@@ -952,5 +960,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-06T15:33:14.059Z"
+  "last_updated": "2026-12-06T15:34:07.055Z"
 }
