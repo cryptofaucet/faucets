@@ -713,11 +713,11 @@
     },
     "86": {
       "name": "Tadla TRX Faucet",
-      "url": "https://tadlatrxfaucet.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-07T23:35:02.743Z"
+      "url": "https://tadlatrxfaucet.site/",
+      "reward": "0.0005",
+      "coin": "TRX",
+      "minutes": 5,
+      "_updated_at": "2026-12-07T23:35:48.531Z"
     },
     "87": {
       "name": "LAGFAUCET",
@@ -1057,5 +1057,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:35:02.743Z"
+  "last_updated": "2026-12-07T23:35:48.531Z"
 }
