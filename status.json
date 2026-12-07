@@ -10,7 +10,6 @@
     "HichamFaucet (faucet15)",
     "TimmyTime Faucet (faucet14)",
     "Arcade2Cash (faucet21)",
-    "CRYPTO GEM (faucet8)",
     "Dogecoin drip (faucet48)",
     "FinalRound1903 (faucet119)",
     "Faas Faucet (faucet25)",
@@ -60,14 +59,6 @@
       "coin": "LTC",
       "minutes": 1,
       "_updated_at": "2026-12-07T23:39:41.497Z"
-    },
-    "8": {
-      "name": "CRYPTO GEM",
-      "url": "https://cryptogem.space/?r=7tyvht3h",
-      "reward": "0.00000050",
-      "coin": "LTC",
-      "minutes": 1,
-      "_updated_at": "2026-11-29T07:42:12.844Z"
     },
     "9": {
       "name": "InstantFP",
@@ -954,5 +945,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-07T23:41:00.129Z"
+  "last_updated": "2026-12-07T23:41:26.571Z"
 }
