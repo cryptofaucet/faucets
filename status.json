@@ -724,6 +724,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-25T08:21:23.189Z"
     },
+    "85": {
+      "name": "Ganhe litecoin Gratis",
+      "url": "https://ganharlitecoin.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-07T10:20:31.263Z"
+    },
     "87": {
       "name": "LAGFAUCET",
       "url": "https://lagfaucet.online/?r=uv5vp2xt",
@@ -968,5 +976,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-06T15:35:39.945Z"
+  "last_updated": "2026-12-07T10:20:31.263Z"
 }
