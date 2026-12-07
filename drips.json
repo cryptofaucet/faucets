@@ -1,7 +1,6 @@
 {
   "disabled_faucets": [
     "Faucet Stack (faucet71)",
-    "Bestfaucet -Melhores Ofertas (faucet17)",
     "Fpclicker.com (faucet39)",
     "DarthBatonfaucet (faucet70)",
     "LTC new (faucet66)",
@@ -94,14 +93,6 @@
       "coin": "BTC",
       "minutes": 20,
       "_updated_at": "2026-11-29T20:20:56.399Z"
-    },
-    "17": {
-      "name": "Bestfaucet -Melhores Ofertas",
-      "url": "https://bestfaucet.site/?r=zjvg92ts",
-      "reward": "0.00000001",
-      "coin": "BTC",
-      "minutes": 5,
-      "_updated_at": "2026-11-17T11:00:41.644Z"
     },
     "18": {
       "name": "Faucetino",
@@ -950,7 +941,6 @@
     "1",
     "105",
     "71",
-    "17",
     "39",
     "70",
     "72",
@@ -986,5 +976,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:47:06.273Z"
+  "last_updated": "2026-12-07T23:47:44.116Z"
 }
