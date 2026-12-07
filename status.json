@@ -9,7 +9,6 @@
     "BitPayu - Earn Free Crypto (faucet131)",
     "HichamFaucet (faucet15)",
     "TimmyTime Faucet (faucet14)",
-    "BitEarnix (faucet4)",
     "Arcade2Cash (faucet21)",
     "CRYPTO GEM (faucet8)",
     "Dogecoin drip (faucet48)",
@@ -53,15 +52,6 @@
       "coin": "SOL",
       "minutes": 10,
       "_updated_at": "2026-12-06T15:23:54.895Z"
-    },
-    "4": {
-      "name": "BitEarnix",
-      "url": "https://bitearnix.com/?r=96pzwwdg",
-      "reward": "0.00000001",
-      "coin": "BTC",
-      "minutes": 3,
-      "_updated_at": "2026-11-17T10:55:00.531Z",
-      "vip": false
     },
     "5": {
       "name": "myeasyfaucet",
@@ -964,5 +954,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-07T23:40:43.172Z"
+  "last_updated": "2026-12-07T23:41:00.129Z"
 }
