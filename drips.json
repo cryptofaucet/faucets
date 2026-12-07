@@ -6,7 +6,6 @@
     "DarthBatonfaucet (faucet70)",
     "LTC new (faucet66)",
     "BitPayu - Earn Free Crypto (faucet131)",
-    "HichamFaucet (faucet15)",
     "Arcade2Cash (faucet21)",
     "Dogecoin drip (faucet48)",
     "FinalRound1903 (faucet119)",
@@ -87,14 +86,6 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-29T14:10:08.534Z"
-    },
-    "15": {
-      "name": "HichamFaucet",
-      "url": "https://hichamfaucet.site/?r=dnkh2z6c",
-      "reward": "0.0005",
-      "coin": "USDT",
-      "minutes": 1,
-      "_updated_at": "2026-11-17T10:59:23.334Z"
     },
     "16": {
       "name": "Cool Faucet.site",
@@ -958,7 +949,6 @@
     "116",
     "1",
     "105",
-    "15",
     "71",
     "17",
     "39",
@@ -996,5 +986,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:46:38.739Z"
+  "last_updated": "2026-12-07T23:47:06.273Z"
 }
