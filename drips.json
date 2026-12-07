@@ -17,7 +17,6 @@
     "Faucet Claimer (faucet69)",
     "Drips Faucet (faucet89)",
     "Treasure Faucet (faucet11)",
-    "instafaucet (faucet19)",
     "Gems Faucet (faucet32)",
     "EgoFaucet (faucet99)"
   ],
@@ -101,14 +100,6 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-17T11:01:17.396Z"
-    },
-    "19": {
-      "name": "instafaucet",
-      "url": "https://instafaucet.xyz/?r=kb2vccc8",
-      "reward": "0.001",
-      "coin": "TRX",
-      "minutes": 60,
-      "_updated_at": "2026-11-17T11:02:00.917Z"
     },
     "20": {
       "name": "Dwes",
@@ -883,7 +874,6 @@
     "12",
     "10",
     "2",
-    "19",
     "18",
     "21",
     "25",
@@ -976,5 +966,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:47:44.116Z"
+  "last_updated": "2026-12-07T23:48:27.504Z"
 }
