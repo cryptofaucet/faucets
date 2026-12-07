@@ -1,7 +1,6 @@
 {
   "disabled_faucets": [
     "Faucet Stack (faucet71)",
-    "Fpclicker.com (faucet39)",
     "DarthBatonfaucet (faucet70)",
     "LTC new (faucet66)",
     "BitPayu - Earn Free Crypto (faucet131)",
@@ -225,14 +224,6 @@
       "coin": "TRX",
       "minutes": 1,
       "_updated_at": "2026-11-09T22:39:25.284Z"
-    },
-    "39": {
-      "name": "Fpclicker.com",
-      "url": "https://fpclicker.com/",
-      "reward": "0.02813",
-      "coin": "TRX",
-      "minutes": 10,
-      "_updated_at": "2026-11-17T02:25:19.630Z"
     },
     "40": {
       "name": "Gimme Crypto",
@@ -901,7 +892,6 @@
     "1",
     "105",
     "71",
-    "39",
     "70",
     "72",
     "55",
@@ -936,5 +926,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:56:29.202Z"
+  "last_updated": "2026-12-07T23:58:38.633Z"
 }
