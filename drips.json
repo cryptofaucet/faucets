@@ -65,10 +65,10 @@
     "5": {
       "name": "myeasyfaucet",
       "url": "https://myeasyfaucet.world/",
-      "reward": "0.0000008",
+      "reward": "0.000001",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-11-26T18:29:07.591Z"
+      "_updated_at": "2026-12-07T23:39:41.497Z"
     },
     "6": {
       "name": "BLOCKXS Faucet",
@@ -1056,5 +1056,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:37:14.082Z"
+  "last_updated": "2026-12-07T23:39:41.497Z"
 }
