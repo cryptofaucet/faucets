@@ -6,7 +6,6 @@
     "GANHE COM FAUCET (faucet7)",
     "DarthBatonfaucet (faucet70)",
     "LTC new (faucet66)",
-    "BLOCKXS Faucet (faucet6)",
     "InstantFP (faucet9)",
     "BitPayu - Earn Free Crypto (faucet131)",
     "HichamFaucet (faucet15)",
@@ -69,14 +68,6 @@
       "coin": "LTC",
       "minutes": 1,
       "_updated_at": "2026-12-07T23:39:41.497Z"
-    },
-    "6": {
-      "name": "BLOCKXS Faucet",
-      "url": "https://faucet.blockxs.com/?r=7vgkuypp",
-      "reward": "0.000005",
-      "coin": "SOL",
-      "minutes": 15,
-      "_updated_at": "2026-11-17T10:55:46.877Z"
     },
     "7": {
       "name": "GANHE COM FAUCET",
@@ -1015,7 +1006,6 @@
     "1",
     "105",
     "7",
-    "6",
     "9",
     "15",
     "71",
@@ -1056,5 +1046,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:39:41.497Z"
+  "last_updated": "2026-12-07T23:40:30.348Z"
 }
