@@ -7,7 +7,6 @@
     "BitPayu - Earn Free Crypto (faucet131)",
     "Dogecoin drip (faucet48)",
     "FinalRound1903 (faucet119)",
-    "Faas Faucet (faucet25)",
     "BetCrypto Platform (faucet92)",
     "Fun Faucet (faucet96)",
     "coin-drip.com (faucet130)",
@@ -131,14 +130,6 @@
       "coin": "BTC",
       "minutes": 10,
       "_updated_at": "2026-12-04T13:49:52.585Z"
-    },
-    "25": {
-      "name": "Faas Faucet",
-      "url": "https://faas.farazfaucets.com/?r=uxrskeir",
-      "reward": "0.01",
-      "coin": "PEPE",
-      "minutes": 1,
-      "_updated_at": "2026-12-02T11:33:58.310Z"
     },
     "26": {
       "name": "Diamond Ring",
@@ -866,7 +857,6 @@
     "10",
     "2",
     "18",
-    "25",
     "27",
     "30",
     "32",
@@ -956,5 +946,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:50:38.303Z"
+  "last_updated": "2026-12-07T23:52:14.632Z"
 }
