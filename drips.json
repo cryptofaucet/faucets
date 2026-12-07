@@ -3,7 +3,6 @@
     "Faucet Stack (faucet71)",
     "Bestfaucet -Melhores Ofertas (faucet17)",
     "Fpclicker.com (faucet39)",
-    "GANHE COM FAUCET (faucet7)",
     "DarthBatonfaucet (faucet70)",
     "LTC new (faucet66)",
     "InstantFP (faucet9)",
@@ -68,14 +67,6 @@
       "coin": "LTC",
       "minutes": 1,
       "_updated_at": "2026-12-07T23:39:41.497Z"
-    },
-    "7": {
-      "name": "GANHE COM FAUCET",
-      "url": "https://ganhecomfaucet.site/?r=v5vjh6w4",
-      "reward": "0.00000001",
-      "coin": "BTC",
-      "minutes": 5,
-      "_updated_at": "2026-11-17T10:56:48.428Z"
     },
     "8": {
       "name": "CRYPTO GEM",
@@ -1005,7 +996,6 @@
     "116",
     "1",
     "105",
-    "7",
     "9",
     "15",
     "71",
@@ -1046,5 +1036,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:40:30.348Z"
+  "last_updated": "2026-12-07T23:40:43.172Z"
 }
