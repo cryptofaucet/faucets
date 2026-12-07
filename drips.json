@@ -5,7 +5,6 @@
     "DarthBatonfaucet (faucet70)",
     "LTC new (faucet66)",
     "BitPayu - Earn Free Crypto (faucet131)",
-    "Arcade2Cash (faucet21)",
     "Dogecoin drip (faucet48)",
     "FinalRound1903 (faucet119)",
     "Faas Faucet (faucet25)",
@@ -108,14 +107,6 @@
       "coin": "USDT",
       "minutes": 60,
       "_updated_at": "2026-11-29T20:23:00.425Z"
-    },
-    "21": {
-      "name": "Arcade2Cash",
-      "url": "https://arcade2cash.com/",
-      "reward": "0.0695",
-      "coin": "DOGE",
-      "minutes": 60,
-      "_updated_at": "2026-11-09T17:51:20.106Z"
     },
     "22": {
       "name": "myadsfaucet.website",
@@ -875,7 +866,6 @@
     "10",
     "2",
     "18",
-    "21",
     "25",
     "27",
     "30",
@@ -966,5 +956,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:48:27.504Z"
+  "last_updated": "2026-12-07T23:50:38.303Z"
 }
