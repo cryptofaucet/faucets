@@ -5,7 +5,6 @@
     "Fpclicker.com (faucet39)",
     "DarthBatonfaucet (faucet70)",
     "LTC new (faucet66)",
-    "InstantFP (faucet9)",
     "BitPayu - Earn Free Crypto (faucet131)",
     "HichamFaucet (faucet15)",
     "TimmyTime Faucet (faucet14)",
@@ -59,14 +58,6 @@
       "coin": "LTC",
       "minutes": 1,
       "_updated_at": "2026-12-07T23:39:41.497Z"
-    },
-    "9": {
-      "name": "InstantFP",
-      "url": "https://instantfp.site/",
-      "reward": "0.00001",
-      "coin": "ETH",
-      "minutes": 60,
-      "_updated_at": "2026-11-18T12:24:55.059Z"
     },
     "10": {
       "name": "Bit Faucet",
@@ -945,5 +936,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-07T23:41:26.571Z"
+  "last_updated": "2026-12-07T23:42:47.245Z"
 }
