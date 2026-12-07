@@ -15,7 +15,6 @@
     "Faucet Claimer (faucet69)",
     "Drips Faucet (faucet89)",
     "Treasure Faucet (faucet11)",
-    "Gems Faucet (faucet32)",
     "EgoFaucet (faucet99)"
   ],
   "faucet_settings": {
@@ -184,15 +183,6 @@
       "minutes": 1,
       "_updated_at": "2026-12-02T11:39:38.443Z",
       "vip": false
-    },
-    "32": {
-      "name": "Gems Faucet",
-      "url": "https://gemsfaucet.site/",
-      "reward": "0.0001",
-      "coin": "USDT",
-      "minutes": 5,
-      "_updated_at": "2026-11-22T06:00:00.059Z",
-      "vip": true
     },
     "33": {
       "name": "FreeCoinsForYou",
@@ -881,5 +871,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-07T23:52:14.632Z"
+  "last_updated": "2026-12-07T23:56:29.202Z"
 }
