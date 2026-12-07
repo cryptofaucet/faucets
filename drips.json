@@ -7,7 +7,6 @@
     "LTC new (faucet66)",
     "BitPayu - Earn Free Crypto (faucet131)",
     "HichamFaucet (faucet15)",
-    "TimmyTime Faucet (faucet14)",
     "Arcade2Cash (faucet21)",
     "Dogecoin drip (faucet48)",
     "FinalRound1903 (faucet119)",
@@ -88,14 +87,6 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-29T14:10:08.534Z"
-    },
-    "14": {
-      "name": "TimmyTime Faucet",
-      "url": "https://timmytimefaucet.online/?r=jixexmkw",
-      "reward": "0.0000001",
-      "coin": "BCH",
-      "minutes": 60,
-      "_updated_at": "2026-11-17T10:58:51.759Z"
     },
     "15": {
       "name": "HichamFaucet",
@@ -907,7 +898,6 @@
     }
   },
   "drips_disabled_faucets": [
-    "14",
     "12",
     "10",
     "2",
@@ -1006,5 +996,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-07T23:43:53.975Z"
+  "last_updated": "2026-12-07T23:46:38.739Z"
 }
