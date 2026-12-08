@@ -1,7 +1,5 @@
 {
-  "disabled_faucets": [
-    "LAGFAUCET (faucet87)"
-  ],
+  "disabled_faucets": [],
   "faucet_settings": {
     "1": {
       "vip": false,
@@ -571,14 +569,6 @@
       "minutes": 5,
       "_updated_at": "2026-12-07T23:35:48.531Z"
     },
-    "87": {
-      "name": "LAGFAUCET",
-      "url": "https://lagfaucet.online/?r=uv5vp2xt",
-      "reward": "0.0001",
-      "coin": "USDT",
-      "minutes": 5,
-      "_updated_at": "2026-11-17T11:31:27.187Z"
-    },
     "88": {
       "name": "BitBitFlow",
       "url": "https://bitbitflow.online/?r=7am47sjd",
@@ -731,5 +721,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-08T08:58:55.805Z"
+  "last_updated": "2026-12-08T09:00:01.826Z"
 }
