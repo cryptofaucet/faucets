@@ -2,7 +2,6 @@
   "disabled_faucets": [
     "BitPayu - Earn Free Crypto (faucet131)",
     "FinalRound1903 (faucet119)",
-    "Fun Faucet (faucet96)",
     "coin-drip.com (faucet130)",
     "Treasure Faucet (faucet11)",
     "EgoFaucet (faucet99)",
@@ -610,14 +609,6 @@
       "minutes": 3,
       "_updated_at": "2026-12-04T13:26:34.693Z"
     },
-    "96": {
-      "name": "Fun Faucet",
-      "url": "https://funfaucet.site/?r=pury9v9t",
-      "reward": "0.001",
-      "coin": "USDT",
-      "minutes": 1440,
-      "_updated_at": "2026-11-17T11:35:12.978Z"
-    },
     "97": {
       "name": "USDT Games",
       "url": "https://usdtgames.site/",
@@ -788,5 +779,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:27:27.670Z"
+  "last_updated": "2026-12-08T00:29:08.441Z"
 }
