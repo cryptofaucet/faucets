@@ -48,11 +48,11 @@
     },
     "6": {
       "name": "Dogecoin drip",
-      "url": "https://dogecoindrip.me",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-08T08:55:33.508Z"
+      "url": "https://dogecoindrip.me/?r=eszpab53",
+      "reward": "0.00033",
+      "coin": "DOGE",
+      "minutes": 3,
+      "_updated_at": "2026-12-08T08:56:36.506Z"
     },
     "10": {
       "name": "Bit Faucet",
@@ -732,5 +732,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-08T08:55:33.508Z"
+  "last_updated": "2026-12-08T08:56:36.506Z"
 }
