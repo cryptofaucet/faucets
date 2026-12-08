@@ -1,7 +1,6 @@
 {
   "disabled_faucets": [
     "BitPayu - Earn Free Crypto (faucet131)",
-    "FinalRound1903 (faucet119)",
     "coin-drip.com (faucet130)",
     "Treasure Faucet (faucet11)",
     "LAGFAUCET (faucet87)"
@@ -701,14 +700,6 @@
       "_updated_at": "2026-11-10T17:59:06.019Z",
       "vip": false
     },
-    "119": {
-      "name": "FinalRound1903",
-      "url": "https://finalround1903.site/?r=nivaa8fn",
-      "reward": "0.0000001",
-      "coin": "PEPE",
-      "minutes": 1,
-      "_updated_at": "2026-11-28T13:21:06.289Z"
-    },
     "121": {
       "name": "Pythagore-PEPE",
       "url": "https://pythagore-pepe.website/?r=2hr344a9",
@@ -752,5 +743,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:32:58.532Z"
+  "last_updated": "2026-12-08T00:33:16.826Z"
 }
