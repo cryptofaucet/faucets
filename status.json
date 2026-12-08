@@ -32,11 +32,11 @@
     },
     "4": {
       "name": "TimmyTime Faucet",
-      "url": "https://timmytimefaucet.online",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-08T08:52:58.522Z"
+      "url": "https://timmytimefaucet.online/?r=jixexmkw",
+      "reward": "0.0000001",
+      "coin": "BCH",
+      "minutes": 60,
+      "_updated_at": "2026-12-08T08:53:50.629Z"
     },
     "5": {
       "name": "myeasyfaucet",
@@ -724,5 +724,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-08T08:52:58.522Z"
+  "last_updated": "2026-12-08T08:53:50.629Z"
 }
