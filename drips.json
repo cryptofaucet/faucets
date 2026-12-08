@@ -671,14 +671,6 @@
       "minutes": 60,
       "_updated_at": "2026-11-17T11:40:55.196Z"
     },
-    "116": {
-      "name": "Sol24.online",
-      "url": "https://sol24.online/?r=fdb895pp",
-      "reward": "0.0000001",
-      "coin": "SOL",
-      "minutes": 60,
-      "_updated_at": "2026-11-17T11:41:28.831Z"
-    },
     "118": {
       "name": "Freeusdt",
       "url": "https://freeusdt.site/",
@@ -785,7 +777,6 @@
     "119",
     "113",
     "115",
-    "116",
     "1",
     "105",
     "72",
@@ -820,5 +811,5 @@
     "81",
     "85"
   ],
-  "last_updated": "2026-12-08T00:31:05.294Z"
+  "last_updated": "2026-12-08T00:32:58.532Z"
 }
