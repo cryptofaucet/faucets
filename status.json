@@ -7,7 +7,8 @@
     "coin-drip.com (faucet130)",
     "Drips Faucet (faucet89)",
     "Treasure Faucet (faucet11)",
-    "EgoFaucet (faucet99)"
+    "EgoFaucet (faucet99)",
+    "LAGFAUCET (faucet87)"
   ],
   "faucet_settings": {
     "1": {
@@ -806,5 +807,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:24:09.650Z"
+  "last_updated": "2026-12-08T00:25:13.159Z"
 }
