@@ -4,7 +4,6 @@
     "FinalRound1903 (faucet119)",
     "coin-drip.com (faucet130)",
     "Treasure Faucet (faucet11)",
-    "EgoFaucet (faucet99)",
     "LAGFAUCET (faucet87)"
   ],
   "faucet_settings": {
@@ -608,14 +607,6 @@
       "minutes": 10,
       "_updated_at": "2026-11-17T11:35:49.848Z"
     },
-    "99": {
-      "name": "EgoFaucet",
-      "url": "https://egofaucet.com/?r=63sgqbbn",
-      "reward": "0.00000099",
-      "coin": "SOL",
-      "minutes": 3,
-      "_updated_at": "2026-12-04T13:34:48.863Z"
-    },
     "100": {
       "name": "StarFaucet - FREE USDT",
       "url": "https://starfaucet.win/",
@@ -794,7 +785,6 @@
     "95",
     "98",
     "97",
-    "99",
     "100",
     "101",
     "104",
@@ -838,5 +828,5 @@
     "81",
     "85"
   ],
-  "last_updated": "2026-12-08T00:29:08.441Z"
+  "last_updated": "2026-12-08T00:29:56.647Z"
 }
