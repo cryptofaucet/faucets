@@ -1,6 +1,5 @@
 {
   "disabled_faucets": [
-    "BitPayu - Earn Free Crypto (faucet131)",
     "Treasure Faucet (faucet11)",
     "LAGFAUCET (faucet87)"
   ],
@@ -715,15 +714,7 @@
       "minutes": 5,
       "_updated_at": "2026-11-28T13:22:47.479Z",
       "vip": false
-    },
-    "131": {
-      "name": "BitPayu - Earn Free Crypto",
-      "url": "https://bitpayu.site/?r=j2cv52cm",
-      "reward": "0.001",
-      "coin": "USDT",
-      "minutes": 60,
-      "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:34:45.335Z"
+  "last_updated": "2026-12-08T00:35:03.524Z"
 }
