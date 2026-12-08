@@ -1,6 +1,5 @@
 {
   "disabled_faucets": [
-    "Treasure Faucet (faucet11)",
     "LAGFAUCET (faucet87)"
   ],
   "faucet_settings": {
@@ -732,5 +731,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-08T08:56:36.506Z"
+  "last_updated": "2026-12-08T08:58:55.805Z"
 }
