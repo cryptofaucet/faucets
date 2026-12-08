@@ -2,7 +2,6 @@
   "disabled_faucets": [
     "BitPayu - Earn Free Crypto (faucet131)",
     "FinalRound1903 (faucet119)",
-    "BetCrypto Platform (faucet92)",
     "Fun Faucet (faucet96)",
     "coin-drip.com (faucet130)",
     "Treasure Faucet (faucet11)",
@@ -578,14 +577,6 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T11:33:28.612Z"
     },
-    "92": {
-      "name": "BetCrypto Platform",
-      "url": "https://betcrypto.top/",
-      "reward": "0.00001",
-      "coin": "USDC",
-      "minutes": 1,
-      "_updated_at": "2026-12-01T06:11:38.905Z"
-    },
     "94": {
       "name": "joy-dream",
       "url": "https://joy-dream.website/",
@@ -830,7 +821,6 @@
     "57",
     "73",
     "23",
-    "92",
     "11",
     "13",
     "20",
@@ -858,5 +848,5 @@
     "81",
     "85"
   ],
-  "last_updated": "2026-12-08T00:26:17.112Z"
+  "last_updated": "2026-12-08T00:27:27.670Z"
 }
