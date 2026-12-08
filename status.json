@@ -8,7 +8,6 @@
     "BetCrypto Platform (faucet92)",
     "Fun Faucet (faucet96)",
     "coin-drip.com (faucet130)",
-    "Ifaucet (faucet58)",
     "balalove (faucet62)",
     "Faucet Claimer (faucet69)",
     "Drips Faucet (faucet89)",
@@ -372,14 +371,6 @@
       "minutes": 1,
       "_updated_at": "2026-12-04T12:38:39.122Z",
       "vip": false
-    },
-    "58": {
-      "name": "Ifaucet",
-      "url": "https://ifaucet.click/",
-      "reward": "0.00002",
-      "coin": "LTC",
-      "minutes": 45,
-      "_updated_at": "2026-11-15T21:38:57.575Z"
     },
     "59": {
       "name": "Adptc",
@@ -852,5 +843,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:02:23.109Z"
+  "last_updated": "2026-12-08T00:06:09.685Z"
 }
