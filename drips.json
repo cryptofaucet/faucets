@@ -378,10 +378,10 @@
     "62": {
       "name": "balalove",
       "url": "https://balalove.site/",
-      "reward": "0.004",
+      "reward": "0.001",
       "coin": "USDC",
-      "minutes": 50,
-      "_updated_at": "2026-12-02T11:58:53.094Z"
+      "minutes": 1,
+      "_updated_at": "2026-12-08T00:10:12.373Z"
     },
     "63": {
       "name": "Cro Faucet",
@@ -897,5 +897,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-08T00:07:41.691Z"
+  "last_updated": "2026-12-08T00:10:12.373Z"
 }
