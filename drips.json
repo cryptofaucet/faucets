@@ -1,7 +1,6 @@
 {
   "disabled_faucets": [
     "Faucet Stack (faucet71)",
-    "DarthBatonfaucet (faucet70)",
     "BitPayu - Earn Free Crypto (faucet131)",
     "FinalRound1903 (faucet119)",
     "BetCrypto Platform (faucet92)",
@@ -428,14 +427,6 @@
       "minutes": 5,
       "_updated_at": "2026-12-03T13:50:47.021Z"
     },
-    "70": {
-      "name": "DarthBatonfaucet",
-      "url": "https://darthbatonfaucet.site/",
-      "reward": "0.00000005",
-      "coin": "BTC",
-      "minutes": 60,
-      "_updated_at": "2026-11-15T21:52:11.662Z"
-    },
     "71": {
       "name": "Faucet Stack",
       "url": "https://faucetstack.site/?r=44duxkvs",
@@ -852,7 +843,6 @@
     "1",
     "105",
     "71",
-    "70",
     "72",
     "55",
     "57",
@@ -886,5 +876,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-08T00:17:50.198Z"
+  "last_updated": "2026-12-08T00:18:30.886Z"
 }
