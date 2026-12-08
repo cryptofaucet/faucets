@@ -641,15 +641,6 @@
       "minutes": 5,
       "_updated_at": "2026-11-17T11:36:57.669Z"
     },
-    "102": {
-      "name": "Faucet.Claimx.Online",
-      "url": "https://faucet.claimx.online/",
-      "reward": "0.00001",
-      "coin": "USDT",
-      "minutes": 1,
-      "_updated_at": "2026-11-10T17:31:47.941Z",
-      "vip": false
-    },
     "104": {
       "name": "Pythagore-USDT",
       "url": "https://pythagore.website/",
@@ -769,5 +760,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:29:56.647Z"
+  "last_updated": "2026-12-08T00:31:05.294Z"
 }
