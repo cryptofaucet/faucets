@@ -393,7 +393,8 @@
       "reward": "0.001",
       "coin": "USDC",
       "minutes": 1,
-      "_updated_at": "2026-12-08T00:10:12.373Z"
+      "_updated_at": "2026-12-08T00:10:12.373Z",
+      "vip": true
     },
     "63": {
       "name": "Cro Faucet",
@@ -834,5 +835,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:10:22.287Z"
+  "last_updated": "2026-12-08T00:11:56.516Z"
 }
