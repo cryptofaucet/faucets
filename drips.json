@@ -694,14 +694,6 @@
       "minutes": 5,
       "_updated_at": "2026-11-28T13:22:47.479Z"
     },
-    "126": {
-      "name": "Bountro PEPE Faucet",
-      "url": "https://trxfaucet.online/",
-      "reward": "60",
-      "coin": "PEPE",
-      "minutes": 3,
-      "_updated_at": "2026-11-15T22:22:30.023Z"
-    },
     "130": {
       "name": "coin-drip.com",
       "url": "https://coin-drip.com/?r=87j572mq",
@@ -801,5 +793,5 @@
     "81",
     "85"
   ],
-  "last_updated": "2026-12-08T00:33:16.826Z"
+  "last_updated": "2026-12-08T00:33:52.033Z"
 }
