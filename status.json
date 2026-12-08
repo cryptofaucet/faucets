@@ -548,11 +548,11 @@
     },
     "85": {
       "name": "Ganhe litecoin Gratis",
-      "url": "https://ganharlitecoin.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-07T10:20:31.263Z"
+      "url": "https://ganharlitecoin.site/",
+      "reward": "0.00000100",
+      "coin": "LTC",
+      "minutes": 15,
+      "_updated_at": "2026-12-08T00:24:09.650Z"
     },
     "86": {
       "name": "Tadla TRX Faucet",
@@ -806,5 +806,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:18:50.282Z"
+  "last_updated": "2026-12-08T00:24:09.650Z"
 }
