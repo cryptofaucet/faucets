@@ -2,7 +2,6 @@
   "disabled_faucets": [
     "Faucet Stack (faucet71)",
     "DarthBatonfaucet (faucet70)",
-    "LTC new (faucet66)",
     "BitPayu - Earn Free Crypto (faucet131)",
     "FinalRound1903 (faucet119)",
     "BetCrypto Platform (faucet92)",
@@ -420,15 +419,6 @@
       "minutes": 1,
       "_updated_at": "2026-12-01T05:54:05.907Z"
     },
-    "66": {
-      "name": "LTC new",
-      "url": "https://ltcnew.site/",
-      "reward": "0.00000500",
-      "coin": "LTC",
-      "minutes": 1,
-      "_updated_at": "2026-11-15T21:50:41.574Z",
-      "vip": true
-    },
     "67": {
       "name": "CryptoMania",
       "url": "https://cryptomania.vip/",
@@ -835,5 +825,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:11:56.516Z"
+  "last_updated": "2026-12-08T00:15:37.077Z"
 }
