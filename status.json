@@ -1,6 +1,5 @@
 {
   "disabled_faucets": [
-    "Faucet Stack (faucet71)",
     "BitPayu - Earn Free Crypto (faucet131)",
     "FinalRound1903 (faucet119)",
     "BetCrypto Platform (faucet92)",
@@ -441,14 +440,6 @@
       "minutes": 5,
       "_updated_at": "2026-12-03T13:50:47.021Z"
     },
-    "71": {
-      "name": "Faucet Stack",
-      "url": "https://faucetstack.site/?r=44duxkvs",
-      "reward": "0.00000025",
-      "coin": "BTC",
-      "minutes": 60,
-      "_updated_at": "2026-11-17T11:24:38.167Z"
-    },
     "72": {
       "name": "Freeclaim",
       "url": "https://freeclaim.de/?r=8kgyzsqy",
@@ -815,5 +806,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-08T00:18:30.886Z"
+  "last_updated": "2026-12-08T00:18:50.282Z"
 }
