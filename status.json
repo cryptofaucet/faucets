@@ -4,7 +4,6 @@
     "DarthBatonfaucet (faucet70)",
     "LTC new (faucet66)",
     "BitPayu - Earn Free Crypto (faucet131)",
-    "Dogecoin drip (faucet48)",
     "FinalRound1903 (faucet119)",
     "BetCrypto Platform (faucet92)",
     "Fun Faucet (faucet96)",
@@ -297,15 +296,6 @@
       "coin": "DOGE",
       "minutes": 5,
       "_updated_at": "2026-11-17T11:13:34.618Z"
-    },
-    "48": {
-      "name": "Dogecoin drip",
-      "url": "https://dogecoindrip.me/?r=eszpab53",
-      "reward": "0.00033",
-      "coin": "DOGE",
-      "minutes": 3,
-      "_updated_at": "2026-11-17T11:14:05.664Z",
-      "vip": false
     },
     "49": {
       "name": "freedogecoin.online",
@@ -862,5 +852,5 @@
       "_updated_at": "2026-11-17T11:47:56.177Z"
     }
   },
-  "last_updated": "2026-12-07T23:58:38.633Z"
+  "last_updated": "2026-12-08T00:02:23.109Z"
 }
