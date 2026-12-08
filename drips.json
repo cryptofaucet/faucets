@@ -5,7 +5,6 @@
     "BetCrypto Platform (faucet92)",
     "Fun Faucet (faucet96)",
     "coin-drip.com (faucet130)",
-    "Drips Faucet (faucet89)",
     "Treasure Faucet (faucet11)",
     "EgoFaucet (faucet99)",
     "LAGFAUCET (faucet87)"
@@ -563,14 +562,6 @@
       "minutes": 5,
       "_updated_at": "2026-11-17T11:31:54.410Z"
     },
-    "89": {
-      "name": "Drips Faucet",
-      "url": "https://dripsfaucet.com/",
-      "reward": "0.0004",
-      "coin": "USDT",
-      "minutes": 3,
-      "_updated_at": "2026-11-25T08:24:13.021Z"
-    },
     "90": {
       "name": "Easy Faucet",
       "url": "https://easyfaucet.io/?r=9e936i56",
@@ -839,7 +830,6 @@
     "57",
     "73",
     "23",
-    "89",
     "92",
     "11",
     "13",
@@ -868,5 +858,5 @@
     "81",
     "85"
   ],
-  "last_updated": "2026-12-08T00:25:13.159Z"
+  "last_updated": "2026-12-08T00:26:17.112Z"
 }
