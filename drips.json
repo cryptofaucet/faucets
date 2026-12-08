@@ -359,14 +359,6 @@
       "minutes": 1,
       "_updated_at": "2026-12-04T12:38:39.122Z"
     },
-    "59": {
-      "name": "Adptc",
-      "url": "https://adptc.site/?r=37etxqdx",
-      "reward": "0.000005",
-      "coin": "LTC",
-      "minutes": 3,
-      "_updated_at": "2026-11-17T11:18:16.710Z"
-    },
     "60": {
       "name": "LTCfaucet",
       "url": "https://ltcfaucet.site/?r=fezuq4te",
@@ -838,7 +830,6 @@
     "51",
     "52",
     "53",
-    "59",
     "60",
     "61",
     "121",
@@ -906,5 +897,5 @@
     "79",
     "81"
   ],
-  "last_updated": "2026-12-08T00:06:09.685Z"
+  "last_updated": "2026-12-08T00:07:41.691Z"
 }
