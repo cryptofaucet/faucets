@@ -68,10 +68,10 @@
     "9": {
       "name": "Nothing Crypto",
       "url": "https://nothingcry.site/?r=nf8h9ky2",
-      "reward": "1",
+      "reward": "0.00000001",
       "coin": "BTC",
       "minutes": 10,
-      "_updated_at": "2026-12-09T21:38:33.055Z"
+      "_updated_at": "2026-12-09T22:03:00.790Z"
     },
     "10": {
       "name": "Bit Faucet",
@@ -919,5 +919,5 @@
     "25",
     "70"
   ],
-  "last_updated": "2026-12-09T21:48:21.383Z"
+  "last_updated": "2026-12-09T22:03:00.790Z"
 }
