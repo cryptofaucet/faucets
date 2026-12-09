@@ -49,6 +49,14 @@
       "minutes": 3,
       "_updated_at": "2026-12-08T08:56:36.506Z"
     },
+    "7": {
+      "name": "BitEarnix",
+      "url": "https://bitearnix.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:32:23.324Z"
+    },
     "10": {
       "name": "Bit Faucet",
       "url": "https://bitfaucet.offers4all.xyz/",
@@ -781,5 +789,5 @@
     "4",
     "6"
   ],
-  "last_updated": "2026-12-08T09:00:01.826Z"
+  "last_updated": "2026-12-09T21:32:23.324Z"
 }
