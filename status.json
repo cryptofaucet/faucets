@@ -255,6 +255,14 @@
       "_updated_at": "2026-12-02T11:39:38.443Z",
       "vip": false
     },
+    "32": {
+      "name": "LAGFAUCET",
+      "url": "https://lagfaucet.online",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:45:20.094Z"
+    },
     "33": {
       "name": "FreeCoinsForYou",
       "url": "https://freecoinsforyou.online/?r=7z6rymrq",
@@ -793,5 +801,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T21:45:06.461Z"
+  "last_updated": "2026-12-09T21:45:20.094Z"
 }
