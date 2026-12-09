@@ -107,6 +107,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-29T14:10:08.534Z"
     },
+    "14": {
+      "name": "Adptc",
+      "url": "https://adptc.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:38:52.914Z"
+    },
     "16": {
       "name": "Cool Faucet.site",
       "url": "https://coolfaucetsite.site/?r=cr5a38hz",
@@ -745,5 +753,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T21:38:33.055Z"
+  "last_updated": "2026-12-09T21:38:52.914Z"
 }
