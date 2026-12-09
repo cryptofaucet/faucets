@@ -478,6 +478,14 @@
       "minutes": 0,
       "_updated_at": "2026-12-09T21:46:27.895Z"
     },
+    "59": {
+      "name": "EgoFaucet - Free SOL + 2X Bonus",
+      "url": "https://egofaucet.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:46:40.821Z"
+    },
     "60": {
       "name": "LTCfaucet",
       "url": "https://ltcfaucet.site/?r=fezuq4te",
@@ -825,5 +833,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T21:46:27.895Z"
+  "last_updated": "2026-12-09T21:46:40.821Z"
 }
