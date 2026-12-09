@@ -1,5 +1,7 @@
 {
-  "disabled_faucets": [],
+  "disabled_faucets": [
+    "CryptoMania (faucet67)"
+  ],
   "faucet_settings": {
     "1": {
       "name": "FaucetFun",
@@ -919,5 +921,5 @@
     "25",
     "70"
   ],
-  "last_updated": "2026-12-09T22:03:00.790Z"
+  "last_updated": "2026-12-09T22:07:03.170Z"
 }
