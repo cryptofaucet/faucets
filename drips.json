@@ -107,11 +107,11 @@
     },
     "14": {
       "name": "Adptc",
-      "url": "https://adptc.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:38:52.914Z"
+      "url": "https://adptc.site/?r=37etxqdx",
+      "reward": "0.000005",
+      "coin": "LTC",
+      "minutes": 3,
+      "_updated_at": "2026-12-09T21:39:41.082Z"
     },
     "16": {
       "name": "Cool Faucet.site",
@@ -817,5 +817,5 @@
     "9",
     "14"
   ],
-  "last_updated": "2026-12-09T21:39:12.287Z"
+  "last_updated": "2026-12-09T21:39:41.082Z"
 }
