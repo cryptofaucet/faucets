@@ -69,11 +69,11 @@
     },
     "9": {
       "name": "Nothing Crypto",
-      "url": "https://nothingcry.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:37:44.725Z"
+      "url": "https://nothingcry.site/?r=nf8h9ky2",
+      "reward": "1",
+      "coin": "BTC",
+      "minutes": 10,
+      "_updated_at": "2026-12-09T21:38:33.055Z"
     },
     "10": {
       "name": "Bit Faucet",
@@ -745,5 +745,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T21:37:44.725Z"
+  "last_updated": "2026-12-09T21:38:33.055Z"
 }
