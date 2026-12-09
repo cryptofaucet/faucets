@@ -148,6 +148,14 @@
       "_updated_at": "2026-11-17T11:01:17.396Z",
       "vip": true
     },
+    "19": {
+      "name": "Faas Faucet",
+      "url": "https://faas.farazfaucets.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:43:11.254Z"
+    },
     "20": {
       "name": "Dwes",
       "url": "https://dwes.space/",
@@ -769,5 +777,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T21:40:42.610Z"
+  "last_updated": "2026-12-09T21:43:11.254Z"
 }
