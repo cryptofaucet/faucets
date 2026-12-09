@@ -197,6 +197,14 @@
       "minutes": 10,
       "_updated_at": "2026-12-04T13:49:52.585Z"
     },
+    "25": {
+      "name": "Anonymous Faucet",
+      "url": "https://anonymousfaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:43:56.081Z"
+    },
     "26": {
       "name": "Diamond Ring",
       "url": "https://diamondring.lol/",
@@ -785,5 +793,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T21:43:30.872Z"
+  "last_updated": "2026-12-09T21:43:56.081Z"
 }
