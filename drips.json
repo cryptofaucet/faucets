@@ -65,6 +65,14 @@
       "minutes": 1,
       "_updated_at": "2026-12-09T21:37:11.703Z"
     },
+    "9": {
+      "name": "Nothing Crypto",
+      "url": "https://nothingcry.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:37:44.725Z"
+    },
     "10": {
       "name": "Bit Faucet",
       "url": "https://bitfaucet.offers4all.xyz/",
@@ -799,5 +807,5 @@
     "8",
     "7"
   ],
-  "last_updated": "2026-12-09T21:37:11.703Z"
+  "last_updated": "2026-12-09T21:37:44.725Z"
 }
