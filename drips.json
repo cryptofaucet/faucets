@@ -59,11 +59,11 @@
     },
     "8": {
       "name": "Criptofreefaucet",
-      "url": "https://criptofreefaucet.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:35:55.110Z"
+      "url": "https://criptofreefaucet.site/?r=88vhzbs5",
+      "reward": "1",
+      "coin": "PEPE",
+      "minutes": 1,
+      "_updated_at": "2026-12-09T21:37:11.703Z"
     },
     "10": {
       "name": "Bit Faucet",
@@ -799,5 +799,5 @@
     "8",
     "7"
   ],
-  "last_updated": "2026-12-09T21:36:09.324Z"
+  "last_updated": "2026-12-09T21:37:11.703Z"
 }
