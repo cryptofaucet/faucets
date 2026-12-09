@@ -113,6 +113,14 @@
       "minutes": 3,
       "_updated_at": "2026-12-09T21:39:41.082Z"
     },
+    "15": {
+      "name": "Gems Faucet",
+      "url": "https://gemsfaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:40:14.267Z"
+    },
     "16": {
       "name": "Cool Faucet.site",
       "url": "https://coolfaucetsite.site/?r=cr5a38hz",
@@ -817,5 +825,5 @@
     "9",
     "14"
   ],
-  "last_updated": "2026-12-09T21:39:41.082Z"
+  "last_updated": "2026-12-09T21:40:14.267Z"
 }
