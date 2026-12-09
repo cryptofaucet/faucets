@@ -199,11 +199,11 @@
     },
     "25": {
       "name": "Anonymous Faucet",
-      "url": "https://anonymousfaucet.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:43:56.081Z"
+      "url": "https://anonymousfaucet.site/?r=i6wtw4mi",
+      "reward": "0.001",
+      "coin": "USDT",
+      "minutes": 30,
+      "_updated_at": "2026-12-09T21:45:06.461Z"
     },
     "26": {
       "name": "Diamond Ring",
@@ -793,5 +793,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T21:43:56.081Z"
+  "last_updated": "2026-12-09T21:45:06.461Z"
 }
