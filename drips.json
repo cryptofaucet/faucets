@@ -521,6 +521,14 @@
       "minutes": 1,
       "_updated_at": "2026-12-01T05:54:05.907Z"
     },
+    "66": {
+      "name": "coin-drip.com",
+      "url": "https://coin-drip.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:47:02.957Z"
+    },
     "67": {
       "name": "CryptoMania",
       "url": "https://cryptomania.vip/",
@@ -902,5 +910,5 @@
     "21",
     "25"
   ],
-  "last_updated": "2026-12-09T21:46:40.821Z"
+  "last_updated": "2026-12-09T21:47:02.957Z"
 }
