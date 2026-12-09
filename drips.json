@@ -305,6 +305,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-09T22:39:25.284Z"
     },
+    "39": {
+      "name": "Drips Faucet",
+      "url": "https://dripsfaucet.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:45:47.627Z"
+    },
     "40": {
       "name": "Gimme Crypto",
       "url": "https://gimmecrypto.site/?r=tzedgs9x",
@@ -870,5 +878,5 @@
     "21",
     "25"
   ],
-  "last_updated": "2026-12-09T21:45:20.094Z"
+  "last_updated": "2026-12-09T21:45:47.627Z"
 }
