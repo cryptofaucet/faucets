@@ -161,6 +161,14 @@
       "minutes": 60,
       "_updated_at": "2026-11-29T20:23:00.425Z"
     },
+    "21": {
+      "name": "Ifaucet",
+      "url": "https://ifaucet.click",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:43:30.872Z"
+    },
     "22": {
       "name": "myadsfaucet.website",
       "url": "https://myadsfaucet.website/?r=fv9y3p9k",
@@ -842,5 +850,5 @@
     "14",
     "15"
   ],
-  "last_updated": "2026-12-09T21:43:11.254Z"
+  "last_updated": "2026-12-09T21:43:30.872Z"
 }
