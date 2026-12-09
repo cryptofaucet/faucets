@@ -457,6 +457,14 @@
       "minutes": 1,
       "_updated_at": "2026-12-04T12:38:39.122Z"
     },
+    "58": {
+      "name": "Fun Faucet",
+      "url": "https://funfaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:46:27.895Z"
+    },
     "60": {
       "name": "LTCfaucet",
       "url": "https://ltcfaucet.site/?r=fezuq4te",
@@ -886,5 +894,5 @@
     "21",
     "25"
   ],
-  "last_updated": "2026-12-09T21:46:02.376Z"
+  "last_updated": "2026-12-09T21:46:27.895Z"
 }
