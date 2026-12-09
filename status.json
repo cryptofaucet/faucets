@@ -569,11 +569,11 @@
     },
     "70": {
       "name": "Catch The Rocket",
-      "url": "https://catchtherocket.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:47:32.294Z"
+      "url": "https://catchtherocket.site/?r=qmzru7tx",
+      "reward": "0.0000001",
+      "coin": "SOL",
+      "minutes": 5,
+      "_updated_at": "2026-12-09T21:48:21.383Z"
     },
     "72": {
       "name": "Freeclaim",
@@ -849,5 +849,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T21:47:32.294Z"
+  "last_updated": "2026-12-09T21:48:21.383Z"
 }
