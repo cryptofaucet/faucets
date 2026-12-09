@@ -508,10 +508,10 @@
     "62": {
       "name": "balalove",
       "url": "https://balalove.site/",
-      "reward": "0.001",
+      "reward": "0.0005",
       "coin": "USDC",
       "minutes": 1,
-      "_updated_at": "2026-12-08T00:10:12.373Z",
+      "_updated_at": "2026-12-09T22:10:46.026Z",
       "vip": true
     },
     "63": {
@@ -852,5 +852,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T22:07:38.643Z"
+  "last_updated": "2026-12-09T22:10:46.026Z"
 }
