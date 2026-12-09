@@ -59,6 +59,14 @@
       "minutes": 0,
       "_updated_at": "2026-12-09T21:32:23.324Z"
     },
+    "8": {
+      "name": "Criptofreefaucet",
+      "url": "https://criptofreefaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-09T21:35:55.110Z"
+    },
     "10": {
       "name": "Bit Faucet",
       "url": "https://bitfaucet.offers4all.xyz/",
@@ -729,5 +737,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T21:32:23.324Z"
+  "last_updated": "2026-12-09T21:35:55.110Z"
 }
