@@ -580,11 +580,11 @@
     },
     "71": {
       "name": "HichamFaucet",
-      "url": "https://hichamfaucet.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-10T23:46:57.367Z"
+      "url": "https://hichamfaucet.site/?r=dnkh2z6c",
+      "reward": "0.0005",
+      "coin": "USDT",
+      "minutes": 1,
+      "_updated_at": "2026-12-10T23:47:56.555Z"
     },
     "72": {
       "name": "Freeclaim",
@@ -860,5 +860,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-10T23:46:57.367Z"
+  "last_updated": "2026-12-10T23:47:56.555Z"
 }
