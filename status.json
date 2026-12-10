@@ -578,6 +578,14 @@
       "minutes": 5,
       "_updated_at": "2026-12-09T21:48:21.383Z"
     },
+    "71": {
+      "name": "HichamFaucet",
+      "url": "https://hichamfaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-10T23:46:57.367Z"
+    },
     "72": {
       "name": "Freeclaim",
       "url": "https://freeclaim.de/?r=8kgyzsqy",
@@ -852,5 +860,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-09T22:10:46.026Z"
+  "last_updated": "2026-12-10T23:46:57.367Z"
 }
