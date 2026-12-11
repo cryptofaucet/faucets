@@ -7,7 +7,8 @@
     "BitEarnix (faucet7)",
     "Treasure Faucet (faucet11)",
     "Adptc (faucet14)",
-    "Gems Faucet (faucet15)"
+    "Gems Faucet (faucet15)",
+    "TRONME (faucet17)"
   ],
   "faucet_settings": {
     "1": {
@@ -946,5 +947,5 @@
     "71",
     "87"
   ],
-  "last_updated": "2026-12-11T08:51:11.893Z"
+  "last_updated": "2026-12-11T08:52:51.358Z"
 }
