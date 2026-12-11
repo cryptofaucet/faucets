@@ -662,10 +662,10 @@
     "78": {
       "name": "Tron unlimited! Top TRX..",
       "url": "https://123faucet.com/?r=kvzm25ur",
-      "reward": "0.0015",
+      "reward": "0.001",
       "coin": "TRX",
       "minutes": 5,
-      "_updated_at": "2026-12-01T06:02:37.260Z",
+      "_updated_at": "2026-12-11T09:40:14.310Z",
       "vip": false
     },
     "79": {
@@ -892,5 +892,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T09:39:15.839Z"
+  "last_updated": "2026-12-11T09:40:14.310Z"
 }
