@@ -196,10 +196,10 @@
     "23": {
       "name": "DragonClaims",
       "url": "https://dragonclaims.it.com/?r=z8yyrm5u",
-      "reward": "0.000001",
+      "reward": "0.0000007",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-04T12:05:15.925Z",
+      "_updated_at": "2026-12-11T08:55:20.723Z",
       "vip": false
     },
     "24": {
@@ -878,5 +878,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T08:54:17.694Z"
+  "last_updated": "2026-12-11T08:55:20.723Z"
 }
