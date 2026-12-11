@@ -617,8 +617,8 @@
       "url": "https://coinsip.site/?r=6vei8d24",
       "reward": "0.003092",
       "coin": "DOGE",
-      "minutes": 15,
-      "_updated_at": "2026-12-11T09:37:01.528Z"
+      "minutes": 60,
+      "_updated_at": "2026-12-11T09:37:38.697Z"
     },
     "75": {
       "name": "KingsXstation",
@@ -970,5 +970,5 @@
     "59",
     "66"
   ],
-  "last_updated": "2026-12-11T09:37:01.528Z"
+  "last_updated": "2026-12-11T09:37:38.697Z"
 }
