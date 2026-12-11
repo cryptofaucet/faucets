@@ -6,7 +6,8 @@
     "Dogecoin drip (faucet6)",
     "BitEarnix (faucet7)",
     "Treasure Faucet (faucet11)",
-    "Adptc (faucet14)"
+    "Adptc (faucet14)",
+    "Gems Faucet (faucet15)"
   ],
   "faucet_settings": {
     "1": {
@@ -945,5 +946,5 @@
     "71",
     "87"
   ],
-  "last_updated": "2026-12-11T08:50:51.702Z"
+  "last_updated": "2026-12-11T08:51:11.893Z"
 }
