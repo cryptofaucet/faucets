@@ -12,7 +12,8 @@
     "Faas Faucet (faucet19)",
     "Dwes (faucet20)",
     "Ifaucet (faucet21)",
-    "Anonymous Faucet (faucet25)"
+    "Anonymous Faucet (faucet25)",
+    "LAGFAUCET (faucet32)"
   ],
   "faucet_settings": {
     "1": {
@@ -951,5 +952,5 @@
     "71",
     "87"
   ],
-  "last_updated": "2026-12-11T09:13:08.540Z"
+  "last_updated": "2026-12-11T09:13:40.116Z"
 }
