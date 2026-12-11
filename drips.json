@@ -357,10 +357,10 @@
     "43": {
       "name": "luckfaucet",
       "url": "https://luckfaucet.online/?r=mi7dp3h7",
-      "reward": "0.001",
+      "reward": "0.0008",
       "coin": "DOGE",
       "minutes": 10,
-      "_updated_at": "2026-11-20T06:10:02.053Z"
+      "_updated_at": "2026-12-11T09:19:03.734Z"
     },
     "44": {
       "name": "Auto Crypto",
@@ -956,5 +956,5 @@
     "32",
     "39"
   ],
-  "last_updated": "2026-12-11T09:18:16.056Z"
+  "last_updated": "2026-12-11T09:19:03.734Z"
 }
