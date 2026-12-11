@@ -263,10 +263,10 @@
     "31": {
       "name": "PepeRush",
       "url": "https://peperush.site/?r=xz3j7cpn",
-      "reward": "4",
+      "reward": "6",
       "coin": "PEPE",
       "minutes": 1,
-      "_updated_at": "2026-12-02T11:39:38.443Z",
+      "_updated_at": "2026-12-11T09:13:08.540Z",
       "vip": false
     },
     "32": {
@@ -879,5 +879,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T08:57:30.540Z"
+  "last_updated": "2026-12-11T09:13:08.540Z"
 }
