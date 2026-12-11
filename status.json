@@ -4,7 +4,8 @@
     "FaucetFun (faucet1)",
     "CoinDrip (faucet2)",
     "Dogecoin drip (faucet6)",
-    "BitEarnix (faucet7)"
+    "BitEarnix (faucet7)",
+    "Treasure Faucet (faucet11)"
   ],
   "faucet_settings": {
     "1": {
@@ -871,5 +872,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T08:47:52.117Z"
+  "last_updated": "2026-12-11T08:49:56.717Z"
 }
