@@ -18,7 +18,8 @@
     "Drips Faucet (faucet39)",
     "Faucet.Claimx.Online (faucet48)",
     "freedogecoin.online (faucet49)",
-    "Fun Faucet (faucet58)"
+    "Fun Faucet (faucet58)",
+    "EgoFaucet - Free SOL + 2X Bonus (faucet59)"
   ],
   "faucet_settings": {
     "1": {
@@ -962,5 +963,5 @@
     "58",
     "59"
   ],
-  "last_updated": "2026-12-11T09:27:53.545Z"
+  "last_updated": "2026-12-11T09:27:59.048Z"
 }
