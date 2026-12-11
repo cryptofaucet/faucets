@@ -22,7 +22,8 @@
     "EgoFaucet - Free SOL + 2X Bonus (faucet59)",
     "LTCfaucet (faucet60)",
     "BeezyPay (faucet61)",
-    "faucet2 (faucet64)"
+    "faucet2 (faucet64)",
+    "coin-drip.com (faucet66)"
   ],
   "faucet_settings": {
     "1": {
@@ -889,5 +890,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T09:31:15.679Z"
+  "last_updated": "2026-12-11T09:32:27.655Z"
 }
