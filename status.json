@@ -315,10 +315,10 @@
     "37": {
       "name": "APower",
       "url": "https://apower.site/",
-      "reward": "0.0005",
+      "reward": "0.01",
       "coin": "POL",
       "minutes": 30,
-      "_updated_at": "2026-12-02T11:43:25.088Z"
+      "_updated_at": "2026-12-11T09:16:25.543Z"
     },
     "38": {
       "name": "Earnfree",
@@ -881,5 +881,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T09:15:17.883Z"
+  "last_updated": "2026-12-11T09:16:25.543Z"
 }
