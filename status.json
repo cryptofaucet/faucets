@@ -19,7 +19,8 @@
     "Faucet.Claimx.Online (faucet48)",
     "freedogecoin.online (faucet49)",
     "Fun Faucet (faucet58)",
-    "EgoFaucet - Free SOL + 2X Bonus (faucet59)"
+    "EgoFaucet - Free SOL + 2X Bonus (faucet59)",
+    "LTCfaucet (faucet60)"
   ],
   "faucet_settings": {
     "1": {
@@ -886,5 +887,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T09:27:59.048Z"
+  "last_updated": "2026-12-11T09:29:29.605Z"
 }
