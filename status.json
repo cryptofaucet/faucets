@@ -458,10 +458,10 @@
     "54": {
       "name": "Fastclaim",
       "url": "https://fastclaim.top/",
-      "reward": "0.000003",
+      "reward": "0.0000001",
       "coin": "USDT",
       "minutes": 1,
-      "_updated_at": "2026-12-06T15:33:14.059Z"
+      "_updated_at": "2026-12-11T09:25:16.678Z"
     },
     "55": {
       "name": "BitClaims",
@@ -884,5 +884,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T09:21:30.860Z"
+  "last_updated": "2026-12-11T09:25:16.678Z"
 }
