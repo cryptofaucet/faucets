@@ -10,7 +10,8 @@
     "Gems Faucet (faucet15)",
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
-    "Dwes (faucet20)"
+    "Dwes (faucet20)",
+    "Ifaucet (faucet21)"
   ],
   "faucet_settings": {
     "1": {
@@ -949,5 +950,5 @@
     "71",
     "87"
   ],
-  "last_updated": "2026-12-11T08:54:03.162Z"
+  "last_updated": "2026-12-11T08:54:17.694Z"
 }
