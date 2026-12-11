@@ -13,7 +13,8 @@
     "Dwes (faucet20)",
     "Ifaucet (faucet21)",
     "Anonymous Faucet (faucet25)",
-    "LAGFAUCET (faucet32)"
+    "LAGFAUCET (faucet32)",
+    "DM Crypto (faucet35)"
   ],
   "faucet_settings": {
     "1": {
@@ -880,5 +881,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T09:13:40.116Z"
+  "last_updated": "2026-12-11T09:15:17.883Z"
 }
