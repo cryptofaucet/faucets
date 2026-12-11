@@ -15,7 +15,8 @@
     "Anonymous Faucet (faucet25)",
     "LAGFAUCET (faucet32)",
     "DM Crypto (faucet35)",
-    "Drips Faucet (faucet39)"
+    "Drips Faucet (faucet39)",
+    "Faucet.Claimx.Online (faucet48)"
   ],
   "faucet_settings": {
     "1": {
@@ -957,5 +958,5 @@
     "39",
     "48"
   ],
-  "last_updated": "2026-12-11T09:21:18.592Z"
+  "last_updated": "2026-12-11T09:21:22.673Z"
 }
