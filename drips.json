@@ -17,7 +17,8 @@
     "DM Crypto (faucet35)",
     "Drips Faucet (faucet39)",
     "Faucet.Claimx.Online (faucet48)",
-    "freedogecoin.online (faucet49)"
+    "freedogecoin.online (faucet49)",
+    "Fun Faucet (faucet58)"
   ],
   "faucet_settings": {
     "1": {
@@ -960,5 +961,5 @@
     "48",
     "58"
   ],
-  "last_updated": "2026-12-11T09:27:26.852Z"
+  "last_updated": "2026-12-11T09:27:33.233Z"
 }
