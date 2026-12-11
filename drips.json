@@ -20,7 +20,8 @@
     "freedogecoin.online (faucet49)",
     "Fun Faucet (faucet58)",
     "EgoFaucet - Free SOL + 2X Bonus (faucet59)",
-    "LTCfaucet (faucet60)"
+    "LTCfaucet (faucet60)",
+    "BeezyPay (faucet61)"
   ],
   "faucet_settings": {
     "1": {
@@ -964,5 +965,5 @@
     "58",
     "59"
   ],
-  "last_updated": "2026-12-11T09:29:29.605Z"
+  "last_updated": "2026-12-11T09:29:59.221Z"
 }
