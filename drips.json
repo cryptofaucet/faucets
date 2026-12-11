@@ -2,7 +2,8 @@
   "disabled_faucets": [
     "CryptoMania (faucet67)",
     "FaucetFun (faucet1)",
-    "CoinDrip (faucet2)"
+    "CoinDrip (faucet2)",
+    "Dogecoin drip (faucet6)"
   ],
   "faucet_settings": {
     "1": {
@@ -941,5 +942,5 @@
     "71",
     "87"
   ],
-  "last_updated": "2026-12-11T08:46:21.876Z"
+  "last_updated": "2026-12-11T08:46:37.709Z"
 }
