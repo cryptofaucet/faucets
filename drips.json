@@ -692,6 +692,14 @@
       "minutes": 5,
       "_updated_at": "2026-12-07T23:35:48.531Z"
     },
+    "87": {
+      "name": "arcana",
+      "url": "https://arcanaearn.online",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-11T08:41:47.983Z"
+    },
     "88": {
       "name": "BitBitFlow",
       "url": "https://bitbitflow.online/?r=7am47sjd",
@@ -931,5 +939,5 @@
     "70",
     "71"
   ],
-  "last_updated": "2026-12-10T23:47:56.555Z"
+  "last_updated": "2026-12-11T08:41:47.983Z"
 }
