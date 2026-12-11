@@ -14,7 +14,8 @@
     "Ifaucet (faucet21)",
     "Anonymous Faucet (faucet25)",
     "LAGFAUCET (faucet32)",
-    "DM Crypto (faucet35)"
+    "DM Crypto (faucet35)",
+    "Drips Faucet (faucet39)"
   ],
   "faucet_settings": {
     "1": {
@@ -955,5 +956,5 @@
     "32",
     "39"
   ],
-  "last_updated": "2026-12-11T09:17:05.315Z"
+  "last_updated": "2026-12-11T09:17:11.596Z"
 }
