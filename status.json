@@ -68,10 +68,10 @@
     "8": {
       "name": "Criptofreefaucet",
       "url": "https://criptofreefaucet.site/?r=88vhzbs5",
-      "reward": "1",
+      "reward": "10",
       "coin": "PEPE",
       "minutes": 1,
-      "_updated_at": "2026-12-09T21:37:11.703Z"
+      "_updated_at": "2026-12-11T08:47:52.117Z"
     },
     "9": {
       "name": "Nothing Crypto",
@@ -871,5 +871,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T08:47:08.669Z"
+  "last_updated": "2026-12-11T08:47:52.117Z"
 }
