@@ -751,6 +751,14 @@
       "_updated_at": "2026-11-17T11:31:54.410Z",
       "vip": false
     },
+    "89": {
+      "name": "Torneira Dogecoin",
+      "url": "https://torneira.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-12T19:27:02.465Z"
+    },
     "90": {
       "name": "Easy Faucet",
       "url": "https://easyfaucet.io/?r=9e936i56",
@@ -894,5 +902,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-11T09:48:30.503Z"
+  "last_updated": "2026-12-12T19:27:02.465Z"
 }
