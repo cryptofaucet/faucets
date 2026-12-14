@@ -15,7 +15,6 @@
     "Fun Faucet (faucet58)",
     "EgoFaucet - Free SOL + 2X Bonus (faucet59)",
     "LTCfaucet (faucet60)",
-    "BeezyPay (faucet61)",
     "faucet2 (faucet64)",
     "coin-drip.com (faucet66)",
     "Faucet Claimer (faucet69)",
@@ -490,14 +489,6 @@
       "minutes": 4,
       "_updated_at": "2026-11-17T11:18:55.252Z"
     },
-    "61": {
-      "name": "BeezyPay",
-      "url": "https://beezypay.space/?r=wpr6szuu",
-      "reward": "0.0000015",
-      "coin": "LTC",
-      "minutes": 1,
-      "_updated_at": "2026-12-05T17:22:01.552Z"
-    },
     "62": {
       "name": "balalove",
       "url": "https://balalove.site/",
@@ -885,5 +876,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:20:54.384Z"
+  "last_updated": "2026-12-14T18:21:45.944Z"
 }
