@@ -571,10 +571,10 @@
     "74": {
       "name": "CoinSip",
       "url": "https://coinsip.site/?r=6vei8d24",
-      "reward": "0.003092",
+      "reward": "0.00001",
       "coin": "DOGE",
       "minutes": 60,
-      "_updated_at": "2026-12-11T09:37:38.697Z"
+      "_updated_at": "2026-12-14T18:43:43.359Z"
     },
     "75": {
       "name": "KingsXstation",
@@ -858,5 +858,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:41:36.287Z"
+  "last_updated": "2026-12-14T18:43:43.359Z"
 }
