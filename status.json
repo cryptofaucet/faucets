@@ -341,15 +341,6 @@
       "minutes": 10,
       "_updated_at": "2026-12-05T13:46:46.024Z"
     },
-    "41": {
-      "name": "Faucet Funds",
-      "url": "https://faucetfunds.com/?r=jpvu2kcu",
-      "reward": "0.00005",
-      "coin": "USDT",
-      "minutes": 5,
-      "_updated_at": "2026-11-17T11:11:08.280Z",
-      "vip": true
-    },
     "42": {
       "name": "liteClaim",
       "url": "https://liteclaim.online/",
@@ -902,5 +893,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:04:50.958Z"
+  "last_updated": "2026-12-14T18:09:29.309Z"
 }
