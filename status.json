@@ -509,10 +509,10 @@
     "65": {
       "name": "pkfaucet Instant withdrawal site",
       "url": "https://pkfaucet.top/",
-      "reward": "0.00000001",
+      "reward": "0.000003",
       "coin": "USDT",
       "minutes": 1,
-      "_updated_at": "2026-12-01T05:54:05.907Z"
+      "_updated_at": "2026-12-14T18:27:11.431Z"
     },
     "66": {
       "name": "coin-drip.com",
@@ -868,5 +868,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:26:13.113Z"
+  "last_updated": "2026-12-14T18:27:11.431Z"
 }
