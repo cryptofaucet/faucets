@@ -70,6 +70,14 @@
       "minutes": 1,
       "_updated_at": "2026-12-11T08:46:21.876Z"
     },
+    "6": {
+      "name": "CRYPTOCURRENCY.FUN",
+      "url": "https://cryptocurrency.fun",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-14T17:43:00.588Z"
+    },
     "7": {
       "name": "BitEarnix",
       "url": "https://bitearnix.com",
@@ -987,5 +995,5 @@
     "59",
     "66"
   ],
-  "last_updated": "2026-12-14T17:42:10.591Z"
+  "last_updated": "2026-12-14T17:43:00.588Z"
 }
