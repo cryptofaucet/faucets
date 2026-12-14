@@ -10,7 +10,6 @@
     "Faas Faucet (faucet19)",
     "Anonymous Faucet (faucet25)",
     "LAGFAUCET (faucet32)",
-    "DM Crypto (faucet35)",
     "Drips Faucet (faucet39)",
     "Faucet.Claimx.Online (faucet48)",
     "freedogecoin.online (faucet49)",
@@ -301,15 +300,6 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-09T22:27:07.828Z"
-    },
-    "35": {
-      "name": "DM Crypto",
-      "url": "https://dmcrypto.site/?r=drcb98js",
-      "reward": "0.00003",
-      "coin": "USDT",
-      "minutes": 5,
-      "_updated_at": "2026-11-17T11:08:40.849Z",
-      "vip": false
     },
     "36": {
       "name": "freeusdt faucet",
@@ -912,5 +902,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:01:04.591Z"
+  "last_updated": "2026-12-14T18:04:02.407Z"
 }
