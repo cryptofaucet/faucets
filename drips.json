@@ -536,10 +536,10 @@
     "70": {
       "name": "Catch The Rocket",
       "url": "https://catchtherocket.site/?r=qmzru7tx",
-      "reward": "0.00000017",
+      "reward": "0.0000002",
       "coin": "SOL",
-      "minutes": 5,
-      "_updated_at": "2026-12-11T09:35:37.769Z"
+      "minutes": 2,
+      "_updated_at": "2026-12-14T18:36:44.216Z"
     },
     "71": {
       "name": "HichamFaucet",
@@ -941,5 +941,5 @@
     "21",
     "31"
   ],
-  "last_updated": "2026-12-14T18:28:19.658Z"
+  "last_updated": "2026-12-14T18:36:44.216Z"
 }
