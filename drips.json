@@ -8,7 +8,6 @@
     "Gems Faucet (faucet15)",
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
-    "Dwes (faucet20)",
     "Ifaucet (faucet21)",
     "Anonymous Faucet (faucet25)",
     "LAGFAUCET (faucet32)",
@@ -183,14 +182,6 @@
       "coin": "",
       "minutes": 0,
       "_updated_at": "2026-12-09T21:43:11.254Z"
-    },
-    "20": {
-      "name": "Dwes",
-      "url": "https://dwes.space/",
-      "reward": "0.001",
-      "coin": "USDT",
-      "minutes": 60,
-      "_updated_at": "2026-11-29T20:23:00.425Z"
     },
     "21": {
       "name": "Ifaucet",
@@ -953,7 +944,6 @@
     "23",
     "11",
     "13",
-    "20",
     "16",
     "22",
     "26",
@@ -997,5 +987,5 @@
     "66",
     "6"
   ],
-  "last_updated": "2026-12-14T17:48:52.757Z"
+  "last_updated": "2026-12-14T17:49:13.195Z"
 }
