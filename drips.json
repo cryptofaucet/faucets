@@ -25,7 +25,8 @@
     "PulseFaucet (faucet24)",
     "Planet Faucet (faucet27)",
     "Gingerfaucet (faucet56)",
-    "balalove (faucet62)"
+    "balalove (faucet62)",
+    "Ethiomi faucet (faucet76)"
   ],
   "faucet_settings": {
     "1": {
@@ -931,5 +932,5 @@
     "21",
     "31"
   ],
-  "last_updated": "2026-12-14T18:43:43.359Z"
+  "last_updated": "2026-12-14T18:44:11.593Z"
 }
