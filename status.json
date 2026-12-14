@@ -74,11 +74,11 @@
     },
     "6": {
       "name": "CRYPTOCURRENCY.FUN",
-      "url": "https://cryptocurrency.fun",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-14T17:43:00.588Z"
+      "url": "https://cryptocurrency.fun/?r=jf9egm83",
+      "reward": "0.008",
+      "coin": "DOGE",
+      "minutes": 5,
+      "_updated_at": "2026-12-14T17:43:55.918Z"
     },
     "7": {
       "name": "BitEarnix",
@@ -918,5 +918,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T17:43:00.588Z"
+  "last_updated": "2026-12-14T17:43:55.918Z"
 }
