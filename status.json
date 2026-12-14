@@ -188,11 +188,11 @@
     },
     "20": {
       "name": "Coin-Rush",
-      "url": "https://coin-rush.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-14T17:49:54.625Z"
+      "url": "https://coin-rush.site/?r=b5ega28k",
+      "reward": "0.0009",
+      "coin": "USDT",
+      "minutes": 20,
+      "_updated_at": "2026-12-14T17:51:13.436Z"
     },
     "21": {
       "name": "Ifaucet",
@@ -919,5 +919,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T17:49:54.625Z"
+  "last_updated": "2026-12-14T17:51:13.436Z"
 }
