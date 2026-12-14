@@ -137,6 +137,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-29T14:10:08.534Z"
     },
+    "14": {
+      "name": "alwaysclaim",
+      "url": "https://alwaysclaim.online",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-14T17:46:31.001Z"
+    },
     "15": {
       "name": "Gems Faucet",
       "url": "https://gemsfaucet.site",
@@ -911,5 +919,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T17:46:12.017Z"
+  "last_updated": "2026-12-14T17:46:31.001Z"
 }
