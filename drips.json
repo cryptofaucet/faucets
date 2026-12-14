@@ -28,7 +28,8 @@
     "BigMob Faucet (faucet12)",
     "earncycles (faucet13)",
     "Faucetino (faucet18)",
-    "PulseFaucet (faucet24)"
+    "PulseFaucet (faucet24)",
+    "Planet Faucet (faucet27)"
   ],
   "faucet_settings": {
     "1": {
@@ -987,5 +988,5 @@
     "20",
     "21"
   ],
-  "last_updated": "2026-12-14T18:00:54.054Z"
+  "last_updated": "2026-12-14T18:01:04.591Z"
 }
