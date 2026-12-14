@@ -137,11 +137,11 @@
     },
     "14": {
       "name": "alwaysclaim",
-      "url": "https://alwaysclaim.online",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-14T17:46:31.001Z"
+      "url": "https://alwaysclaim.online/",
+      "reward": "0.0000007",
+      "coin": "LTC",
+      "minutes": 1,
+      "_updated_at": "2026-12-14T17:47:14.293Z"
     },
     "15": {
       "name": "Gems Faucet",
@@ -996,5 +996,5 @@
     "66",
     "6"
   ],
-  "last_updated": "2026-12-14T17:46:31.001Z"
+  "last_updated": "2026-12-14T17:47:14.293Z"
 }
