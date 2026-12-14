@@ -27,7 +27,8 @@
     "Faucetino (faucet18)",
     "PulseFaucet (faucet24)",
     "Planet Faucet (faucet27)",
-    "Gingerfaucet (faucet56)"
+    "Gingerfaucet (faucet56)",
+    "balalove (faucet62)"
   ],
   "faucet_settings": {
     "1": {
@@ -876,5 +877,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:21:45.944Z"
+  "last_updated": "2026-12-14T18:22:14.064Z"
 }
