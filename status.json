@@ -186,6 +186,14 @@
       "minutes": 0,
       "_updated_at": "2026-12-09T21:43:11.254Z"
     },
+    "20": {
+      "name": "Coin-Rush",
+      "url": "https://coin-rush.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-14T17:49:54.625Z"
+    },
     "21": {
       "name": "Ifaucet",
       "url": "https://ifaucet.click",
@@ -911,5 +919,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T17:49:13.195Z"
+  "last_updated": "2026-12-14T17:49:54.625Z"
 }
