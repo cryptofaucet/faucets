@@ -16,7 +16,6 @@
     "EgoFaucet - Free SOL + 2X Bonus (faucet59)",
     "LTCfaucet (faucet60)",
     "Faucet Claimer (faucet69)",
-    "HichamFaucet (faucet71)",
     "arcana (faucet87)",
     "USDT Games (faucet97)",
     "TimmyTime Faucet (faucet4)",
@@ -553,14 +552,6 @@
       "minutes": 2,
       "_updated_at": "2026-12-14T18:36:44.216Z"
     },
-    "71": {
-      "name": "HichamFaucet",
-      "url": "https://hichamfaucet.site/?r=dnkh2z6c",
-      "reward": "0.0005",
-      "coin": "USDT",
-      "minutes": 1,
-      "_updated_at": "2026-12-10T23:47:56.555Z"
-    },
     "72": {
       "name": "Freeclaim",
       "url": "https://freeclaim.de/?r=8kgyzsqy",
@@ -867,5 +858,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:36:44.216Z"
+  "last_updated": "2026-12-14T18:41:36.287Z"
 }
