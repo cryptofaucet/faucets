@@ -503,11 +503,11 @@
     },
     "66": {
       "name": "coin-drip.com",
-      "url": "https://coin-drip.com",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:47:02.957Z"
+      "url": "https://coin-drip.com/?r=87j572mq",
+      "reward": "0.002",
+      "coin": "TON",
+      "minutes": 20,
+      "_updated_at": "2026-12-14T18:28:19.658Z"
     },
     "67": {
       "name": "CryptoMania",
@@ -941,5 +941,5 @@
     "21",
     "31"
   ],
-  "last_updated": "2026-12-14T18:27:35.594Z"
+  "last_updated": "2026-12-14T18:28:19.658Z"
 }
