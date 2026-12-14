@@ -193,6 +193,14 @@
       "minutes": 20,
       "_updated_at": "2026-12-14T17:51:13.436Z"
     },
+    "21": {
+      "name": "SMSCRYPTOFAUCET",
+      "url": "https://smscryptofaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-14T17:56:01.626Z"
+    },
     "22": {
       "name": "myadsfaucet.website",
       "url": "https://myadsfaucet.website/?r=fv9y3p9k",
@@ -910,5 +918,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T17:55:22.837Z"
+  "last_updated": "2026-12-14T17:56:01.626Z"
 }
