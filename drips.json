@@ -28,7 +28,8 @@
     "USDT Games (faucet97)",
     "TimmyTime Faucet (faucet4)",
     "BigMob Faucet (faucet12)",
-    "earncycles (faucet13)"
+    "earncycles (faucet13)",
+    "Faucetino (faucet18)"
   ],
   "faucet_settings": {
     "1": {
@@ -996,5 +997,5 @@
     "66",
     "6"
   ],
-  "last_updated": "2026-12-14T17:47:14.293Z"
+  "last_updated": "2026-12-14T17:48:52.757Z"
 }
