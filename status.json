@@ -442,10 +442,10 @@
     "55": {
       "name": "BitClaims",
       "url": "https://bitclaims.online/?r=gra3em2q",
-      "reward": "0.0000008",
+      "reward": "0.0000007",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-11T09:26:30.224Z",
+      "_updated_at": "2026-12-14T18:16:02.528Z",
       "vip": false
     },
     "56": {
@@ -884,5 +884,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:11:38.526Z"
+  "last_updated": "2026-12-14T18:16:02.528Z"
 }
