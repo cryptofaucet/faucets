@@ -27,7 +27,8 @@
     "earncycles (faucet13)",
     "Faucetino (faucet18)",
     "PulseFaucet (faucet24)",
-    "Planet Faucet (faucet27)"
+    "Planet Faucet (faucet27)",
+    "Gingerfaucet (faucet56)"
   ],
   "faucet_settings": {
     "1": {
@@ -884,5 +885,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:16:02.528Z"
+  "last_updated": "2026-12-14T18:20:17.423Z"
 }
