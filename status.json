@@ -28,7 +28,8 @@
     "arcana (faucet87)",
     "USDT Games (faucet97)",
     "TimmyTime Faucet (faucet4)",
-    "BigMob Faucet (faucet12)"
+    "BigMob Faucet (faucet12)",
+    "earncycles (faucet13)"
   ],
   "faucet_settings": {
     "1": {
@@ -919,5 +920,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T17:45:06.211Z"
+  "last_updated": "2026-12-14T17:45:33.319Z"
 }
