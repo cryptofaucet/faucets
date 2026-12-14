@@ -5,7 +5,6 @@
     "CoinDrip (faucet2)",
     "BitEarnix (faucet7)",
     "Treasure Faucet (faucet11)",
-    "Adptc (faucet14)",
     "Gems Faucet (faucet15)",
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
@@ -135,14 +134,6 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-29T14:10:08.534Z"
-    },
-    "14": {
-      "name": "Adptc",
-      "url": "https://adptc.site/?r=37etxqdx",
-      "reward": "0.000005",
-      "coin": "LTC",
-      "minutes": 3,
-      "_updated_at": "2026-12-09T21:39:41.082Z"
     },
     "15": {
       "name": "Gems Faucet",
@@ -981,7 +972,6 @@
     "8",
     "7",
     "9",
-    "14",
     "15",
     "17",
     "19",
@@ -998,5 +988,5 @@
     "66",
     "6"
   ],
-  "last_updated": "2026-12-14T17:45:33.319Z"
+  "last_updated": "2026-12-14T17:46:12.017Z"
 }
