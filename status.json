@@ -12,7 +12,6 @@
     "LAGFAUCET (faucet32)",
     "Drips Faucet (faucet39)",
     "Faucet.Claimx.Online (faucet48)",
-    "freedogecoin.online (faucet49)",
     "Fun Faucet (faucet58)",
     "EgoFaucet - Free SOL + 2X Bonus (faucet59)",
     "LTCfaucet (faucet60)",
@@ -397,14 +396,6 @@
       "coin": "",
       "minutes": 0,
       "_updated_at": "2026-12-09T21:46:02.376Z"
-    },
-    "49": {
-      "name": "freedogecoin.online",
-      "url": "https://freedogecoin.online/?r=ntz5xt6t",
-      "reward": "0.001",
-      "coin": "DOGE",
-      "minutes": 60,
-      "_updated_at": "2026-11-22T06:16:43.589Z"
     },
     "50": {
       "name": "Diamondfaucet",
@@ -893,5 +884,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T18:09:29.309Z"
+  "last_updated": "2026-12-14T18:11:38.526Z"
 }
