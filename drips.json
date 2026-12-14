@@ -230,6 +230,14 @@
       "minutes": 30,
       "_updated_at": "2026-12-09T21:45:06.461Z"
     },
+    "26": {
+      "name": "extraCoins",
+      "url": "https://extracoins.online",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-14T19:30:42.278Z"
+    },
     "27": {
       "name": "Planet Faucet",
       "url": "https://planetfaucet.com/?r=8up9d3v5",
@@ -928,5 +936,5 @@
     "92",
     "93"
   ],
-  "last_updated": "2026-12-14T19:18:15.067Z"
+  "last_updated": "2026-12-14T19:30:42.278Z"
 }
