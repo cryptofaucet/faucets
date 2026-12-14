@@ -27,7 +27,8 @@
     "TimmyTime Faucet (faucet4)",
     "BigMob Faucet (faucet12)",
     "earncycles (faucet13)",
-    "Faucetino (faucet18)"
+    "Faucetino (faucet18)",
+    "PulseFaucet (faucet24)"
   ],
   "faucet_settings": {
     "1": {
@@ -918,5 +919,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T17:56:48.370Z"
+  "last_updated": "2026-12-14T18:00:36.060Z"
 }
