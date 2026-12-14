@@ -93,8 +93,8 @@
       "url": "https://nothingcry.site/?r=nf8h9ky2",
       "reward": "0.00000001",
       "coin": "BTC",
-      "minutes": 10,
-      "_updated_at": "2026-12-09T22:03:00.790Z"
+      "minutes": 15,
+      "_updated_at": "2026-12-14T17:42:10.591Z"
     },
     "10": {
       "name": "Bit Faucet",
@@ -910,5 +910,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T17:41:14.487Z"
+  "last_updated": "2026-12-14T17:42:10.591Z"
 }
