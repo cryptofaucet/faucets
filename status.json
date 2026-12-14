@@ -8,7 +8,6 @@
     "Gems Faucet (faucet15)",
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
-    "Ifaucet (faucet21)",
     "Anonymous Faucet (faucet25)",
     "LAGFAUCET (faucet32)",
     "DM Crypto (faucet35)",
@@ -193,14 +192,6 @@
       "coin": "USDT",
       "minutes": 20,
       "_updated_at": "2026-12-14T17:51:13.436Z"
-    },
-    "21": {
-      "name": "Ifaucet",
-      "url": "https://ifaucet.click",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:43:30.872Z"
     },
     "22": {
       "name": "myadsfaucet.website",
@@ -919,5 +910,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-14T17:51:13.436Z"
+  "last_updated": "2026-12-14T17:55:22.837Z"
 }
