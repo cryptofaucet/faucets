@@ -422,14 +422,6 @@
       "minutes": 1,
       "_updated_at": "2026-11-09T23:28:06.352Z"
     },
-    "53": {
-      "name": "Bitcoplay - Earn Online",
-      "url": "https://bitcoplay.site/",
-      "reward": "0.0001",
-      "coin": "DOGE",
-      "minutes": 1,
-      "_updated_at": "2026-11-09T23:29:34.542Z"
-    },
     "54": {
       "name": "Fastclaim",
       "url": "https://fastclaim.top/",
@@ -857,7 +849,6 @@
     "50",
     "51",
     "52",
-    "53",
     "60",
     "121",
     "63",
@@ -937,5 +928,5 @@
     "93",
     "26"
   ],
-  "last_updated": "2026-12-16T20:40:22.640Z"
+  "last_updated": "2026-12-16T21:33:47.415Z"
 }
