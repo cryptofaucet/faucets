@@ -355,6 +355,14 @@
       "minutes": 10,
       "_updated_at": "2026-12-05T13:46:46.024Z"
     },
+    "41": {
+      "name": "claims4coins",
+      "url": "https://claims4coins.online",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-16T22:41:51.894Z"
+    },
     "42": {
       "name": "liteClaim",
       "url": "https://liteclaim.online/",
@@ -848,5 +856,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-16T22:41:17.784Z"
+  "last_updated": "2026-12-16T22:41:51.894Z"
 }
