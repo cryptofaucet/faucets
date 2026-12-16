@@ -678,10 +678,10 @@
     "87": {
       "name": "arcana",
       "url": "https://arcanaearn.online/?r=hhzhmgus",
-      "reward": "0.0005",
+      "reward": "0.00005",
       "coin": "TON",
       "minutes": 15,
-      "_updated_at": "2026-12-11T08:42:40.097Z"
+      "_updated_at": "2026-12-16T22:15:16.295Z"
     },
     "88": {
       "name": "BitBitFlow",
@@ -850,5 +850,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-16T22:14:20.842Z"
+  "last_updated": "2026-12-16T22:15:16.295Z"
 }
