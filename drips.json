@@ -232,11 +232,11 @@
     },
     "26": {
       "name": "extraCoins",
-      "url": "https://extracoins.online",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-14T19:30:42.278Z"
+      "url": "https://extracoins.online/",
+      "reward": "0.0000007",
+      "coin": "LTC",
+      "minutes": 1,
+      "_updated_at": "2026-12-16T20:40:14.576Z"
     },
     "27": {
       "name": "Planet Faucet",
@@ -936,5 +936,5 @@
     "92",
     "93"
   ],
-  "last_updated": "2026-12-16T20:34:48.341Z"
+  "last_updated": "2026-12-16T20:40:14.576Z"
 }
