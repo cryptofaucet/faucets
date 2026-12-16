@@ -600,10 +600,10 @@
     "79": {
       "name": "Faucetjems",
       "url": "https://faucetjems.top/",
-      "reward": "0.00022",
-      "coin": "USDT",
+      "reward": "0.00000003",
+      "coin": "BNB",
       "minutes": 2,
-      "_updated_at": "2026-12-14T18:50:11.993Z"
+      "_updated_at": "2026-12-16T22:07:17.749Z"
     },
     "80": {
       "name": "CryptoGravyTron",
@@ -927,5 +927,5 @@
     "93",
     "26"
   ],
-  "last_updated": "2026-12-16T21:51:50.077Z"
+  "last_updated": "2026-12-16T22:07:17.749Z"
 }
