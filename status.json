@@ -26,7 +26,8 @@
     "Tron unlimited! Top TRX.. (faucet78)",
     "BitBitFlow (faucet88)",
     "Gota Cripto (faucet92)",
-    "OGMA AD SPACE (faucet3)"
+    "OGMA AD SPACE (faucet3)",
+    "Coin-Rush (faucet20)"
   ],
   "faucet_settings": {
     "1": {
@@ -858,5 +859,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-16T20:34:23.028Z"
+  "last_updated": "2026-12-16T20:34:48.341Z"
 }
