@@ -187,10 +187,10 @@
     "20": {
       "name": "Coin-Rush",
       "url": "https://coin-rush.site/?r=b5ega28k",
-      "reward": "0.0009",
+      "reward": "0.001",
       "coin": "USDT",
       "minutes": 20,
-      "_updated_at": "2026-12-14T17:51:13.436Z"
+      "_updated_at": "2026-12-16T20:34:23.028Z"
     },
     "21": {
       "name": "SMSCRYPTOFAUCET",
@@ -858,5 +858,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-16T20:31:34.608Z"
+  "last_updated": "2026-12-16T20:34:23.028Z"
 }
