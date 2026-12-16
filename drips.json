@@ -351,11 +351,11 @@
     },
     "41": {
       "name": "claims4coins",
-      "url": "https://claims4coins.online",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-16T22:41:51.894Z"
+      "url": "https://claims4coins.online/",
+      "reward": "0.0000007",
+      "coin": "LTC",
+      "minutes": 1,
+      "_updated_at": "2026-12-16T22:42:39.921Z"
     },
     "42": {
       "name": "liteClaim",
@@ -936,5 +936,5 @@
     "35",
     "41"
   ],
-  "last_updated": "2026-12-16T22:42:10.442Z"
+  "last_updated": "2026-12-16T22:42:39.921Z"
 }
