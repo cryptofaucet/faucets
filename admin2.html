@@ -1372,7 +1372,7 @@ async function scanFaucetPay() {
     if (!btn) return;
 
     btn.disabled = true;
-    fpSetStatus("Сканирую 22 валюты... Это может занять 2–5 минут.", "#ffcc00");
+    fpSetStatus("Сканирую 23 валюты... Это может занять 2–5 минут.", "#ffcc00");
 
     try {
         const response = await fetch(SCAN_API + "/faucetpay-faucets", { cache: "no-store" });
