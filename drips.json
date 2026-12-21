@@ -1,6 +1,5 @@
 {
   "disabled_faucets": [
-    "CryptoMania (faucet67)",
     "Treasure Faucet (faucet11)",
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
@@ -435,14 +434,6 @@
       "minutes": 20,
       "_updated_at": "2026-12-14T18:28:19.658Z"
     },
-    "67": {
-      "name": "CryptoMania",
-      "url": "https://cryptomania.vip/",
-      "reward": "0.1",
-      "coin": "DOGE",
-      "minutes": 60,
-      "_updated_at": "2026-12-03T13:46:54.625Z"
-    },
     "68": {
       "name": "Brazas Earn",
       "url": "https://bbux.net/?r=qdtjp9xz",
@@ -787,7 +778,6 @@
     "42",
     "44",
     "62",
-    "67",
     "69",
     "74",
     "76",
@@ -819,5 +809,5 @@
     "41",
     "49"
   ],
-  "last_updated": "2026-12-21T19:03:56.686Z"
+  "last_updated": "2026-12-21T19:04:07.876Z"
 }
