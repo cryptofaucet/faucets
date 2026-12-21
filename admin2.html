@@ -964,6 +964,9 @@ async function deleteFaucet(name, id, button) {
         vipFaucets.delete(idString);
         markStatsUpdated(timestamp);
         renderAdminList();
+        if (!document.getElementById("foundPanel").classList.contains("hidden")) {
+    renderMissing(findMissingFaucets());
+}
         alert(`Кран «${name}» (ID ${idString}) удалён из обеих страниц и обоих JSON.`);
     } catch (error) {
         console.error("Ошибка удаления крана:", error);
