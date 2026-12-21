@@ -428,14 +428,6 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T11:15:42.415Z"
     },
-    "52": {
-      "name": "Watchearn Faucet",
-      "url": "https://watchearn.ltd/",
-      "reward": "0.0001",
-      "coin": "DOGE",
-      "minutes": 1,
-      "_updated_at": "2026-11-09T23:28:06.352Z"
-    },
     "54": {
       "name": "Fastclaim",
       "url": "https://fastclaim.top/",
@@ -854,7 +846,6 @@
     "47",
     "50",
     "51",
-    "52",
     "60",
     "121",
     "63",
@@ -935,5 +926,5 @@
     "41",
     "49"
   ],
-  "last_updated": "2026-12-21T18:39:08.176Z"
+  "last_updated": "2026-12-21T18:47:24.021Z"
 }
