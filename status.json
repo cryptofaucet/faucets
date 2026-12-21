@@ -4,7 +4,6 @@
     "Treasure Faucet (faucet11)",
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
-    "Faucet.Claimx.Online (faucet48)",
     "Fun Faucet (faucet58)",
     "EgoFaucet - Free SOL + 2X Bonus (faucet59)",
     "LTCfaucet (faucet60)",
@@ -346,14 +345,6 @@
       "coin": "DOGE",
       "minutes": 5,
       "_updated_at": "2026-11-17T11:13:34.618Z"
-    },
-    "48": {
-      "name": "Faucet.Claimx.Online",
-      "url": "https://faucet.claimx.online",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:46:02.376Z"
     },
     "49": {
       "name": "claimgo",
@@ -765,5 +756,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-21T19:03:29.894Z"
+  "last_updated": "2026-12-21T19:03:43.904Z"
 }
