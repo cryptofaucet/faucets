@@ -14,7 +14,6 @@
     "Gota Cripto (faucet92)",
     "OGMA AD SPACE (faucet3)",
     "Coin-Rush (faucet20)",
-    "CoinSip (faucet74)",
     "Ganhe litecoin Gratis (faucet85)"
   ],
   "faucet_settings": {
@@ -483,14 +482,6 @@
       "minutes": 1,
       "_updated_at": "2026-12-01T06:01:19.735Z"
     },
-    "74": {
-      "name": "CoinSip",
-      "url": "https://coinsip.site/?r=6vei8d24",
-      "reward": "0.00001",
-      "coin": "DOGE",
-      "minutes": 60,
-      "_updated_at": "2026-12-14T18:43:43.359Z"
-    },
     "76": {
       "name": "Ethiomi faucet",
       "url": "https://ethiomi.com/",
@@ -738,5 +729,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-21T19:04:07.876Z"
+  "last_updated": "2026-12-21T19:04:18.945Z"
 }
