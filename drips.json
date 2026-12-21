@@ -2,7 +2,6 @@
   "disabled_faucets": [
     "CryptoMania (faucet67)",
     "Treasure Faucet (faucet11)",
-    "Gems Faucet (faucet15)",
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
     "Anonymous Faucet (faucet25)",
@@ -122,14 +121,6 @@
       "coin": "LTC",
       "minutes": 1,
       "_updated_at": "2026-12-14T17:47:14.293Z"
-    },
-    "15": {
-      "name": "Gems Faucet",
-      "url": "https://gemsfaucet.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:40:14.267Z"
     },
     "16": {
       "name": "Cool Faucet.site",
@@ -891,7 +882,6 @@
     "4",
     "8",
     "9",
-    "15",
     "17",
     "19",
     "25",
@@ -916,5 +906,5 @@
     "41",
     "49"
   ],
-  "last_updated": "2026-12-21T18:56:31.775Z"
+  "last_updated": "2026-12-21T18:56:51.135Z"
 }
