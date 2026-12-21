@@ -5,7 +5,6 @@
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
     "Fun Faucet (faucet58)",
-    "EgoFaucet - Free SOL + 2X Bonus (faucet59)",
     "LTCfaucet (faucet60)",
     "TimmyTime Faucet (faucet4)",
     "earncycles (faucet13)",
@@ -404,14 +403,6 @@
       "minutes": 0,
       "_updated_at": "2026-12-09T21:46:27.895Z"
     },
-    "59": {
-      "name": "EgoFaucet - Free SOL + 2X Bonus",
-      "url": "https://egofaucet.com",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:46:40.821Z"
-    },
     "60": {
       "name": "LTCfaucet",
       "url": "https://ltcfaucet.site/?r=fezuq4te",
@@ -756,5 +747,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-21T19:03:43.904Z"
+  "last_updated": "2026-12-21T19:03:56.686Z"
 }
