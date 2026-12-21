@@ -5,7 +5,6 @@
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
     "Anonymous Faucet (faucet25)",
-    "LAGFAUCET (faucet32)",
     "Drips Faucet (faucet39)",
     "Faucet.Claimx.Online (faucet48)",
     "Fun Faucet (faucet58)",
@@ -249,14 +248,6 @@
       "coin": "PEPE",
       "minutes": 1,
       "_updated_at": "2026-12-11T09:13:08.540Z"
-    },
-    "32": {
-      "name": "LAGFAUCET",
-      "url": "https://lagfaucet.online",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:45:20.094Z"
     },
     "33": {
       "name": "FreeCoinsForYou",
@@ -887,7 +878,6 @@
     "25",
     "70",
     "87",
-    "32",
     "39",
     "48",
     "58",
@@ -906,5 +896,5 @@
     "41",
     "49"
   ],
-  "last_updated": "2026-12-21T18:56:51.135Z"
+  "last_updated": "2026-12-21T19:00:02.335Z"
 }
