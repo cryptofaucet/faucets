@@ -12,7 +12,6 @@
     "earncycles (faucet13)",
     "Faucetino (faucet18)",
     "Planet Faucet (faucet27)",
-    "Gingerfaucet (faucet56)",
     "balalove (faucet62)",
     "Ethiomi faucet (faucet76)",
     "Gota Cripto (faucet92)",
@@ -389,14 +388,6 @@
       "coin": "LTC",
       "minutes": 1,
       "_updated_at": "2026-12-14T18:16:02.528Z"
-    },
-    "56": {
-      "name": "Gingerfaucet",
-      "url": "https://gingerfaucet.site/?r=bbzqrpgg",
-      "reward": "0.0001",
-      "coin": "USDT",
-      "minutes": 1,
-      "_updated_at": "2026-12-05T17:19:10.623Z"
     },
     "57": {
       "name": "clickClaims",
@@ -813,7 +804,6 @@
     "37",
     "42",
     "44",
-    "56",
     "62",
     "67",
     "69",
@@ -849,5 +839,5 @@
     "41",
     "49"
   ],
-  "last_updated": "2026-12-21T19:03:02.537Z"
+  "last_updated": "2026-12-21T19:03:29.894Z"
 }
