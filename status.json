@@ -1,7 +1,6 @@
 {
   "disabled_faucets": [
     "CryptoMania (faucet67)",
-    "BitEarnix (faucet7)",
     "Treasure Faucet (faucet11)",
     "Gems Faucet (faucet15)",
     "TRONME (faucet17)",
@@ -68,14 +67,6 @@
       "coin": "DOGE",
       "minutes": 5,
       "_updated_at": "2026-12-14T17:43:55.918Z"
-    },
-    "7": {
-      "name": "BitEarnix",
-      "url": "https://bitearnix.com",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:32:23.324Z"
     },
     "8": {
       "name": "Criptofreefaucet",
@@ -845,5 +836,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-21T18:47:24.021Z"
+  "last_updated": "2026-12-21T18:56:31.775Z"
 }
