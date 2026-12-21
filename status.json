@@ -4,7 +4,6 @@
     "Treasure Faucet (faucet11)",
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
-    "Anonymous Faucet (faucet25)",
     "Drips Faucet (faucet39)",
     "Faucet.Claimx.Online (faucet48)",
     "Fun Faucet (faucet58)",
@@ -186,14 +185,6 @@
       "minutes": 1,
       "_updated_at": "2026-12-11T08:55:20.723Z",
       "vip": false
-    },
-    "25": {
-      "name": "Anonymous Faucet",
-      "url": "https://anonymousfaucet.site/?r=i6wtw4mi",
-      "reward": "0.001",
-      "coin": "USDT",
-      "minutes": 30,
-      "_updated_at": "2026-12-09T21:45:06.461Z"
     },
     "26": {
       "name": "extraCoins",
@@ -809,5 +800,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-21T19:01:46.007Z"
+  "last_updated": "2026-12-21T19:02:02.347Z"
 }
