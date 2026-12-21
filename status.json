@@ -714,14 +714,6 @@
       "minutes": 2,
       "_updated_at": "2026-11-10T17:30:01.973Z"
     },
-    "101": {
-      "name": "FaaSet",
-      "url": "https://faaset.com/?r=dbmrf3mx",
-      "reward": "0.0001",
-      "coin": "USDT",
-      "minutes": 5,
-      "_updated_at": "2026-11-17T11:36:57.669Z"
-    },
     "104": {
       "name": "Pythagore-USDT",
       "url": "https://pythagore.website/",
@@ -791,5 +783,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-21T19:02:14.228Z"
+  "last_updated": "2026-12-21T19:02:33.024Z"
 }
