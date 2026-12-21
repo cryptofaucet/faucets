@@ -13,7 +13,6 @@
     "TimmyTime Faucet (faucet4)",
     "earncycles (faucet13)",
     "Faucetino (faucet18)",
-    "PulseFaucet (faucet24)",
     "Planet Faucet (faucet27)",
     "Gingerfaucet (faucet56)",
     "balalove (faucet62)",
@@ -187,14 +186,6 @@
       "minutes": 1,
       "_updated_at": "2026-12-11T08:55:20.723Z",
       "vip": false
-    },
-    "24": {
-      "name": "PulseFaucet",
-      "url": "https://pulsefaucet.space/?r=4hywubh7",
-      "reward": "0.00000001",
-      "coin": "BTC",
-      "minutes": 15,
-      "_updated_at": "2026-12-11T08:56:39.230Z"
     },
     "25": {
       "name": "Anonymous Faucet",
@@ -818,5 +809,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-21T19:00:02.335Z"
+  "last_updated": "2026-12-21T19:01:46.007Z"
 }
