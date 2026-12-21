@@ -4,7 +4,6 @@
     "Treasure Faucet (faucet11)",
     "TRONME (faucet17)",
     "Faas Faucet (faucet19)",
-    "Drips Faucet (faucet39)",
     "Faucet.Claimx.Online (faucet48)",
     "Fun Faucet (faucet58)",
     "EgoFaucet - Free SOL + 2X Bonus (faucet59)",
@@ -278,14 +277,6 @@
       "coin": "TRX",
       "minutes": 1,
       "_updated_at": "2026-11-09T22:39:25.284Z"
-    },
-    "39": {
-      "name": "Drips Faucet",
-      "url": "https://dripsfaucet.com",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-09T21:45:47.627Z"
     },
     "40": {
       "name": "Gimme Crypto",
@@ -858,7 +849,6 @@
     "19",
     "70",
     "87",
-    "39",
     "48",
     "58",
     "59",
@@ -876,5 +866,5 @@
     "41",
     "49"
   ],
-  "last_updated": "2026-12-21T19:02:02.347Z"
+  "last_updated": "2026-12-21T19:02:14.228Z"
 }
