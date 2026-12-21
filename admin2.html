@@ -162,8 +162,8 @@ button:disabled{opacity:.6;cursor:wait}
 <div class="found-panel hidden" id="foundPanel">
 <h2>Найденные краны (<span id="foundCount">0</span>)</h2>
 <div class="found-buttons">
-<button id="compareBtn" type="button">🔎 Сравнить с основным списком</button>
-<button id="addFoundAllBtn" type="button">➕ Добавить все найденные</button>
+<button id="compareBtn" type="button">🔎 Найти новые</button>
+<button id="missingBtn" type="button">🕱 Найти дохлые</button>
 </div>
 <div class="found-list" id="foundList"></div>
 </div>
@@ -1441,6 +1441,51 @@ function renderFound() {
     });
 }
 
+    function renderMissing(list) {
+    const panel = document.getElementById("foundPanel");
+    const listEl = document.getElementById("foundList");
+    const count = document.getElementById("foundCount");
+    panel.classList.remove("hidden");
+    count.textContent = "дохлых: " + list.length;
+    listEl.replaceChildren();
+
+    if (!list.length) {
+        listEl.innerHTML = '<p class="found-empty">Все твои краны ещё живы на FaucetPay.</p>';
+        return;
+    }
+
+    list.forEach(f => {
+        const item = document.createElement("div");
+        item.className = "found-item";
+
+        const name = document.createElement("span");
+        name.className = "found-name";
+        const a = document.createElement("a");
+        a.href = f.url || "#";
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = f.name + " (ID " + f.id + ")";
+        name.appendChild(a);
+
+        const actions = document.createElement("div");
+        actions.className = "found-actions";
+
+        const offBtn = document.createElement("button");
+        offBtn.type = "button";
+        offBtn.textContent = "Отключить";
+        offBtn.addEventListener("click", () => toggleFaucet(f.name, f.id, offBtn));
+
+        const delBtn = document.createElement("button");
+        delBtn.type = "button";
+        delBtn.className = "delete-btn";
+        delBtn.textContent = "🗑 Удалить";
+        delBtn.addEventListener("click", () => deleteFaucet(f.name, f.id, delBtn));
+
+        actions.append(offBtn, delBtn);
+        item.append(name, actions);
+        listEl.appendChild(item);
+    });
+}
 function normHost(value) {
     let v = String(value || "").trim().toLowerCase(); if (!v) return "";
     try { v = new URL(v.includes("://") ? v : "https://" + v).hostname; } catch (_) { v = v.replace(/^https?:\/\//,"").split("/")[0].replace(/:\\d+$/,""); }
@@ -1452,12 +1497,31 @@ function foundUrl(f) {
     const host = normHost(f?.domain || raw); return host ? "https://" + host : "";
 }
 function knownHosts() { return new Set(FAUCETS.map(f => normHost(f.url)).filter(Boolean)); }
+    function findMissingFaucets() {
+    const foundHosts = new Set(
+        FOUND_FAUCETS.map(f => normHost(f.domain || f.url || f.link)).filter(Boolean)
+    );
+    return FAUCETS.filter(f => {
+        const h = normHost(f.url);
+        return h && !foundHosts.has(h);
+    });
+}
 document.getElementById("compareBtn")?.addEventListener("click", () => {
     const before = FOUND_FAUCETS.length, known = knownHosts();
     FOUND_FAUCETS = FOUND_FAUCETS.filter(f => { const h = normHost(f.domain || f.url || f.link); return !h || !known.has(h); });
     fpSetStatus("Сравнение: было " + before + ", осталось новых " + FOUND_FAUCETS.length, "#35d05b"); renderFound();
 });
-document.getElementById("addFoundAllBtn")?.addEventListener("click", addAllFoundFaucets);
+    document.getElementById("missingBtn")?.addEventListener("click", () => {
+    if (!FOUND_FAUCETS.length) {
+        fpSetStatus("Сначала нажми «Сканировать краны».", "#ffcc00");
+        return;
+    }
+    const missing = findMissingFaucets();
+    fpSetStatus("Дохлых (нет на FaucetPay): " + missing.length + " из " + FAUCETS.length, "#ff7777");
+    renderMissing(missing);
+});
+    
+
 async function nextFreeId() {
     const files = await Promise.all([githubGetFile(INDEX_FILE_PATH), githubGetFile(DRIPS_INDEX_FILE_PATH)]);
     const used = new Set();
@@ -1490,20 +1554,7 @@ async function addFoundFaucet(index, button) {
         fpSetStatus("«"+(f.name||f.domain)+"» добавлен в обе версии с ID "+id+". Остальные параметры заполни через «Изменить».","#35d05b");
     } catch(e){fpSetStatus("Не удалось добавить: "+e.message,"#ff7777");if(button){button.disabled=false;button.textContent="➕ Добавить";}}
 }
-async function addAllFoundFaucets() {
-    const btn=document.getElementById("addFoundAllBtn"); if(!FOUND_FAUCETS.length)return; btn.disabled=true;
-    const batch=[...FOUND_FAUCETS]; let added=0, skipped=0;
-    try {
-        for(const f of batch){
-            const h=normHost(f.domain || f.url || f.link); if(h && knownHosts().has(h)){skipped++;continue;}
-            const id=await nextFreeId(); await importFound(f,id); added++;
-        }
-        const known=knownHosts(); FOUND_FAUCETS=FOUND_FAUCETS.filter(f=>{const h=normHost(f.domain||f.url||f.link);return !h||!known.has(h);});
-        normalizeDisabledFaucets();renderAdminList();updateFaucetStats();renderFound();
-        fpSetStatus("Добавлено: "+added+". Уже известных пропущено: "+skipped+". Осталось новых: "+FOUND_FAUCETS.length+".","#35d05b");
-    } catch(e){fpSetStatus("Добавлено до ошибки: "+added+". "+e.message+". Проверь четыре файла на GitHub.","#ff7777");}
-    finally{btn.disabled=false;}
-}
+ 
 function openEditFound(index) { alert("Сначала нажми «Добавить», затем используй обычное «Изменить» в основном списке."); }
 
 </script>
