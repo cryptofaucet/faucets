@@ -12,18 +12,9 @@
     "balalove (faucet62)",
     "OGMA AD SPACE (faucet3)",
     "Coin-Rush (faucet20)",
-    "Ganhe litecoin Gratis (faucet85)",
-    "Faucet Autos (faucet1)"
+    "Ganhe litecoin Gratis (faucet85)"
   ],
   "faucet_settings": {
-    "1": {
-      "name": "Faucet Autos",
-      "url": "https://miner.autos",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-21T19:06:10.151Z"
-    },
     "2": {
       "name": "CoinDrip",
       "url": "https://coindrip.site/",
@@ -728,5 +719,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-21T19:07:57.779Z"
+  "last_updated": "2026-12-21T19:09:07.245Z"
 }
