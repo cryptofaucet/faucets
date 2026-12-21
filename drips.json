@@ -1,7 +1,6 @@
 {
   "disabled_faucets": [
     "CryptoMania (faucet67)",
-    "FaucetFun (faucet1)",
     "BitEarnix (faucet7)",
     "Treasure Faucet (faucet11)",
     "Gems Faucet (faucet15)",
@@ -29,14 +28,6 @@
     "Ganhe litecoin Gratis (faucet85)"
   ],
   "faucet_settings": {
-    "1": {
-      "name": "FaucetFun",
-      "url": "https://faucetfun.com/?r=wntszkp3",
-      "reward": "0.00000005",
-      "coin": "BTC",
-      "minutes": 5,
-      "_updated_at": "2026-11-25T07:23:52.167Z"
-    },
     "2": {
       "name": "CoinDrip",
       "url": "https://coindrip.site/",
@@ -885,7 +876,6 @@
     "107",
     "113",
     "115",
-    "1",
     "105",
     "72",
     "55",
@@ -945,5 +935,5 @@
     "41",
     "49"
   ],
-  "last_updated": "2026-12-16T22:43:55.682Z"
+  "last_updated": "2026-12-21T18:39:08.176Z"
 }
