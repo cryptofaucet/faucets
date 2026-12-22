@@ -545,6 +545,14 @@
       "minutes": 20,
       "_updated_at": "2026-12-14T18:28:19.658Z"
     },
+    "67": {
+      "name": "My Faucet usdt",
+      "url": "https://jhoalfaucet.click",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-22T12:36:29.819Z"
+    },
     "68": {
       "name": "Brazas Earn",
       "url": "https://bbux.net/?r=qdtjp9xz",
@@ -888,5 +896,5 @@
     "61",
     "64"
   ],
-  "last_updated": "2026-12-22T12:35:39.723Z"
+  "last_updated": "2026-12-22T12:36:29.819Z"
 }
