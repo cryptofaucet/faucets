@@ -521,6 +521,14 @@
       "minutes": 10,
       "_updated_at": "2026-11-20T06:31:16.885Z"
     },
+    "64": {
+      "name": "Drips Faucet",
+      "url": "https://dripsfaucet.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-22T12:35:04.606Z"
+    },
     "65": {
       "name": "pkfaucet Instant withdrawal site",
       "url": "https://pkfaucet.top/",
@@ -879,5 +887,5 @@
     "59",
     "61"
   ],
-  "last_updated": "2026-12-22T12:34:27.191Z"
+  "last_updated": "2026-12-22T12:35:04.606Z"
 }
