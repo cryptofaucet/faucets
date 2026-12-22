@@ -129,6 +129,14 @@
       "minutes": 1,
       "_updated_at": "2026-12-14T17:47:14.293Z"
     },
+    "15": {
+      "name": "FaucetFun",
+      "url": "https://faucetfun.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-22T12:14:37.760Z"
+    },
     "16": {
       "name": "Cool Faucet.site",
       "url": "https://coolfaucetsite.site/?r=cr5a38hz",
@@ -712,5 +720,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-22T12:14:11.254Z"
+  "last_updated": "2026-12-22T12:14:37.760Z"
 }
