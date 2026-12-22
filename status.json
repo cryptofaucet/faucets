@@ -352,10 +352,10 @@
     "49": {
       "name": "claimgo",
       "url": "https://claimgo.online/",
-      "reward": "0.0000007",
+      "reward": "0.000001",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-16T22:43:55.682Z"
+      "_updated_at": "2026-12-22T11:49:25.272Z"
     },
     "50": {
       "name": "Diamondfaucet",
@@ -719,5 +719,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-22T11:46:32.423Z"
+  "last_updated": "2026-12-22T11:49:25.272Z"
 }
