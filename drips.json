@@ -41,10 +41,10 @@
     "5": {
       "name": "myeasyfaucet",
       "url": "https://myeasyfaucet.world/",
-      "reward": "0.0000007",
+      "reward": "0.000001",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-11T08:46:21.876Z"
+      "_updated_at": "2026-12-22T11:26:45.276Z"
     },
     "6": {
       "name": "CRYPTOCURRENCY.FUN",
@@ -787,5 +787,5 @@
     "49",
     "7"
   ],
-  "last_updated": "2026-12-22T11:25:51.440Z"
+  "last_updated": "2026-12-22T11:26:45.276Z"
 }
