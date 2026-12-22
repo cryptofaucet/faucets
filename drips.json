@@ -474,10 +474,10 @@
     "77": {
       "name": "Cointly",
       "url": "https://cointly.top/",
-      "reward": "0,0003",
+      "reward": "0,0005",
       "coin": "DOGE",
       "minutes": 1,
-      "_updated_at": "2026-12-11T09:39:15.839Z"
+      "_updated_at": "2026-12-22T12:01:31.659Z"
     },
     "78": {
       "name": "Tron unlimited! Top TRX..",
@@ -779,5 +779,5 @@
     "7",
     "14"
   ],
-  "last_updated": "2026-12-22T12:00:43.797Z"
+  "last_updated": "2026-12-22T12:01:31.659Z"
 }
