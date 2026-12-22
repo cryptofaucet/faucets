@@ -655,14 +655,6 @@
       "minutes": 1,
       "_updated_at": "2026-11-10T17:38:47.472Z"
     },
-    "113": {
-      "name": "Free BNB Pick",
-      "url": "https://freebnbpick.vip/?r=uw9zmqbg",
-      "reward": "0.00000075",
-      "coin": "BNB",
-      "minutes": 60,
-      "_updated_at": "2026-11-17T11:40:24.220Z"
-    },
     "115": {
       "name": "Freefaucet",
       "url": "https://freefaucet.site/?r=mx3z8tgj",
@@ -730,7 +722,6 @@
     "100",
     "104",
     "107",
-    "113",
     "115",
     "105",
     "55",
@@ -779,5 +770,5 @@
     "7",
     "14"
   ],
-  "last_updated": "2026-12-22T12:10:48.016Z"
+  "last_updated": "2026-12-22T12:11:51.085Z"
 }
