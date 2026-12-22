@@ -425,6 +425,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T11:15:42.415Z"
     },
+    "52": {
+      "name": "Anonymous Faucet",
+      "url": "https://anonymousfaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-22T12:27:43.558Z"
+    },
     "54": {
       "name": "Fastclaim",
       "url": "https://fastclaim.top/",
@@ -834,5 +842,5 @@
     "39",
     "48"
   ],
-  "last_updated": "2026-12-22T12:23:22.578Z"
+  "last_updated": "2026-12-22T12:27:43.558Z"
 }
