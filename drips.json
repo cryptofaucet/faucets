@@ -463,14 +463,6 @@
       "minutes": 3,
       "_updated_at": "2026-12-22T11:59:30.965Z"
     },
-    "72": {
-      "name": "Freeclaim",
-      "url": "https://freeclaim.de/?r=8kgyzsqy",
-      "reward": "0.00001",
-      "coin": "USDT",
-      "minutes": 2,
-      "_updated_at": "2026-11-20T19:15:30.983Z"
-    },
     "73": {
       "name": "Arena Faucet",
       "url": "https://arenafaucet.site/?r=dafke2ik",
@@ -741,7 +733,6 @@
     "113",
     "115",
     "105",
-    "72",
     "55",
     "57",
     "73",
@@ -788,5 +779,5 @@
     "7",
     "14"
   ],
-  "last_updated": "2026-12-22T11:59:30.965Z"
+  "last_updated": "2026-12-22T11:59:50.050Z"
 }
