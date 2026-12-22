@@ -612,8 +612,8 @@
       "url": "https://cryptosugar.site/?r=8y8h26ft",
       "reward": "0.0001015",
       "coin": "USDT",
-      "minutes": 4,
-      "_updated_at": "2026-12-11T09:48:17.912Z"
+      "minutes": 5,
+      "_updated_at": "2026-12-22T12:09:29.817Z"
     },
     "98": {
       "name": "CornEarn",
@@ -779,5 +779,5 @@
     "7",
     "14"
   ],
-  "last_updated": "2026-12-22T12:05:24.535Z"
+  "last_updated": "2026-12-22T12:09:29.817Z"
 }
