@@ -457,6 +457,14 @@
       "minutes": 1,
       "_updated_at": "2026-12-22T11:51:25.990Z"
     },
+    "56": {
+      "name": "LeboClaim",
+      "url": "https://faucet.dataleb.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-22T12:31:20.667Z"
+    },
     "57": {
       "name": "clickClaims",
       "url": "https://clickclaims.online/",
@@ -852,5 +860,5 @@
     "52",
     "53"
   ],
-  "last_updated": "2026-12-22T12:30:49.886Z"
+  "last_updated": "2026-12-22T12:31:20.667Z"
 }
