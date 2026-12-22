@@ -433,11 +433,11 @@
     },
     "52": {
       "name": "Anonymous Faucet",
-      "url": "https://anonymousfaucet.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-22T12:27:43.558Z"
+      "url": "https://anonymousfaucet.site/?r=i6wtw4mi",
+      "reward": "0.001",
+      "coin": "USDT",
+      "minutes": 30,
+      "_updated_at": "2026-12-22T12:28:46.865Z"
     },
     "54": {
       "name": "Fastclaim",
@@ -769,5 +769,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-22T12:27:43.558Z"
+  "last_updated": "2026-12-22T12:28:46.865Z"
 }
