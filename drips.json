@@ -435,11 +435,11 @@
     },
     "53": {
       "name": "BLOCKXS Faucet",
-      "url": "https://faucet.blockxs.com",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-22T12:29:36.948Z"
+      "url": "https://faucet.blockxs.com/?r=7vgkuypp",
+      "reward": "0.000005",
+      "coin": "SOL",
+      "minutes": 15,
+      "_updated_at": "2026-12-22T12:30:49.886Z"
     },
     "54": {
       "name": "Fastclaim",
@@ -852,5 +852,5 @@
     "52",
     "53"
   ],
-  "last_updated": "2026-12-22T12:29:55.120Z"
+  "last_updated": "2026-12-22T12:30:49.886Z"
 }
