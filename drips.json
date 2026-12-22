@@ -265,6 +265,14 @@
       "minutes": 1,
       "_updated_at": "2026-12-11T09:13:08.540Z"
     },
+    "32": {
+      "name": "Gingerfaucet",
+      "url": "https://gingerfaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-22T12:19:48.255Z"
+    },
     "33": {
       "name": "FreeCoinsForYou",
       "url": "https://freecoinsforyou.online/?r=7z6rymrq",
@@ -808,5 +816,5 @@
     "24",
     "25"
   ],
-  "last_updated": "2026-12-22T12:19:11.953Z"
+  "last_updated": "2026-12-22T12:19:48.255Z"
 }
