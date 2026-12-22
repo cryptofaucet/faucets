@@ -577,6 +577,14 @@
       "minutes": 3,
       "_updated_at": "2026-12-22T11:59:30.965Z"
     },
+    "71": {
+      "name": "EgoFaucet - Free SOL + 2X Bonus",
+      "url": "https://egofaucet.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-22T12:37:29.699Z"
+    },
     "73": {
       "name": "Arena Faucet",
       "url": "https://arenafaucet.site/?r=dafke2ik",
@@ -897,5 +905,5 @@
     "64",
     "67"
   ],
-  "last_updated": "2026-12-22T12:36:59.434Z"
+  "last_updated": "2026-12-22T12:37:29.699Z"
 }
