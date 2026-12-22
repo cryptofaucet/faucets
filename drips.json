@@ -547,11 +547,11 @@
     },
     "67": {
       "name": "My Faucet usdt",
-      "url": "https://jhoalfaucet.click",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-22T12:36:29.819Z"
+      "url": "https://jhoalfaucet.click/",
+      "reward": "0.00001",
+      "coin": "USDT",
+      "minutes": 10,
+      "_updated_at": "2026-12-22T12:36:59.434Z"
     },
     "68": {
       "name": "Brazas Earn",
@@ -897,5 +897,5 @@
     "64",
     "67"
   ],
-  "last_updated": "2026-12-22T12:36:42.463Z"
+  "last_updated": "2026-12-22T12:36:59.434Z"
 }
