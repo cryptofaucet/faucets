@@ -328,11 +328,11 @@
     },
     "39": {
       "name": "tryclaimnow",
-      "url": "https://tryclaimnow.online",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-22T12:20:29.930Z"
+      "url": "https://tryclaimnow.online/",
+      "reward": "0.000001",
+      "coin": "LTC",
+      "minutes": 1,
+      "_updated_at": "2026-12-22T12:20:55.817Z"
     },
     "40": {
       "name": "Gimme Crypto",
@@ -753,5 +753,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-22T12:20:29.930Z"
+  "last_updated": "2026-12-22T12:20:55.817Z"
 }
