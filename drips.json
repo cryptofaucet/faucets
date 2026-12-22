@@ -321,6 +321,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-09T22:39:25.284Z"
     },
+    "39": {
+      "name": "tryclaimnow",
+      "url": "https://tryclaimnow.online",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-22T12:20:29.930Z"
+    },
     "40": {
       "name": "Gimme Crypto",
       "url": "https://gimmecrypto.site/?r=tzedgs9x",
@@ -816,5 +824,5 @@
     "24",
     "25"
   ],
-  "last_updated": "2026-12-22T12:19:48.255Z"
+  "last_updated": "2026-12-22T12:20:29.930Z"
 }
