@@ -250,10 +250,10 @@
     "35": {
       "name": "john crypto faucet",
       "url": "https://johncryptofaucet.site/",
-      "reward": "0.01",
+      "reward": "0.005",
       "coin": "DOGE",
       "minutes": 10,
-      "_updated_at": "2026-12-16T22:41:17.784Z"
+      "_updated_at": "2026-12-22T11:43:01.270Z"
     },
     "36": {
       "name": "freeusdt faucet",
@@ -788,5 +788,5 @@
     "7",
     "14"
   ],
-  "last_updated": "2026-12-22T11:36:28.272Z"
+  "last_updated": "2026-12-22T11:43:01.270Z"
 }
