@@ -12,7 +12,8 @@
     "SMSCRYPTOFAUCET (faucet21)",
     "Fastclaim (faucet54)",
     "coin-drip.com (faucet66)",
-    "Faucetjems (faucet79)"
+    "Faucetjems (faucet79)",
+    "PulseFaucet (faucet1)"
   ],
   "faucet_settings": {
     "1": {
@@ -779,5 +780,5 @@
     "14",
     "1"
   ],
-  "last_updated": "2026-12-22T12:14:07.120Z"
+  "last_updated": "2026-12-22T12:14:11.254Z"
 }
