@@ -204,6 +204,14 @@
       "_updated_at": "2026-12-22T11:33:57.197Z",
       "vip": false
     },
+    "24": {
+      "name": "Bitcoplay - Earn Online",
+      "url": "https://bitcoplay.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-22T12:15:41.463Z"
+    },
     "26": {
       "name": "extraCoins",
       "url": "https://extracoins.online/",
@@ -721,5 +729,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-22T12:14:54.453Z"
+  "last_updated": "2026-12-22T12:15:41.463Z"
 }
