@@ -788,6 +788,14 @@
       "minutes": 5,
       "_updated_at": "2026-12-22T12:09:29.817Z"
     },
+    "96": {
+      "name": "SatoshiTap",
+      "url": "https://satoshitap.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-23T20:17:51.824Z"
+    },
     "98": {
       "name": "CornEarn",
       "url": "https://cornearn.win/?r=yu26byjf",
@@ -865,5 +873,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-23T20:17:26.261Z"
+  "last_updated": "2026-12-23T20:17:51.824Z"
 }
