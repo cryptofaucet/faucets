@@ -178,10 +178,10 @@
     "21": {
       "name": "SMSCRYPTOFAUCET",
       "url": "https://smscryptofaucet.site/?r=8aumg9t3",
-      "reward": "0.00001",
-      "coin": "USDT",
-      "minutes": 20,
-      "_updated_at": "2026-12-14T17:56:48.370Z"
+      "reward": "0.0001",
+      "coin": "DOGE",
+      "minutes": 1,
+      "_updated_at": "2026-12-23T20:46:27.854Z"
     },
     "22": {
       "name": "myadsfaucet.website",
@@ -893,5 +893,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-23T20:46:07.701Z"
+  "last_updated": "2026-12-23T20:46:27.854Z"
 }
