@@ -2544,13 +2544,13 @@ async function getLiveCryptoRates() {
     }
 
     try {
-        // Получаем актуальный курс USDT к RUB
+                // Получаем актуальный курс USD к RUB (Binance больше не поддерживает RUB-пары)
         try {
-            const response = await fetch(p1 + p2 + p3 + "USDTRUB");
-            if (!response.ok) throw new Error("Binance HTTP " + response.status);
+            const response = await fetch("https://api.exchangerate.fun/latest?base=USD");
+            if (!response.ok) throw new Error("exchangerate.fun HTTP " + response.status);
 
             const data = await response.json();
-            const rate = parseFloat(data.price);
+            const rate = parseFloat(data?.rates?.RUB);
 
             if (Number.isFinite(rate) && rate > 0) {
                 usdToRub = rate;
