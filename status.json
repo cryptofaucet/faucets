@@ -444,10 +444,10 @@
     "54": {
       "name": "Fastclaim",
       "url": "https://fastclaim.top/",
-      "reward": "0.0000001",
-      "coin": "USDT",
+      "reward": "0.00000045",
+      "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-11T09:25:16.678Z"
+      "_updated_at": "2026-12-23T20:47:50.200Z"
     },
     "55": {
       "name": "BitClaims",
@@ -891,5 +891,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-23T20:47:30.933Z"
+  "last_updated": "2026-12-23T20:47:50.200Z"
 }
