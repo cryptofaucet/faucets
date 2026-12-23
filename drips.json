@@ -817,6 +817,14 @@
       "minutes": 2,
       "_updated_at": "2026-12-22T12:10:48.016Z"
     },
+    "101": {
+      "name": "CryptoMania",
+      "url": "https://cryptomania.vip",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-23T20:30:28.414Z"
+    },
     "104": {
       "name": "Pythagore-USDT",
       "url": "https://pythagore.website/",
@@ -978,5 +986,5 @@
     "96",
     "99"
   ],
-  "last_updated": "2026-12-23T20:29:54.281Z"
+  "last_updated": "2026-12-23T20:30:28.414Z"
 }
