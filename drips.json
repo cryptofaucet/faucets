@@ -787,11 +787,11 @@
     },
     "97": {
       "name": "Africa Project",
-      "url": "https://africaproject.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-23T20:18:12.927Z"
+      "url": "https://africaproject.site/?r=p6ecenyj",
+      "reward": "0.0001",
+      "coin": "LTC",
+      "minutes": 60,
+      "_updated_at": "2026-12-23T20:19:06.580Z"
     },
     "98": {
       "name": "CornEarn",
@@ -969,5 +969,5 @@
     "92",
     "96"
   ],
-  "last_updated": "2026-12-23T20:18:33.473Z"
+  "last_updated": "2026-12-23T20:19:06.580Z"
 }
