@@ -596,11 +596,11 @@
     },
     "72": {
       "name": "InstantFP",
-      "url": "https://instantfp.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-23T19:50:42.731Z"
+      "url": "https://instantfp.site/",
+      "reward": "0.00001",
+      "coin": "ETH",
+      "minutes": 60,
+      "_updated_at": "2026-12-23T19:53:30.202Z"
     },
     "73": {
       "name": "Arena Faucet",
@@ -833,5 +833,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-23T19:50:42.731Z"
+  "last_updated": "2026-12-23T19:53:30.202Z"
 }
