@@ -263,13 +263,15 @@ async function loadAdminCryptoRates() {
     const extraCoins = ["DGB", "POL", "TRUMP", "FLT"];
     const pricesUSD = {};
 
-    const rubResponse = await fetch(p1 + binance + ticker + "USDTRUB", { cache: "no-store" });
-    if (rubResponse.ok) {
-        const rubData = await rubResponse.json();
-        const value = Number(rubData.price);
-        if (Number.isFinite(value) && value > 0) adminUsdToRub = value;
-    }
-
+         try {
+        const rubResponse = await fetch("https://api.exchangerate.fun/latest?base=USD", { cache: "no-store" });
+        if (rubResponse.ok) {
+            const rubData = await rubResponse.json();
+            const value = Number(rubData?.rates?.RUB);
+            if (Number.isFinite(value) && value > 0) adminUsdToRub = value;
+        }
+    } catch (_) {}
+    
     await Promise.all(binanceCoins.map(async coin => {
         try {
             const response = await fetch(p1 + binance + ticker + coin + "USDT", { cache: "no-store" });
