@@ -615,8 +615,8 @@
       "url": "https://fpclicker.com/",
       "reward": "0.02813",
       "coin": "TRX",
-      "minutes": 60,
-      "_updated_at": "2026-12-23T19:56:43.741Z"
+      "minutes": 10,
+      "_updated_at": "2026-12-23T19:57:00.925Z"
     },
     "77": {
       "name": "Cointly",
@@ -841,5 +841,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-23T19:56:43.741Z"
+  "last_updated": "2026-12-23T19:57:00.925Z"
 }
