@@ -785,6 +785,14 @@
       "minutes": 0,
       "_updated_at": "2026-12-23T20:17:51.824Z"
     },
+    "97": {
+      "name": "Africa Project",
+      "url": "https://africaproject.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-23T20:18:12.927Z"
+    },
     "98": {
       "name": "CornEarn",
       "url": "https://cornearn.win/?r=yu26byjf",
@@ -958,5 +966,5 @@
     "75",
     "76"
   ],
-  "last_updated": "2026-12-23T20:17:51.824Z"
+  "last_updated": "2026-12-23T20:18:12.927Z"
 }
