@@ -618,6 +618,14 @@
       "minutes": 10,
       "_updated_at": "2026-12-23T19:57:00.925Z"
     },
+    "75": {
+      "name": "Arcade2Cash",
+      "url": "https://arcade2cash.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-23T20:07:23.757Z"
+    },
     "77": {
       "name": "Cointly",
       "url": "https://cointly.top/",
@@ -841,5 +849,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-23T19:57:00.925Z"
+  "last_updated": "2026-12-23T20:07:23.757Z"
 }
