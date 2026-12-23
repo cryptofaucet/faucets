@@ -129,11 +129,11 @@
     },
     "15": {
       "name": "FaucetFun",
-      "url": "https://faucetfun.com",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-22T12:14:37.760Z"
+      "url": "https://faucetfun.com/?r=wntszkp3",
+      "reward": "0.00000005",
+      "coin": "BTC",
+      "minutes": 5,
+      "_updated_at": "2026-12-23T20:41:53.159Z"
     },
     "16": {
       "name": "Cool Faucet.site",
@@ -985,5 +985,5 @@
     "99",
     "101"
   ],
-  "last_updated": "2026-12-23T20:41:22.517Z"
+  "last_updated": "2026-12-23T20:41:53.159Z"
 }
