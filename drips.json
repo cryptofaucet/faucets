@@ -619,11 +619,11 @@
     },
     "76": {
       "name": "DarthBatonfaucet",
-      "url": "https://darthbatonfaucet.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-23T20:09:21.451Z"
+      "url": "https://darthbatonfaucet.site/",
+      "reward": "0.00000005",
+      "coin": "BTC",
+      "minutes": 60,
+      "_updated_at": "2026-12-23T20:09:55.534Z"
     },
     "77": {
       "name": "Cointly",
@@ -942,5 +942,5 @@
     "75",
     "76"
   ],
-  "last_updated": "2026-12-23T20:09:34.790Z"
+  "last_updated": "2026-12-23T20:09:55.534Z"
 }
