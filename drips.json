@@ -801,6 +801,14 @@
       "minutes": 10,
       "_updated_at": "2026-11-17T11:35:49.848Z"
     },
+    "99": {
+      "name": "APZFAUCET",
+      "url": "https://apzfaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-23T20:28:43.568Z"
+    },
     "100": {
       "name": "StarFaucet - FREE USDT",
       "url": "https://starfaucet.win/",
@@ -969,5 +977,5 @@
     "92",
     "96"
   ],
-  "last_updated": "2026-12-23T20:19:06.580Z"
+  "last_updated": "2026-12-23T20:28:43.568Z"
 }
