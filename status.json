@@ -756,6 +756,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-17T11:33:28.612Z"
     },
+    "92": {
+      "name": "ghfaucet",
+      "url": "https://ghfaucet.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-23T20:17:26.261Z"
+    },
     "93": {
       "name": "247Faucet",
       "url": "https://247faucet.site/?r=qy3qdjkg",
@@ -857,5 +865,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-23T20:09:55.534Z"
+  "last_updated": "2026-12-23T20:17:26.261Z"
 }
