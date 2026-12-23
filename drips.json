@@ -12,8 +12,7 @@
     "Fastclaim (faucet54)",
     "coin-drip.com (faucet66)",
     "Faucetjems (faucet79)",
-    "PulseFaucet (faucet1)",
-    "FaucetFun (faucet15)"
+    "PulseFaucet (faucet1)"
   ],
   "faucet_settings": {
     "1": {
@@ -986,5 +985,5 @@
     "99",
     "101"
   ],
-  "last_updated": "2026-12-23T20:40:18.488Z"
+  "last_updated": "2026-12-23T20:41:22.517Z"
 }
