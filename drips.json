@@ -617,6 +617,14 @@
       "minutes": 60,
       "_updated_at": "2026-12-23T20:08:15.961Z"
     },
+    "76": {
+      "name": "DarthBatonfaucet",
+      "url": "https://darthbatonfaucet.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-23T20:09:21.451Z"
+    },
     "77": {
       "name": "Cointly",
       "url": "https://cointly.top/",
@@ -933,5 +941,5 @@
     "74",
     "75"
   ],
-  "last_updated": "2026-12-23T20:08:15.961Z"
+  "last_updated": "2026-12-23T20:09:21.451Z"
 }
