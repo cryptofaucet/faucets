@@ -819,6 +819,14 @@
       "minutes": 60,
       "_updated_at": "2026-12-23T20:32:00.771Z"
     },
+    "102": {
+      "name": "Earnnoova",
+      "url": "https://earnnoova.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-24T18:15:32.606Z"
+    },
     "104": {
       "name": "Pythagore-USDT",
       "url": "https://pythagore.website/",
@@ -981,5 +989,5 @@
     "99",
     "101"
   ],
-  "last_updated": "2026-12-23T20:47:50.200Z"
+  "last_updated": "2026-12-24T18:15:32.606Z"
 }
