@@ -229,7 +229,7 @@
       "coin": "USDT",
       "minutes": 1,
       "_updated_at": "2026-11-17T11:05:01.201Z",
-      "vip": true
+      "vip": false
     },
     "28": {
       "name": "Tukone",
@@ -891,5 +891,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-24T12:20:55.563Z"
+  "last_updated": "2026-12-24T12:21:01.417Z"
 }
