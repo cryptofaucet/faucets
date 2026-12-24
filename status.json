@@ -618,7 +618,8 @@
       "reward": "0.3475",
       "coin": "DOGE",
       "minutes": 60,
-      "_updated_at": "2026-12-23T20:08:15.961Z"
+      "_updated_at": "2026-12-23T20:08:15.961Z",
+      "vip": true
     },
     "76": {
       "name": "DarthBatonfaucet",
@@ -891,5 +892,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-24T12:21:09.367Z"
+  "last_updated": "2026-12-24T12:21:17.091Z"
 }
