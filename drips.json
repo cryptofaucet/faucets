@@ -319,10 +319,10 @@
     "39": {
       "name": "tryclaimnow",
       "url": "https://tryclaimnow.online/",
-      "reward": "0.000001",
+      "reward": "0.0000006",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-22T12:20:55.817Z"
+      "_updated_at": "2026-12-24T21:14:39.388Z"
     },
     "40": {
       "name": "Gimme Crypto",
@@ -990,5 +990,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T21:13:03.574Z"
+  "last_updated": "2026-12-24T21:14:39.388Z"
 }
