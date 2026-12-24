@@ -119,10 +119,10 @@
     "14": {
       "name": "alwaysclaim",
       "url": "https://alwaysclaim.online/",
-      "reward": "0.0000007",
+      "reward": "0.0000006",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-14T17:47:14.293Z"
+      "_updated_at": "2026-12-24T20:47:09.696Z"
     },
     "15": {
       "name": "FaucetFun",
@@ -902,5 +902,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-24T20:37:52.573Z"
+  "last_updated": "2026-12-24T20:47:09.696Z"
 }
