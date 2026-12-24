@@ -782,10 +782,10 @@
     "95": {
       "name": "crypto sugar",
       "url": "https://cryptosugar.site/?r=8y8h26ft",
-      "reward": "0.0001015",
+      "reward": "0.0001",
       "coin": "USDT",
       "minutes": 5,
-      "_updated_at": "2026-12-22T12:09:29.817Z"
+      "_updated_at": "2026-12-24T23:07:44.740Z"
     },
     "96": {
       "name": "SatoshiTap",
@@ -904,5 +904,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-24T22:54:56.425Z"
+  "last_updated": "2026-12-24T23:07:44.740Z"
 }
