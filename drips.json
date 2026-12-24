@@ -821,11 +821,11 @@
     },
     "102": {
       "name": "Earnnoova",
-      "url": "https://earnnoova.site",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-24T18:15:32.606Z"
+      "url": "https://earnnoova.site/?r=v8q6ddnp",
+      "reward": "0.001",
+      "coin": "USDT",
+      "minutes": 1,
+      "_updated_at": "2026-12-24T18:16:50.428Z"
     },
     "104": {
       "name": "Pythagore-USDT",
@@ -990,5 +990,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T18:15:44.668Z"
+  "last_updated": "2026-12-24T18:16:50.428Z"
 }
