@@ -369,8 +369,8 @@
       "url": "https://cryptogravy.site/?r=b5ar92nx",
       "reward": "0.001230",
       "coin": "DOGE",
-      "minutes": 1,
-      "_updated_at": "2026-11-17T11:12:37.210Z"
+      "minutes": 5,
+      "_updated_at": "2026-12-24T21:29:39.308Z"
     },
     "46": {
       "name": "Mycryptocoin",
@@ -990,5 +990,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T21:23:44.996Z"
+  "last_updated": "2026-12-24T21:29:39.308Z"
 }
