@@ -8,7 +8,8 @@
     "coin-drip.com (faucet66)",
     "Faucetjems (faucet79)",
     "PulseFaucet (faucet1)",
-    "Nothing Crypto (faucet9)"
+    "Nothing Crypto (faucet9)",
+    "Gingerfaucet (faucet32)"
   ],
   "faucet_settings": {
     "1": {
@@ -902,5 +903,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-24T21:04:16.889Z"
+  "last_updated": "2026-12-24T21:10:53.791Z"
 }
