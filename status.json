@@ -61,11 +61,11 @@
     },
     "7": {
       "name": "Doge faucet: earn 0.0125 doge",
-      "url": "https://cointlyusd.top",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-21T19:07:57.779Z"
+      "url": "https://cointlyusd.top/",
+      "reward": "0.0005",
+      "coin": "DOGE",
+      "minutes": 1,
+      "_updated_at": "2026-12-24T20:22:29.115Z"
     },
     "8": {
       "name": "Criptofreefaucet",
@@ -901,5 +901,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-24T20:21:42.193Z"
+  "last_updated": "2026-12-24T20:22:29.115Z"
 }
