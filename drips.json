@@ -10,7 +10,8 @@
     "PulseFaucet (faucet1)",
     "Nothing Crypto (faucet9)",
     "Gingerfaucet (faucet32)",
-    "ghfaucet (faucet92)"
+    "ghfaucet (faucet92)",
+    "SatoshiTap (faucet96)"
   ],
   "faucet_settings": {
     "1": {
@@ -991,5 +992,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T23:07:44.740Z"
+  "last_updated": "2026-12-24T23:13:27.047Z"
 }
