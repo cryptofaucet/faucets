@@ -594,7 +594,8 @@
       "reward": "0.00001",
       "coin": "ETH",
       "minutes": 60,
-      "_updated_at": "2026-12-23T19:53:30.202Z"
+      "_updated_at": "2026-12-23T19:53:30.202Z",
+      "vip": true
     },
     "73": {
       "name": "Arena Faucet",
@@ -892,5 +893,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-24T12:21:17.091Z"
+  "last_updated": "2026-12-24T12:21:39.745Z"
 }
