@@ -9,7 +9,8 @@
     "Faucetjems (faucet79)",
     "PulseFaucet (faucet1)",
     "Nothing Crypto (faucet9)",
-    "Gingerfaucet (faucet32)"
+    "Gingerfaucet (faucet32)",
+    "ghfaucet (faucet92)"
   ],
   "faucet_settings": {
     "1": {
@@ -990,5 +991,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T22:51:24.840Z"
+  "last_updated": "2026-12-24T22:54:56.425Z"
 }
