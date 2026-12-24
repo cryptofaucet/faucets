@@ -7,7 +7,8 @@
     "Coin-Rush (faucet20)",
     "coin-drip.com (faucet66)",
     "Faucetjems (faucet79)",
-    "PulseFaucet (faucet1)"
+    "PulseFaucet (faucet1)",
+    "Nothing Crypto (faucet9)"
   ],
   "faucet_settings": {
     "1": {
@@ -989,5 +990,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T20:22:29.115Z"
+  "last_updated": "2026-12-24T20:25:51.011Z"
 }
