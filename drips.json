@@ -567,10 +567,10 @@
     "70": {
       "name": "Catch The Rocket",
       "url": "https://catchtherocket.site/?r=qmzru7tx",
-      "reward": "0.0000007",
+      "reward": "0.000001",
       "coin": "SOL",
       "minutes": 3,
-      "_updated_at": "2026-12-22T11:59:30.965Z"
+      "_updated_at": "2026-12-24T22:18:55.148Z"
     },
     "71": {
       "name": "EgoFaucet - Free SOL + 2X Bonus",
@@ -990,5 +990,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T22:05:30.514Z"
+  "last_updated": "2026-12-24T22:18:55.148Z"
 }
