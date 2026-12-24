@@ -190,10 +190,10 @@
     "23": {
       "name": "DragonClaims",
       "url": "https://dragonclaims.it.com/?r=z8yyrm5u",
-      "reward": "0.000001",
+      "reward": "0.0000006",
       "coin": "LTC",
       "minutes": 1,
-      "_updated_at": "2026-12-22T11:33:57.197Z"
+      "_updated_at": "2026-12-24T21:02:44.488Z"
     },
     "24": {
       "name": "Bitcoplay - Earn Online",
@@ -990,5 +990,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T20:47:09.696Z"
+  "last_updated": "2026-12-24T21:02:44.488Z"
 }
