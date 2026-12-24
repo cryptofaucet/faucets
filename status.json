@@ -413,10 +413,10 @@
     "50": {
       "name": "Diamondfaucet",
       "url": "https://diamondfaucet.site/?r=9pq3dbsv",
-      "reward": "0.00025",
+      "reward": "0.00021",
       "coin": "DOGE",
       "minutes": 1,
-      "_updated_at": "2026-11-17T11:15:11.749Z"
+      "_updated_at": "2026-12-24T21:45:24.814Z"
     },
     "51": {
       "name": "Pythagore-DOGE",
@@ -903,5 +903,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-24T21:42:47.875Z"
+  "last_updated": "2026-12-24T21:45:24.814Z"
 }
