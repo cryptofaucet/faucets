@@ -102,10 +102,10 @@
     "12": {
       "name": "BigMob Faucet",
       "url": "https://bigmobfaucet.com/",
-      "reward": "0.00000024",
+      "reward": "0.00000001",
       "coin": "SOL",
       "minutes": 1,
-      "_updated_at": "2026-12-16T20:31:26.353Z"
+      "_updated_at": "2026-12-24T20:37:52.573Z"
     },
     "13": {
       "name": "earncycles",
@@ -990,5 +990,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T20:25:51.011Z"
+  "last_updated": "2026-12-24T20:37:52.573Z"
 }
