@@ -830,6 +830,14 @@
       "minutes": 1,
       "_updated_at": "2026-12-24T18:16:50.428Z"
     },
+    "103": {
+      "name": "Faucet Stack",
+      "url": "https://faucetstack.site",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-26T12:26:12.427Z"
+    },
     "104": {
       "name": "Pythagore-USDT",
       "url": "https://pythagore.website/",
@@ -992,5 +1000,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-24T23:13:27.047Z"
+  "last_updated": "2026-12-26T12:26:12.427Z"
 }
