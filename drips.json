@@ -854,6 +854,14 @@
       "minutes": 1,
       "_updated_at": "2026-11-10T17:36:44.277Z"
     },
+    "106": {
+      "name": "coininsly.com - TRX",
+      "url": "https://trx.coininsly.com",
+      "reward": "",
+      "coin": "",
+      "minutes": 0,
+      "_updated_at": "2026-12-26T12:26:30.183Z"
+    },
     "107": {
       "name": "Play Games and earn",
       "url": "https://playfp.online/",
@@ -1000,5 +1008,5 @@
     "101",
     "102"
   ],
-  "last_updated": "2026-12-26T12:26:12.427Z"
+  "last_updated": "2026-12-26T12:26:30.183Z"
 }
