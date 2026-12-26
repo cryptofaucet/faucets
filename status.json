@@ -871,11 +871,11 @@
     },
     "106": {
       "name": "coininsly.com - TRX",
-      "url": "https://trx.coininsly.com",
-      "reward": "",
-      "coin": "",
-      "minutes": 0,
-      "_updated_at": "2026-12-26T12:26:30.183Z"
+      "url": "https://trx.coininsly.com/",
+      "reward": "0.00001000",
+      "coin": "TRX",
+      "minutes": 1,
+      "_updated_at": "2026-12-26T12:27:01.542Z"
     },
     "107": {
       "name": "Play Games and earn",
@@ -921,5 +921,5 @@
       "vip": false
     }
   },
-  "last_updated": "2026-12-26T12:26:30.183Z"
+  "last_updated": "2026-12-26T12:27:01.542Z"
 }
