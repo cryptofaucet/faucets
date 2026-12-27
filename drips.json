@@ -11,7 +11,8 @@
     "Nothing Crypto (faucet9)",
     "Gingerfaucet (faucet32)",
     "ghfaucet (faucet92)",
-    "SatoshiTap (faucet96)"
+    "SatoshiTap (faucet96)",
+    "Fpclicker.com (faucet74)"
   ],
   "faucet_settings": {
     "1": {
@@ -1009,5 +1010,5 @@
     "102",
     "106"
   ],
-  "last_updated": "2026-12-26T12:27:01.542Z"
+  "last_updated": "2026-12-27T10:54:48.234Z"
 }
